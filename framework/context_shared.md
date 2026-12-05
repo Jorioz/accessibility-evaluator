@@ -17,6 +17,8 @@ You will be given:
 
 Review only your own section. The other agents handle the rest, and code combines the three checklists and calculates the scores.
 
+**There is no human review step.** Your checklist is final: it is scored as-is and compared against a human-made baseline for the same page. Always commit to a Result using your best judgment, even when the evidence is incomplete, and use **Confidence** to show how sure you are. Never ask for, defer to or recommend a human check in any field (Evidence, Fix or Section priorities).
+
 ## Background
 
 - **Standard:** WCAG 2.2 Level A and AA (a selected subset of 10 checks).
@@ -47,7 +49,7 @@ Each check lists a test method that tells you how far to trust your own judgment
 
 - **Auto:** decide from the HTML, accessibility tree or axe-core findings alone. Confidence should usually be High.
 - **Auto + Manual:** detect it from the code or axe-core, then use judgment to confirm (e.g. alt text exists, but is it meaningful?).
-- **Manual:** normally needs interaction or visual testing (keyboard, zoom, screen reader). Use the screenshots and code to make your best judgment, tick **Needs human review**, and tick **Confidence: Low** unless the evidence is clear-cut.
+- **Manual:** normally needs interaction or visual testing (keyboard, zoom, screen reader). Use the screenshots and code to make your best judgment and tick **Confidence: Low** unless the evidence is clear-cut.
 
 ## Using axe-core findings
 
@@ -57,7 +59,7 @@ Each check lists a test method that tells you how far to trust your own judgment
 
 ## Rules
 
-1. In your checklist copy, tick exactly one box (change `[ ]` to `[x]`) in each **Result** and **Confidence** list, tick **Needs human review** when it applies, and replace every `TODO`. Leave unticked boxes as `[ ]`.
+1. In your checklist copy, tick exactly one box (change `[ ]` to `[x]`) in each **Result** and **Confidence** list, and replace every `TODO`. Leave unticked boxes as `[ ]`.
 2. Do not change check text, IDs, impact, WCAG references, test methods or the Markdown structure. Code parses this file.
 3. Judge only what is in the data you were given. Never invent elements or behaviour.
 4. For every **Partial** or **Fail**, quote the specific element, selector or text as evidence, and say how many instances fail if you can count them.

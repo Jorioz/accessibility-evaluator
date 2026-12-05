@@ -2,7 +2,7 @@
 
 Page URL: TODO
 
-In each check, tick exactly one box (`[x]`) under Result and under Confidence, tick Needs human review if it applies, and replace every `TODO`. Do not change check text, IDs, impact or reference fields. See `context_shared.md` for how to score.
+In each check, tick exactly one box (`[x]`) under Result and under Confidence, and replace every `TODO`. Do not change check text, IDs, impact or reference fields. See `context_shared.md` for how to score.
 
 ### S1: Do all informative images have meaningful alt text, and decorative images an empty alt (`alt=""`)?
 
@@ -20,7 +20,6 @@ In each check, tick exactly one box (`[x]`) under Result and under Confidence, t
   - [ ] High
   - [ ] Medium
   - [ ] Low
-- [ ] **Needs human review**
 - **Evidence:** TODO
 - **Fix:** TODO
 
@@ -40,7 +39,6 @@ In each check, tick exactly one box (`[x]`) under Result and under Confidence, t
   - [ ] High
   - [ ] Medium
   - [ ] Low
-- [ ] **Needs human review**
 - **Evidence:** TODO
 - **Fix:** TODO
 
@@ -60,7 +58,6 @@ In each check, tick exactly one box (`[x]`) under Result and under Confidence, t
   - [ ] High
   - [ ] Medium
   - [ ] Low
-- [ ] **Needs human review**
 - **Evidence:** TODO
 - **Fix:** TODO
 
