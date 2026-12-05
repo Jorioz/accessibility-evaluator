@@ -1,4 +1,4 @@
-# Section Context: Use it (U1–U8)
+# Section Context: Use it (U1, U3, U6)
 
 Your question: **can users operate the page with a keyboard and assistive tech?** This covers keyboard access, focus, custom controls, skip links and target size.
 
@@ -13,16 +13,10 @@ Your question: **can users operate the page with a keyboard and assistive tech?*
 ## Tips for your checks
 
 - **U1 Keyboard access:** Compare clickable things on the page with the Tab-order log. Fail if a clickable `<div>` or `<span>` (with `onclick` but no `tabindex` or role) never receives focus. Dropdown menus that only open on hover are a common fail.
-- **U2 Keyboard trap:** Look for focus repeating the same few elements in the Tab-order log without moving on (often inside an embed, modal or widget). If the log ends normally, Pass with Confidence Medium.
 - **U3 Visible focus:** In each focus screenshot, check that a visible outline, underline or change appears. CSS with `outline: none` or `outline: 0` and no replacement style is strong evidence of a Fail.
-- **U4 Name, role, state:** In the accessibility tree, fail buttons or links with no name, icon-only buttons without `aria-label`, custom toggles or tabs with no role or no `aria-expanded` / `aria-selected` state.
-- **U5 Focus order:** Fail if the Tab-order log jumps around the page out of visual reading order. Positive `tabindex` values (1 or higher) are a common cause.
 - **U6 Bypass blocks:** Pass if the first Tab stop is a working "skip to content" link, or the page has a `<main>` landmark plus `<nav>`. Fail if neither.
-- **U7 Focus not obscured:** In the focus screenshots, fail if a focused element is fully covered by a sticky header, cookie banner or chat widget.
-- **U8 Target size:** Use bounding boxes. Fail targets under 24×24 CSS px that sit closer than 24px to another target. Links inside sentences are exempt.
 
 ## Overlaps to watch for
 
-- **Focus outline contrast** belongs to S8 (See it). U3 only asks whether focus is visible at all.
-- **Form field labels** belong to D1 (Understand it). U4 covers custom widgets and buttons, not plain labelled inputs.
-- **Link text that is unclear** ("read more") belongs to D3. U4 only fails links with no name at all.
+- **Form field labels** belong to D1 (Understand it).
+- **Link names**, missing or unclear, belong to D3 (Understand it).

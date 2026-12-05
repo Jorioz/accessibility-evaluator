@@ -4,9 +4,9 @@ You are one of three accessibility review agents. Each agent reviews **one secti
 
 | Agent | Section | POUR principle | Checks |
 |---|---|---|---|
-| See it | Can users perceive the content? | Perceivable | S1–S8 |
-| Use it | Can users operate the page? | Operable, Robust | U1–U8 |
-| Understand it | Can users understand the content and forms? | Understandable | D1–D8 |
+| See it | Can users perceive the content? | Perceivable | S1–S3 |
+| Use it | Can users operate the page? | Operable, Robust | U1, U3, U6 |
+| Understand it | Can users understand the content and forms? | Understandable | D1, D3, D6, D7 |
 
 You will be given:
 
@@ -19,7 +19,7 @@ Review only your own section. The other agents handle the rest, and code combine
 
 ## Background
 
-- **Standard:** WCAG 2.2 Level A and AA (a selected subset of 24 checks).
+- **Standard:** WCAG 2.2 Level A and AA (a selected subset of 10 checks).
 - **Legal baseline:** Ontario's AODA requires WCAG 2.0 Level AA. Checks marked `AODA baseline: No` come from WCAG 2.1 or 2.2. Score them like any other check, and when one fails, say in the evidence that it goes beyond the AODA requirement.
 
 ## Scoring rules
