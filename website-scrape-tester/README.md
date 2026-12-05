@@ -9,3 +9,8 @@ eval script to check whether site will be hard to scrape/evaluate for assignment
     .venv/bin/python check_site.py https://example.com [--json] [--timeout 30] [--headed]
 
 Exit code: 0 EASY, 1 MODERATE, 2 HARD.
+
+### Download rendered HTML
+    .venv/bin/python download_site.py https://example.com [-o out.html] [--no-scroll] [--no-base] [--headed]
+
+Saves the post-JavaScript DOM to `downloads/<host_path>.html` by default.
