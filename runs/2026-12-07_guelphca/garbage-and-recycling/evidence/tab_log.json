@@ -1,0 +1,1055 @@
+{
+ "stops_requested": 30,
+ "entries": [
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Skip to content",
+   "href": "#wp--skip-link--target",
+   "ix": 0,
+   "in_iframe": false,
+   "html": "<a class=\"skip-link screen-reader-text\" id=\"wp-skip-link\" href=\"#wp--skip-link--target\" data-a11y-ix=\"0\">",
+   "viewport_box": {
+    "x": 4,
+    "y": 4,
+    "w": 166,
+    "h": 49
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(68, 68, 68)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(68, 68, 68)",
+    "border-width": "0px",
+    "background-color": "rgb(238, 238, 238)",
+    "color": "rgb(68, 68, 68)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-color",
+    "outline-offset",
+    "border-color",
+    "background-color",
+    "color",
+    "text-decoration-line"
+   ],
+   "stop": 1,
+   "screenshot": "tab_01.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "City of Guelph",
+   "href": "/",
+   "ix": 1,
+   "in_iframe": false,
+   "html": "<a href=\"/\" data-a11y-ix=\"1\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 20,
+    "w": 250,
+    "h": 82
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 2,
+   "screenshot": "tab_02.jpg"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "",
+   "href": null,
+   "ix": 2,
+   "in_iframe": false,
+   "html": "<input class=\"wp-block-search__input\" id=\"wp-block-search__input-1\" placeholder=\"Search\" value=\"\" type=\"search\" name=\"q\" required=\"\" data-a11y-ix=\"2\">",
+   "viewport_box": {
+    "x": 855,
+    "y": 41,
+    "w": 273,
+    "h": 40
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "solid",
+    "outline-width": "2px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgb(102, 102, 102)",
+    "border-width": "0px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(102, 102, 102)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 3,
+   "screenshot": "tab_03.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Search",
+   "href": null,
+   "ix": 3,
+   "in_iframe": false,
+   "html": "<button aria-label=\"Search\" class=\"wp-block-search__button has-icon wp-element-button\" type=\"submit\" data-a11y-ix=\"3\">",
+   "viewport_box": {
+    "x": 1138,
+    "y": 41,
+    "w": 40,
+    "h": 40
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "solid",
+    "outline-width": "2px",
+    "outline-color": "rgb(17, 17, 17)",
+    "outline-offset": "2px",
+    "box-shadow": "none",
+    "border-color": "rgb(99, 99, 99)",
+    "border-width": "0px",
+    "background-color": "rgb(221, 221, 221)",
+    "color": "rgb(249, 249, 249)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "border-color"
+   ],
+   "stop": 4,
+   "screenshot": "tab_04.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Living",
+   "href": "/living/",
+   "ix": 5,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/living/\" data-a11y-ix=\"5\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 122,
+    "w": 90,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 5,
+   "screenshot": "tab_05.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Business",
+   "href": "/business/",
+   "ix": 42,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/business/\" data-a11y-ix=\"42\">",
+   "viewport_box": {
+    "x": 192,
+    "y": 122,
+    "w": 112,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 6,
+   "screenshot": "tab_06.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "City Government",
+   "href": "/city-government/",
+   "ix": 55,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/city-government/\" data-a11y-ix=\"55\">",
+   "viewport_box": {
+    "x": 304,
+    "y": 122,
+    "w": 172,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 7,
+   "screenshot": "tab_07.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Careers",
+   "href": "/employment-careers/",
+   "ix": 85,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/employment-careers/\" data-a11y-ix=\"85\">",
+   "viewport_box": {
+    "x": 477,
+    "y": 122,
+    "w": 99,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 8,
+   "screenshot": "tab_08.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "News",
+   "href": "https://guelph.ca/news/",
+   "ix": 86,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"https://guelph.ca/news/\" data-a11y-ix=\"86\">",
+   "viewport_box": {
+    "x": 576,
+    "y": 122,
+    "w": 83,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 9,
+   "screenshot": "tab_09.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "English",
+   "href": "#",
+   "ix": 87,
+   "in_iframe": false,
+   "html": "<a href=\"#\" data-a11y-ix=\"87\">",
+   "viewport_box": {
+    "x": 1005,
+    "y": 132,
+    "w": 171,
+    "h": 30
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(247, 247, 247)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(247, 247, 247)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(247, 247, 247)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 10,
+   "screenshot": "tab_10.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Home",
+   "href": "https://guelph.ca/",
+   "ix": 101,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelph.ca/\" data-a11y-ix=\"101\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 195,
+    "w": 47,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 11,
+   "screenshot": "tab_11.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Living in Guelph",
+   "href": "https://guelph.ca/living/",
+   "ix": 102,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelph.ca/living/\" data-a11y-ix=\"102\">",
+   "viewport_box": {
+    "x": 168,
+    "y": 195,
+    "w": 126,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 12,
+   "screenshot": "tab_12.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Climate Change and the Environment",
+   "href": "https://guelph.ca/living/environment/",
+   "ix": 103,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelph.ca/living/environment/\" data-a11y-ix=\"103\">",
+   "viewport_box": {
+    "x": 312,
+    "y": 195,
+    "w": 295,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 13,
+   "screenshot": "tab_13.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Guelph page of the Circular Materials website.",
+   "href": "https://www.circularmaterials.ca/resident-communities/guelph/",
+   "ix": 104,
+   "in_iframe": false,
+   "html": "<a href=\"https://www.circularmaterials.ca/resident-communities/guelph/\" class=\"external-link-favicon\" data-a11y-ix=\"104\">",
+   "viewport_box": {
+    "x": 119,
+    "y": 447,
+    "w": 457,
+    "h": 24
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 14,
+   "screenshot": "tab_14.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Your current language is English, select an option to change.",
+   "href": null,
+   "ix": 105,
+   "in_iframe": false,
+   "html": "<button class=\"rClocale btn btn-xs btn-link dropdown-toggle\" id=\"locale-menubutton\" aria-label=\"Your current language is English, select an option to change.\" aria-haspopup=\"true\" aria-controls=\"recollect-locale-menu\" aria-expanded=\"false\" data-toggle=\"dropdown\" data-a11y-ix=\"105\">",
+   "viewport_box": {
+    "x": 977,
+    "y": 595,
+    "w": 88,
+    "h": 37
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "0px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgba(0, 0, 0, 0)",
+    "border-width": "1px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-width",
+    "outline-offset",
+    "text-decoration-line"
+   ],
+   "stop": 15,
+   "screenshot": "tab_15.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Share",
+   "href": null,
+   "ix": 113,
+   "in_iframe": false,
+   "html": "<button class=\"rCsocial btn btn-xs btn-link dropdown-toggle\" id=\"social-menubutton\" aria-haspopup=\"true\" aria-controls=\"recollect-social-menu\" aria-label=\"Share\" data-toggle=\"dropdown\" data-a11y-ix=\"113\">",
+   "viewport_box": {
+    "x": 1085,
+    "y": 595,
+    "w": 80,
+    "h": 37
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "0px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgba(0, 0, 0, 0)",
+    "border-width": "1px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-width",
+    "outline-offset",
+    "text-decoration-line"
+   ],
+   "stop": 16,
+   "screenshot": "tab_16.jpg"
+  },
+  {
+   "tag": "input",
+   "role": "combobox",
+   "name": "",
+   "href": null,
+   "ix": 119,
+   "in_iframe": false,
+   "html": "<input type=\"search\" id=\"row-input-0\" class=\"form-control\" autocomplete=\"off\" role=\"combobox\" aria-expanded=\"false\" aria-controls=\"place-input-list\" aria-autocomplete=\"both\" aria-haspopup=\"listbox\" data-a11y-ix=\"119\">",
+   "viewport_box": {
+    "x": 136,
+    "y": 792,
+    "w": 610,
+    "h": 34
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "solid",
+    "outline-width": "3px",
+    "outline-color": "rgb(37, 99, 235)",
+    "outline-offset": "2px",
+    "box-shadow": "rgba(255, 255, 255, 0.95) 0px 0px 0px 1px, rgba(37, 99, 235, 0.38) 0px 0px 0px 4px, rgba(0, 0, 0, 0.06) 0px 1px 1px 0px inset",
+    "border-color": "rgb(37, 99, 235)",
+    "border-width": "1px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(38, 38, 38)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-color",
+    "outline-offset",
+    "box-shadow",
+    "border-color"
+   ],
+   "stop": 17,
+   "screenshot": "tab_17.jpg"
+  },
+  {
+   "tag": "a",
+   "role": "button",
+   "name": "Search",
+   "href": "#",
+   "ix": 120,
+   "in_iframe": false,
+   "html": "<a id=\"rCbtn-search\" href=\"#\" class=\"btn btn-success\" role=\"button\" data-a11y-ix=\"120\">",
+   "viewport_box": {
+    "x": 756,
+    "y": 793,
+    "w": 68,
+    "h": 32
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(1, 83, 126)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "border-color",
+    "border-width",
+    "background-color"
+   ],
+   "stop": 18,
+   "screenshot": "tab_18.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Privacy",
+   "href": "#",
+   "ix": 122,
+   "in_iframe": false,
+   "html": "<a href=\"#\" data-page=\"privacy\" data-a11y-ix=\"122\">",
+   "viewport_box": {
+    "x": 941,
+    "y": 866,
+    "w": 40,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(44, 100, 153)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(44, 100, 153)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(44, 100, 153)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 19,
+   "screenshot": "tab_19.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Terms of Service",
+   "href": "#",
+   "ix": 123,
+   "in_iframe": false,
+   "html": "<a href=\"#\" data-page=\"terms_of_service\" data-a11y-ix=\"123\">",
+   "viewport_box": {
+    "x": 993,
+    "y": 866,
+    "w": 92,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(44, 100, 153)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(44, 100, 153)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(44, 100, 153)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 20,
+   "screenshot": "tab_20.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Cookie Policy",
+   "href": "#",
+   "ix": 124,
+   "in_iframe": false,
+   "html": "<a href=\"#\" data-page=\"cookie_policy\" data-a11y-ix=\"124\">",
+   "viewport_box": {
+    "x": 1098,
+    "y": 866,
+    "w": 73,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(44, 100, 153)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(44, 100, 153)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(44, 100, 153)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 21,
+   "screenshot": "tab_21.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "List of Materials",
+   "href": "https://guelph.ca/living/environment/garbage-and-recycling/#!rc-cpage=wizard_material_list",
+   "ix": 125,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelph.ca/living/environment/garbage-and-recycling/#!rc-cpage=wizard_material_list\" data-original-href=\"#!rc-cpage=wizard_material_list\" data-a11y-ix=\"125\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 883,
+    "w": 89,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(44, 100, 153)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(44, 100, 153)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(44, 100, 153)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 22,
+   "screenshot": "tab_22.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "ReCollect",
+   "href": "https://routeware.com/solutions/customer-operations/customer-education-outreach/",
+   "ix": 126,
+   "in_iframe": false,
+   "html": "<a href=\"https://routeware.com/solutions/customer-operations/customer-education-outreach/\" target=\"_blank\" rel=\"noopener noreferrer\" data-a11y-ix=\"126\">",
+   "viewport_box": {
+    "x": 1113,
+    "y": 883,
+    "w": 60,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(44, 100, 153)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(44, 100, 153)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(44, 100, 153)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 23,
+   "screenshot": "tab_23.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Some City rates and fees changing January 1",
+   "href": "https://guelph.ca/2025/12/some-city-rates-and-fees-changing-january-1-3/",
+   "ix": 127,
+   "in_iframe": false,
+   "html": "<a class=\"wp-block-latest-posts__post-title\" href=\"https://guelph.ca/2025/12/some-city-rates-and-fees-changing-january-1-3/\" data-a11y-ix=\"127\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 427,
+    "w": 345,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 24,
+   "screenshot": "tab_24.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Guelph residents can recycle all packaging starting January 1, 2026",
+   "href": "https://guelph.ca/2025/12/guelph-residents-can-recycle-all-packaging-starting-january-1-2026/",
+   "ix": 128,
+   "in_iframe": false,
+   "html": "<a class=\"wp-block-latest-posts__post-title\" href=\"https://guelph.ca/2025/12/guelph-residents-can-recycle-all-packaging-starting-january-1-2026/\" data-a11y-ix=\"128\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 519,
+    "w": 338,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 25,
+   "screenshot": "tab_25.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Keep Mattresses out of The Landfill",
+   "href": "https://guelph.ca/2025/03/keep-mattresses-out-of-the-landfill/",
+   "ix": 129,
+   "in_iframe": false,
+   "html": "<a class=\"wp-block-latest-posts__post-title\" href=\"https://guelph.ca/2025/03/keep-mattresses-out-of-the-landfill/\" data-a11y-ix=\"129\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 611,
+    "w": 282,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 26,
+   "screenshot": "tab_26.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "More Garbage and Recycling News",
+   "href": "/category/environment/garbage-and-recycling/",
+   "ix": 130,
+   "in_iframe": false,
+   "html": "<a class=\"wp-block-button__link wp-element-button\" href=\"/category/environment/garbage-and-recycling/\" data-a11y-ix=\"130\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 675,
+    "w": 271,
+    "h": 40
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(17, 17, 17)",
+    "outline-offset": "2px",
+    "box-shadow": "none",
+    "border-color": "rgb(17, 17, 17)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(17, 17, 17)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "border-width"
+   ],
+   "stop": 27,
+   "screenshot": "tab_27.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Download the Guelph Waste app for Android from the Google Play Store",
+   "href": "https://play.google.com/store/apps/details?id=ca.guelph.recollect.waste&utm_source=guelphca&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1",
+   "ix": 131,
+   "in_iframe": false,
+   "html": "<a href=\"https://play.google.com/store/apps/details?id=ca.guelph.recollect.waste&amp;utm_source=guelphca&amp;pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"external-link-favicon\" data-a11y-ix=\"131\">",
+   "viewport_box": {
+    "x": 482,
+    "y": 850,
+    "w": 170,
+    "h": 50
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 28,
+   "screenshot": "tab_28.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Download the Guelph Waste app for iOS from the Apple App Store",
+   "href": "https://itunes.apple.com/app/id1354015207?utm_source=guelphca",
+   "ix": 132,
+   "in_iframe": false,
+   "html": "<a href=\"https://itunes.apple.com/app/id1354015207?utm_source=guelphca\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"external-link-favicon\" data-a11y-ix=\"132\">",
+   "viewport_box": {
+    "x": 671,
+    "y": 850,
+    "w": 170,
+    "h": 50
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 29,
+   "screenshot": "tab_29.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Solid Waste Management Master Plan",
+   "href": "/plans-and-strategies/solid-waste-management-master-plan/",
+   "ix": 133,
+   "in_iframe": false,
+   "html": "<a class=\"wp-block-button__link has-base-2-color has-custom-cog-dark-blue-background-color has-text-color has-background has-link-color has-custom-font-size wp-element-button\" href=\"/plans-and-strategies/solid-waste-management-master-plan/\" data-a11y-ix=\"133\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 402,
+    "w": 360,
+    "h": 96
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "2px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(23, 79, 135)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "border-color"
+   ],
+   "stop": 30,
+   "screenshot": "tab_30.jpg"
+  }
+ ],
+ "focusable_on_page": 72
+}

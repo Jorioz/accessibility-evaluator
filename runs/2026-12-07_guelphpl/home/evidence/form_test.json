@@ -1,0 +1,90 @@
+{
+ "forms": [
+  {
+   "form_index": 0,
+   "skipped": "form is not visible"
+  },
+  {
+   "form_index": 1,
+   "skipped": "form is not visible"
+  },
+  {
+   "form_index": 2,
+   "before": {
+    "invalid": [],
+    "alerts": [
+     "1 message from the library"
+    ],
+    "dialogs": 1
+   },
+   "submitted_with": "Search",
+   "url_changed": true,
+   "url_after": "https://guelphpl.bibliocommons.com/v2/search?_gl=1*1m3z1u0*_ga*MTI1MzkzNzIxMy4xNzk2NzA0MDE2*_ga_G99DMMNG39*czE3OTY3MDQwMTUkbzEkZzAkdDE3OTY3MDQwMTYkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDQwMTUkbzEkZzAkdDE3OTY3MDQwMTYkajU5JGwwJGgw&searchType=smart",
+   "blocked_requests": [],
+   "after": {
+    "invalid": [],
+    "alerts": [
+     "0 messages from the library"
+    ],
+    "dialogs": 1
+   },
+   "screenshot": "form_2.jpg"
+  },
+  {
+   "form_index": 3,
+   "skipped": "form is not visible"
+  },
+  {
+   "form_index": 4,
+   "before": {
+    "invalid": [],
+    "alerts": [
+     "1 message from the library"
+    ],
+    "dialogs": 1
+   },
+   "submitted_with": "Sign Up",
+   "url_changed": false,
+   "url_after": null,
+   "blocked_requests": [],
+   "after": {
+    "invalid": [
+     {
+      "html": "<input id=\"js-email-input-m-98psvyc3uanw\" class=\"o-input o-text--modest o-text--base c-banner__input js-banner__input\" name=\"email\" type=\"text\" placeholder=\"Your Email Address\" aria-describedby=\"js-em",
+      "message": null,
+      "aria_invalid": "true",
+      "describedby": "Please enter a valid email address"
+     }
+    ],
+    "alerts": [
+     "1 message from the library"
+    ],
+    "dialogs": 1
+   },
+   "screenshot": "form_4.jpg"
+  }
+ ],
+ "changes": [
+  {
+   "control": "select",
+   "index": 0,
+   "html": "<select class=\"goog-te-combo\" aria-label=\"Language Translate Widget\"><option value=\"\">Select Language</option><option value=\"am\">Amharic</option><option value=\"ar\">Arabic</option><option value=\"zh-CN\"",
+   "url_changed": false,
+   "dialog_opened": false
+  },
+  {
+   "control": "select",
+   "index": 1,
+   "html": "<select class=\"form-control header_search_select\" data-js=\"header_search_target\" data-test-id=\"header-other-search-options\" id=\"header_search_target_id_2gqmldkunt2onhhkr5fceef2qh\" name=\"searchOpt\" tes",
+   "url_changed": false,
+   "dialog_opened": false
+  },
+  {
+   "control": "select",
+   "index": 2,
+   "html": "<select class=\"form-control header_search_select\" data-js=\"search_type\" data-test-id=\"header-search-type-dropdown\" id=\"search_filter_id_3ee01qf78crif4an37vutg3cis\" name=\"t\" testid=\"search_filter\"><opt",
+   "url_changed": false,
+   "dialog_opened": false
+  }
+ ]
+}

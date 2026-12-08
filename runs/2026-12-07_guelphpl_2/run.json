@@ -1,0 +1,86 @@
+{
+ "site": "guelphpl",
+ "created": "2026-12-07T23:34:07",
+ "note": "run 2: U1 custom controls need Space/Esc evidence; U3 use the focus style log, not only crops; S3 checks axe does not cover",
+ "model": "claude-opus-5-5 (Claude Code subagents, no API)",
+ "dry_run": false,
+ "git_commit": "a1b147b",
+ "evidence_from": "runs\\2026-12-07_guelphpl",
+ "tab_stops": 30,
+ "pages": {
+  "digital-library": "https://www.guelphpl.ca/digital-library/",
+  "home": "https://www.guelphpl.ca/",
+  "librarycard": "https://www.guelphpl.ca/librarycard/"
+ },
+ "agents": [
+  {
+   "page": "digital-library",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "digital-library",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "digital-library",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "home",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "home",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "home",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "librarycard",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "librarycard",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "librarycard",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  }
+ ],
+ "tokens": {
+  "input": 0,
+  "output": 0
+ },
+ "seconds": 0.6,
+ "agent_mode": "prompts from agents.py (evidence reused from run 1) filled by 9 fresh Claude Code subagents, one per page and section, with no access to baseline/ or run 1; checked with agents.check(); all 9 valid on the first attempt"
+}

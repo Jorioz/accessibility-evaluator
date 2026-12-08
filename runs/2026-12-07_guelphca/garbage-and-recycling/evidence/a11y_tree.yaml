@@ -1,0 +1,259 @@
+- link "Skip to content":
+  - /url: "#wp--skip-link--target"
+- banner:
+  - link "City of Guelph":
+    - /url: /
+    - img "City of Guelph"
+  - search:
+    - text: Search
+    - searchbox "Search"
+    - button "Search":
+      - img
+  - navigation:
+    - list:
+      - listitem:
+        - link "Living ":
+          - /url: /living/
+      - listitem:
+        - link "Business ":
+          - /url: /business/
+      - listitem:
+        - link "City Government ":
+          - /url: /city-government/
+      - listitem:
+        - link "Careers":
+          - /url: /employment-careers/
+      - listitem:
+        - link "News":
+          - /url: https://guelph.ca/news/
+      - listitem:
+        - link "en English":
+          - /url: "#"
+          - img "en"
+          - text: English
+- main:
+  - link "Home":
+    - /url: https://guelph.ca/
+  - text: »
+  - link "Living in Guelph":
+    - /url: https://guelph.ca/living/
+  - text: »
+  - link "Climate Change and the Environment":
+    - /url: https://guelph.ca/living/environment/
+  - text: » Garbage and Recycling
+  - heading "Garbage and Recycling" [level=1]
+  - paragraph:
+    - text: Recycling is now collected and managed by WM, the collection contractor for Circular Materials. For customer service regarding your blue cart, including missed pick-ups, contact WM at 1-800-561-1655 (7:30 am to 6:00 pm, Monday to Friday) or canresidential@wm.com. Service alerts related to your blue cart are posted on the
+    - link "Guelph page of the Circular Materials website.":
+      - /url: https://www.circularmaterials.ca/resident-communities/guelph/
+  - paragraph:
+    - emphasis: For concerns or questions regarding your green or grey carts, please continue to contact waste@guelph.ca or 519-767-0598.
+  - button "Your current language is English, select an option to change.": English
+  - button "Share"
+  - heading "Calendar" [level=2]
+  - list:
+    - listitem:
+      - link "Calendar":
+        - /url: "#"
+    - listitem:
+      - link "Wizard":
+        - /url: "#"
+    - listitem:
+      - link "Waste Facility":
+        - /url: "#"
+    - listitem:
+      - link "Need help?":
+        - /url: "#"
+  - text: "Please type your home address:"
+  - combobox "Please type your home address:"
+  - status
+  - button "Search"
+  - link "Privacy":
+    - /url: "#"
+  - text: "|"
+  - link "Terms of Service":
+    - /url: "#"
+  - text: "|"
+  - link "Cookie Policy":
+    - /url: "#"
+  - link "List of Materials":
+    - /url: https://guelph.ca/living/environment/garbage-and-recycling/#!rc-cpage=wizard_material_list
+  - text: Powered by
+  - link "ReCollect":
+    - /url: https://routeware.com/solutions/customer-operations/customer-education-outreach/
+    - img "ReCollect"
+  - heading "Latest Updates" [level=2]
+  - list:
+    - listitem:
+      - link "Some City rates and fees changing January 1":
+        - /url: https://guelph.ca/2025/12/some-city-rates-and-fees-changing-january-1-3/
+      - time: December 22, 2025
+    - listitem:
+      - link "Guelph residents can recycle all packaging starting January 1, 2026":
+        - /url: https://guelph.ca/2025/12/guelph-residents-can-recycle-all-packaging-starting-january-1-2026/
+      - time: December 18, 2025
+    - listitem:
+      - link "Keep Mattresses out of The Landfill":
+        - /url: https://guelph.ca/2025/03/keep-mattresses-out-of-the-landfill/
+      - time: March 19, 2025
+  - link "More Garbage and Recycling News":
+    - /url: /category/environment/garbage-and-recycling/
+  - heading "What’s My Collection Day?" [level=2]
+  - paragraph: "To print your collection calendar: enter your address, select ‘calendar’ and click ‘print calendar’."
+  - heading "Sign up for Reminders!" [level=2]
+  - paragraph: Use the Guelph Waste app to sign up for email or phone reminders about your waste collection schedule.
+  - paragraph: Download the free mobile app for Apple or Google devices.
+  - figure:
+    - link "Download the Guelph Waste app for Android from the Google Play Store":
+      - /url: https://play.google.com/store/apps/details?id=ca.guelph.recollect.waste&utm_source=guelphca&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1
+      - img "Download the Guelph Waste app for Android from the Google Play Store"
+  - figure:
+    - link "Download the Guelph Waste app for iOS from the Apple App Store":
+      - /url: https://itunes.apple.com/app/id1354015207?utm_source=guelphca
+      - img "Download the Guelph Waste app for iOS from the Apple App Store"
+  - link "Solid Waste Management Master Plan":
+    - /url: /plans-and-strategies/solid-waste-management-master-plan/
+  - link "How to Sort Garbage and Recycling in Guelph":
+    - /url: https://guelph.ca/living/environment/garbage-and-recycling/preparing-waste/
+  - separator
+  - heading "Yes, We Look Through Your Garbage" [level=2]
+  - paragraph: The City of Guelph inspects and audits residential waste carts on a random basis throughout the year. Our Waste Management by-law (2019)-20392 authorizes City staff or contractors working for the City to look through waste carts placed at the curb to see if people are sorting their waste properly. Staff or contractors will always carry identification.
+  - heading "What Are We Looking for?" [level=3]
+  - paragraph:
+    - text: We’re looking for anything that might be in the wrong cart. That includes items that don’t belong in any of your carts like
+    - link "household hazardous waste":
+      - /url: /web/20230715002923/https://guelph.ca/living/environment/garbage-and-recycling/household-hazardous-waste/
+    - text: . We use this information to understand how often people mis-sort items and whether there are common items that enhanced communication could address. Proper sorting keeps the people who collect and sort your garbage safe, and helps avoid high tax increases by minimizing interruptions at the sorting facility due to mis-sorted items. In some cases, after someone has checked your carts they’ll leave some information like a door hanger or brochure to let you know if something was out of place so you know the right place for it next time. And if you’re sorting right, we may just want to say we noticed and we appreciate your efforts. Thanks for being a good sort, Guelphites!
+  - paragraph:
+    - text: Questions about sorting? Visit the City’s
+    - link "Waste Wizard":
+      - /url: /living/environment/garbage-and-recycling/curbside-collection/preparing-waste/
+    - text: .
+  - paragraph:
+    - link "Updated sorting guide, effective January 2026":
+      - /url: https://guelph.ca/wp-content/uploads/Waste-Sorting-Guide_January-2026.pdf
+  - heading "For More Information" [level=2]
+  - paragraph:
+    - text: "Solid Waste Resources 519-767-0598; TTY: 519-826-9771"
+    - link "waste@guelph.ca":
+      - /url: mailto:waste@guelph.ca
+  - paragraph:
+    - text: Please tell us about your experience.
+    - link "Take this survey to help us continue improving City services":
+      - /url: https://forms.office.com/pages/responsepage.aspx?id=yzIx95SWVke3ASKtw7OIt2q7hHR-fjlIpU-kKvcpmopUNTUwQjVXUkdEWks0TjhJQUJFMFBBNzY3OCQlQCN0PWcu
+    - text: .
+  - text: Garbage and Recycling
+  - list:
+    - listitem:
+      - link "Blue Box Changes":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/blue-box-changes-in-2025/
+    - listitem:
+      - link "Circular Economy":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/circulareconomy/
+    - listitem:
+      - link "Clothing Donation Locations":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/clothing-donation-locations/
+    - listitem:
+      - link "Compost at Home or at Work":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/home-composting/
+    - listitem:
+      - link "Construction, Renovation and Demolition Waste Management Guidebook":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/construction-renovation-and-demolition-waste-management-guidebook/
+    - listitem:
+      - link "Donate Plastic Bags and Reusable Shopping Bags":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/donate-plastic-bags-and-reusable-shopping-bags/
+    - listitem:
+      - link "Downtown Waste Collection":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/downtown-waste-collection/
+    - listitem:
+      - link "Goods Exchange Weekends in Guelph":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/goods-exchange-weekend/
+    - listitem:
+      - link "How to Dispose of Furniture, Appliances, Large Items":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/large-item-collection/
+    - listitem:
+      - link "How to Dispose of Household Hazardous Waste":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/household-hazardous-waste/
+    - listitem:
+      - link "How to Dispose of Restaurant Grease and Oil":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/how-to-dispose-of-restaurant-grease-and-oil/
+    - listitem:
+      - link "How to Sort Garbage and Recycling in Guelph":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/preparing-waste/
+    - listitem:
+      - link "Multi-Residential Waste Collection":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/multi-residential/
+    - listitem:
+      - link "Recycle Your Bike, or Get a Used Bike Free":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/bike-reuse-program/
+    - listitem:
+      - link "Single-Use Items Reduction Strategy and Ban":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/single-use-items-reduction-strategy-and-ban/
+    - listitem:
+      - link "Waste Cart Orders and Repairs":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/cart-requests-repairs-exchanges/
+    - listitem:
+      - link "Waste Collection for Businesses and Organizations":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/waste-collection-for-businesses/
+    - listitem:
+      - link "Waste Collection Schedule":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/waste-collection-schedule/
+    - listitem:
+      - link "Waste Resource Innovation Centre":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/waste-resource-innovation-centre/
+    - listitem:
+      - link "Waste Resource Innovation Centre Public Liaison Committee":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/wric-plc/
+    - listitem:
+      - link "What Happens to Guelph’s Waste?":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/what-happens-to-guelphs-waste/
+    - listitem:
+      - link "Yard Waste":
+        - /url: https://guelph.ca/living/environment/garbage-and-recycling/yard-waste/
+- contentinfo:
+  - figure:
+    - img "City of Guelph"
+  - paragraph:
+    - strong: City of Guelph
+    - text: 1 Carden Street Guelph, Ontario N1H 3A1
+    - link "519-822-1260":
+      - /url: tel:519-822-1260
+    - text: TTY
+    - link "519-826-9771":
+      - /url: tel:5198269771
+    - link "info@guelph.ca":
+      - /url: mailto:info@guelph.ca
+  - list:
+    - listitem:
+      - link "Accessibility":
+        - /url: https://guelph.ca/living/accessibility/
+    - listitem:
+      - link "Contact":
+        - /url: /contact/
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy/
+    - listitem:
+      - link "Sitemap":
+        - /url: /sitemap/
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/guelph.ca
+    - img "Bluesky"
+  - link "Facebook":
+    - /url: https://facebook.com/cityofguelph
+    - img "Facebook"
+  - link "Instagram":
+    - /url: https://www.instagram.com/cityofguelph/
+    - img "Instagram"
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/company/city-of-guelph
+    - img "LinkedIn"
+  - link "X":
+    - /url: https://x.com/cityofguelph
+    - img "X"
+  - link "YouTube":
+    - /url: https://youtube.com/user/cityofguelph
+    - img "YouTube"
+  - link "Have Your Say":
+    - /url: https://haveyoursay.guelph.ca/en/
+    - img "Have Your Say"

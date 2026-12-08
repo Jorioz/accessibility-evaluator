@@ -1,0 +1,43 @@
+{
+ "url": "https://guelph.ca/living/environment/garbage-and-recycling/",
+ "final_url": "https://guelph.ca/living/environment/garbage-and-recycling/",
+ "collected": "2026-12-07T23:43:03",
+ "browser": "chromium (Playwright)",
+ "axe_version": "4.14.1",
+ "tab_stops": 30,
+ "screenshots": {
+  "desktop": [
+   "desktop_1.jpg",
+   "desktop_2.jpg"
+  ],
+  "w320": [
+   "w320_1.jpg",
+   "w320_2.jpg",
+   "w320_3.jpg",
+   "w320_4.jpg",
+   "w320_5.jpg"
+  ],
+  "w320_horizontal_scroll": false,
+  "zoom200": [
+   "zoom200_1.jpg",
+   "zoom200_2.jpg",
+   "zoom200_3.jpg",
+   "zoom200_4.jpg",
+   "zoom200_5.jpg",
+   "zoom200_6.jpg",
+   "(page continues: only the first 4800px of 4859px were captured)"
+  ],
+  "zoom200_horizontal_scroll": false
+ },
+ "warnings": [],
+ "timings_s": {
+  "load": 5.3,
+  "probe": 0.2,
+  "axe": 0.5,
+  "screens_desktop": 0.2,
+  "tab_log": 10.0,
+  "screens_responsive": 11.3,
+  "form_test": 11.6
+ },
+ "total_s": 39.8
+}

@@ -1,0 +1,407 @@
+- link "Skip to main navigation":
+  - /url: "#header_main_nav"
+- link "Skip to search":
+  - /url: "#desktop_search_form"
+- link "Skip to content":
+  - /url: "#content-start"
+- banner:
+  - combobox "Language Translate Widget":
+    - option "Select Language" [selected]
+    - option "Amharic"
+    - option "Arabic"
+    - option "Chinese (Simplified)"
+    - option "Czech"
+    - option "Dutch"
+    - option "Filipino"
+    - option "French (Canada)"
+    - option "German"
+    - option "Gujarati"
+    - option "Hindi"
+    - option "Hungarian"
+    - option "Italian"
+    - option "Japanese"
+    - option "Korean"
+    - option "Nepali"
+    - option "Persian"
+    - option "Polish"
+    - option "Portuguese (Brazil)"
+    - option "Punjabi (Gurmukhi)"
+    - option "Russian"
+    - option "Serbian"
+    - option "Somali"
+    - option "Spanish"
+    - option "Swahili"
+    - option "Tamil"
+    - option "Tigrinya"
+    - option "Turkish"
+    - option "Ukrainian"
+    - option "Urdu"
+    - option "Vietnamese"
+  - text: Powered by
+  - link "Google TranslateTranslate":
+    - /url: https://translate.google.com
+    - img "Google Translate"
+    - text: Translate
+  - button "Hours & Locations"
+  - button "Help"
+  - button "User Log In / My GPL."
+  - link "Guelph Public Library":
+    - /url: https://www.guelphpl.ca
+    - img "Guelph Public Library"
+  - search:
+    - text: Search the
+    - combobox "Search the":
+      - option "Catalogue" [selected]
+      - option "Website"
+      - option "FAQs"
+      - option "Events"
+    - text: by
+    - combobox "by":
+      - option "Keyword" [selected]
+      - option "Title"
+      - option "Author"
+      - option "Subject"
+      - option "Series"
+      - option "Tag"
+      - option "List"
+      - option "User"
+      - option "Broadened Keyword"
+    - searchbox "Enter search term"
+    - button "Search"
+    - link "Advanced Search":
+      - /url: https://guelphpl.bibliocommons.com/search
+  - navigation:
+    - list:
+      - listitem:
+        - button "Browse the library"
+      - listitem:
+        - button "Programs and events"
+      - listitem:
+        - link "Digital library":
+          - /url: https://www.guelphpl.ca/digital-library
+      - listitem:
+        - button "Services"
+      - listitem:
+        - link "Get a library card":
+          - /url: https://www.guelphpl.ca/library-cards
+- main:
+  - text: 1 message from the library
+  - list:
+    - listitem:
+      - text: The accessible lift for the Main Library Program Room is out of service. We're adjusting some of our program locations to make them accessible for everyone.
+      - link "Learn more":
+        - /url: https://www.guelphpl.ca/news/some-main-library-programs-shift-to-alternative-spaces-while-program-room-lift-is-out-of-service/
+      - text: .
+      - button "Read more"
+      - button "Close message 1 of 1"
+  - article:
+    - heading "Get a Library card" [level=1]
+    - complementary:
+      - navigation "Your Library top nav":
+        - list:
+          - listitem:
+            - link "About us":
+              - /url: https://www.guelphpl.ca/about-us/
+          - listitem:
+            - link "Career opportunities":
+              - /url: https://www.guelphpl.ca/careers/
+          - listitem:
+            - link "Donate":
+              - /url: https://www.guelphpl.ca/donate/
+          - listitem:
+            - link "Get a Library card":
+              - /url: https://www.guelphpl.ca/librarycard/
+          - listitem:
+            - link "Library Board":
+              - /url: https://www.guelphpl.ca/library-board/
+            - list:
+              - listitem:
+                - link "Agendas and minutes":
+                  - /url: https://www.guelphpl.ca/agendas-and-minutes/
+              - listitem:
+                - link "Become a board member":
+                  - /url: https://www.guelphpl.ca/become-a-board-member/
+          - listitem:
+            - link "New Central Library":
+              - /url: https://www.guelphpl.ca/newcentrallibrary/
+          - listitem:
+            - link "Newsroom":
+              - /url: https://www.guelphpl.ca/newsroom/
+          - listitem:
+            - link "Policies":
+              - /url: https://www.guelphpl.ca/policies/
+          - listitem:
+            - link "Truth and reconciliation":
+              - /url: https://www.guelphpl.ca/truth-and-reconciliation/
+    - heading "Register for a Guelph Public Library card" [level=2]
+    - paragraph:
+      - text: Visit any Guelph Public Library
+      - link "location":
+        - /url: https://guelphpl.bibliocommons.com/v2/locations
+      - text: to get a permanent library card.
+    - heading "How to get an adult card:" [level=3]
+    - list:
+      - listitem:
+        - text: "Show identification with your name and address. Acceptable identification includes:"
+        - list:
+          - listitem: Driver’s License or Ontario Photo Card
+          - listitem:
+            - text: Health Card
+            - strong: "*"
+          - listitem:
+            - text: Passport
+            - strong: "*"
+          - listitem:
+            - text: Birth Certificate
+            - strong: "*"
+          - listitem:
+            - text: Social Insurance Card
+            - strong: "*"
+          - listitem:
+            - text: Credit Card
+            - strong: "*"
+          - listitem: Utility bill or personal mail with current postmark (no more than two weeks old)
+          - listitem: Tax or lease receipt
+          - listitem: Rental agreement
+          - listitem: Report card or Student ID card
+    - paragraph:
+      - strong: "*"
+      - emphasis: A document showing your current address is also required.
+    - list:
+      - listitem: Guelph property owners should show proof of ownership
+    - heading "How to get a children's card:" [level=3]
+    - list:
+      - listitem: Children under age 13 must be with their parent/guardian to get a card.
+      - listitem: Parents/guardian must show identification with their name and address.
+      - listitem: Parents/guardian are not required to have a Guelph Public Library card.
+    - heading "How to get a digital access card:" [level=3]
+    - paragraph: Digital access cards provide access to two physical items (books or DVDs) as well as full access to our digital library collection.
+    - list:
+      - listitem: Show identification with your name.
+    - heading "How to get an extended access card:" [level=3]
+    - paragraph:
+      - text: People with disabilities can request an extended access card for longer loan periods.
+      - link "Contact the library":
+        - /url: https://www.guelphpl.ca/contact-us/
+      - text: to apply.
+    - heading "If you do not live in Guelph" [level=3]
+    - paragraph: You can get a free Reciprocal Borrowing membership if you have a library card at Cambridge Public Library, Wellington County Public Library, Waterloo Public Library, and Milton Public Library. Please show identification with your name and address along with your Cambridge Public library card, Wellington County Library card, Waterloo Public Library card, and Milton Public Library card.
+    - paragraph: If you live outside the reciprocal borrowing areas, then non-resident memberships cost $50 for six months or $100 for one year.
+    - heading "What you can do with your library card:" [level=2]
+    - list:
+      - listitem: Borrow library materials
+      - listitem:
+        - text: Place holds and create list in the
+        - link "public catalogue":
+          - /url: https://guelphpl.bibliocommons.com/
+      - listitem:
+        - text: Request materials from other library systems through our
+        - link "Interlibrary Loans Department":
+          - /url: https://www.guelphpl.ca/suggestrequest/
+      - listitem: Download eBooks, eAudiobooks, movies and music
+      - listitem: Search our Online Resources.
+      - listitem: Register for programs
+      - listitem: Access library computers
+    - paragraph: By providing an email, you are agreeing to receive Guelph Public Library communications relating to your library account, library services and library program offerings.
+    - heading "Library PIN" [level=3]
+    - paragraph: Library PINs are required to access your online account and the online resources. The default PIN is the last 4 digits of your phone number. You can change the default password online to your own secure password by logging in to your account.
+    - heading "Borrowing" [level=2]
+    - paragraph:
+      - text: For specific due dates, you can check your
+      - link "account opens in new window":
+        - /url: https://guelphpl.bibliocommons.com/
+        - text: account , opens a new window
+      - text: online.
+    - table:
+      - rowgroup:
+        - row "Item Borrowed Loan Period Renewals":
+          - cell "Item Borrowed":
+            - strong: Item Borrowed
+          - cell "Loan Period":
+            - strong: Loan Period
+          - cell "Renewals":
+            - strong: Renewals
+        - row "Audiobooks, Binoculars, Board Games, Books, Cognitive Care Kit, Compact Discs, Disc Golf Sets, DVD & Blu-Ray, Kill a watt power meter, Knitting needles, Launchpads, Magazines, Pedometer, Playaways, Puzzles, STEM Kits, Video Games 2 weeks 3":
+          - cell "Audiobooks, Binoculars, Board Games, Books, Cognitive Care Kit, Compact Discs, Disc Golf Sets, DVD & Blu-Ray, Kill a watt power meter, Knitting needles, Launchpads, Magazines, Pedometer, Playaways, Puzzles, STEM Kits, Video Games"
+          - cell "2 weeks"
+          - cell "3"
+        - row "Parks Pass 1 week 0":
+          - cell "Parks Pass"
+          - cell "1 week"
+          - cell "0"
+        - row "Mobile hotspots, Quick Pick books 1 week 0":
+          - cell "Mobile hotspots, Quick Pick books"
+          - cell "1 week"
+          - cell "0"
+        - row "Book Club Kit 6 weeks 3":
+          - cell "Book Club Kit"
+          - cell "6 weeks"
+          - cell "3"
+    - heading "Automatic renewal of library materials" [level=3]
+    - paragraph:
+      - text: Any library materials borrowed go through an automatic renewal process two days before an item is due. Items will automatically renew for a maximum of 3 times. The following items
+      - strong: will not
+      - text: "be automatically renewed:"
+    - list:
+      - listitem: Items that are on hold
+      - listitem: Mobile hotspots
+      - listitem: Parks Passes
+      - listitem: Quick Picks
+      - listitem: Quick Reads
+      - listitem: Interlibrary loan materials
+    - heading "Notices" [level=3]
+    - heading "Delivery schedule of notices" [level=4]
+    - table:
+      - rowgroup:
+        - row "Notice type Format Delivery schedule":
+          - cell "Notice type":
+            - strong: Notice type
+          - cell "Format":
+            - strong: Format
+          - cell "Delivery schedule":
+            - strong: Delivery schedule
+        - row "Hold pickup notice Email/text 6 a.m. next day":
+          - cell "Hold pickup notice"
+          - cell "Email/text"
+          - cell "6 a.m. next day"
+        - row "Hold pickup notice Phone call Same day (after 12 noon)":
+          - cell "Hold pickup notice"
+          - cell "Phone call"
+          - cell "Same day (after 12 noon)"
+        - row "Almost overdue courtesy Email 2 days before due (3 days between notices)":
+          - cell "Almost overdue courtesy"
+          - cell "Email"
+          - cell "2 days before due (3 days between notices)"
+        - row "Overdue notice Email/phone/text 1 day overdue":
+          - cell "Overdue notice"
+          - cell "Email/phone/text"
+          - cell "1 day overdue"
+        - row "Second overdue notice Email/phone/text 7 days overdue":
+          - cell "Second overdue notice"
+          - cell "Email/phone/text"
+          - cell "7 days overdue"
+        - row "Third overdue notice Email/phone/text 14 days overdue":
+          - cell "Third overdue notice"
+          - cell "Email/phone/text"
+          - cell "14 days overdue"
+        - row "Replacement item Email/phone/text 21 days overdue":
+          - cell "Replacement item"
+          - cell "Email/phone/text"
+          - cell "21 days overdue"
+        - row "Referral to Collection Agency Mailed letter 30 days after fees exceed $125 +$15":
+          - cell "Referral to Collection Agency"
+          - cell "Mailed letter"
+          - cell "30 days after fees exceed $125 +$15"
+    - heading [level=4]
+    - heading "Lost/damaged items" [level=2]
+    - paragraph: Items that are 21 days overdue are considered lost and will be charged to your library account.
+    - paragraph: Items returned in damaged condition are subject to a replacement cost and processing fee of $10.00. All damaged, lost and incomplete items are charged a $10 processing fee.
+    - paragraph: If a lost item has been paid for and is later found and returned within six months of being marked as lost, we will refund the replacement cost. However, the $10 processing fee is non-refundable.
+    - paragraph: The library uses a collection agency to recover outstanding accounts exceeding $125.00 for more than 30 days. Library accounts that are sent to a collection agency are subject to an additional $15 charge.
+    - heading "How to pay for lost or damaged items" [level=3]:
+      - strong: How to pay for lost or damaged items
+    - paragraph:
+      - text: You can pay replacement charges with cash, debit, or credit in person at any of our locations. Online payment can be made through your library account, see this
+      - link "FAQ to learn more.":
+        - /url: https://www.guelphpl.ca/faq/my-gpl-library-account/#online-payment-2
+    - heading "Lost or stolen cards" [level=3]
+    - paragraph: If you lose your card, contact the library immediately. You are responsible for items borrowed on your card before the library is notified of your card's loss. To get a new card, bring your identification to any library location.
+    - heading "Contact us" [level=2]
+    - link "519-824-6220":
+      - /url: tel:+15198246220
+    - link "askus@guelphpl.ca":
+      - /url: mailto:askus@guelphpl.ca
+- contentinfo:
+  - heading "Footer Menu" [level=2]
+  - list:
+    - listitem:
+      - link "Guelph Public Library on Facebook":
+        - /url: https://www.facebook.com/GuelphLibrary/
+    - listitem:
+      - link "Guelph Public Library on Instagram":
+        - /url: https://www.instagram.com/guelphpubliclibrary/?hl=en
+    - listitem:
+      - link "Guelph Public Library on Youtube":
+        - /url: https://www.youtube.com/user/GuelphPublicLibrary
+  - heading "Your Library" [level=3]
+  - list:
+    - listitem:
+      - link "About us":
+        - /url: https://www.guelphpl.ca/about-us/
+    - listitem:
+      - link "Accessibility":
+        - /url: https://www.guelphpl.ca/accessibility/
+    - listitem:
+      - link "Get a Library card":
+        - /url: https://www.guelphpl.ca/librarycard/
+    - listitem:
+      - link "Library Board":
+        - /url: https://www.guelphpl.ca/library-board/
+    - listitem:
+      - link "Policies":
+        - /url: https://www.guelphpl.ca/policies/
+    - listitem:
+      - link "Truth and reconciliation":
+        - /url: https://www.guelphpl.ca/truth-and-reconciliation/
+    - listitem:
+      - link "Central Library Public Art":
+        - /url: https://www.guelphpl.ca/central-library-public-art/
+  - heading "Stay informed" [level=3]
+  - list:
+    - listitem:
+      - link "New Central Library":
+        - /url: https://www.guelphpl.ca/newcentrallibrary/
+    - listitem:
+      - link "Newsroom":
+        - /url: https://www.guelphpl.ca/newsroom/
+  - heading "Get involved" [level=3]
+  - list:
+    - listitem:
+      - link "Career opportunities":
+        - /url: https://www.guelphpl.ca/careers/
+    - listitem:
+      - link "Donate":
+        - /url: https://www.guelphpl.ca/donate/
+    - listitem:
+      - link "Friends of the Guelph Public Library":
+        - /url: https://fgpl.ca/
+    - listitem:
+      - link "Volunteer":
+        - /url: https://www.guelphpl.ca/volunteer/
+  - heading "Connect" [level=3]
+  - list:
+    - listitem:
+      - link "Contact us":
+        - /url: https://www.guelphpl.ca/contact/
+    - listitem:
+      - link "Hours and locations":
+        - /url: https://guelphpl.bibliocommons.com/v2/locations
+    - listitem:
+      - link "Ask a Librarian":
+        - /url: https://chat.mosio.com/par/chat/new_chat/GuelphPublicLibrary
+    - listitem:
+      - link "Attend a program":
+        - /url: https://guelphpl.bibliocommons.com/v2/events
+    - listitem:
+      - link "Newsletter sign up":
+        - /url: https://www.guelphpl.ca/preferences-for-customization
+    - listitem:
+      - link "Share your story":
+        - /url: https://www.guelphpl.ca/shareyourstory/
+  - heading "Contact the Library" [level=3]
+  - text: Guelph Public Library 100 Norfolk St Guelph ON N1H 4J6
+  - link "519-824-6220":
+    - /url: tel:5198246220
+  - link "Contact Us":
+    - /url: https://www.guelphpl.ca/contact-us/
+  - link "Terms of Use , opens a new window":
+    - /url: http://guelphpl.bibliocommons.com/info/terms
+  - link "Privacy Statement , opens a new window":
+    - /url: http://guelphpl.bibliocommons.com/info/privacy
+  - link "Accessibility Statement , opens a new window":
+    - /url: https://guelphpl.bibliocommons.com/info/accessibility/
+  - text: © 2026 Guelph Public Library
+  - paragraph: Powered by BiblioCommons.
+  - paragraph: "BiblioWeb: app06 Version 4.39.1 Last updated 2026/12/02 08:49"
+- button "Open chat"
+- img

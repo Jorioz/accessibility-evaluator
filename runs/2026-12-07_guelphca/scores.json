@@ -1,0 +1,623 @@
+{
+ "site": "2026-12-07_guelphca",
+ "source": "runs\\2026-12-07_guelphca",
+ "generated": "2026-12-07T23:44:54",
+ "pages": [
+  {
+   "page": "contact",
+   "url": "https://guelph.ca/contact/",
+   "sections": {
+    "see_it": {
+     "label": "See it",
+     "earned": 7.5,
+     "max": 9.0,
+     "full_max": 9.0,
+     "checks": [
+      {
+       "id": "S1",
+       "question": "Do all informative images have meaningful alt text, and decorative images an empty alt (`alt=\"\"`)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Blind / screen reader users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "All visible informative images have meaningful alt: header and footer logos alt=\"City of Guelph\" (header one links to home), and all 7 footer social icon links have alt naming the destination (\"Bluesky\", \"Facebook\", \"Instagram\", \"LinkedIn\", \"X\", \"YouTube\", \"Have Your Say\"); axe image-alt passed. Minor best-practice note only: the language flag images use language codes as alt (e.g. alt=\"en\" next to the visible text \"English\"), which is redundant rather than missing alt.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S2",
+       "question": "Does body text have at least 4.5:1 contrast against its background (3:1 for large text)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.4.3 (Level AA) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Low vision, colour-blind users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "3",
+       "evidence": "axe color-contrast passed with no violations; the one incomplete item (`a[data-a11y-ix=\"87\"]` \"English\" language switcher) is white text on the near-black nav bar in the screenshot, clearly well above 4.5:1. Body text is black on white or light grey table rows, links are dark blue, and the footer is white on dark grey.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S3",
+       "question": "Are headings, lists, tables and landmarks marked up with proper semantic HTML?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "Overall structure is sound: one h1 \"Contact Us\", logical h2/h3 order with no menu headings before the h1, all 13 contact tables use `<th>` in `<thead>`, and main/header/footer/aside landmarks exist. Isolated issues: (1) the sidebar box title \"Contact Us\" is styled as a heading (19.32px bold) but coded as `<div class=\"custom-page-title\">`, so the aside's link list has no heading; (2) the 7 footer social icon links (Bluesky to Have Your Say) form a visual group but are not in a `<ul>` (only 2 non-menu lists exist on the page); (3) the \"Home \u00bb Contact Us\" breadcrumb is not in a `<nav>` (the only `<nav>` is the header menu); (4) axe `region` flags 1 block of content outside any landmark (`.wp-block-column:nth-child(1) > .wp-block-group`).",
+       "fix": "Change `<div class=\"custom-page-title\">Contact Us</div>` in the aside to `<h2 class=\"custom-page-title\">`; wrap the footer social links in `<ul>`/`<li>`; wrap the breadcrumb in `<nav aria-label=\"Breadcrumb\">`; move the flagged `.wp-block-group` inside the `<footer>` or `<main>` landmark.",
+       "points": 1.5
+      }
+     ],
+     "priorities": [
+      "S3 (Partial, High): Code the sidebar title `div.custom-page-title` as an `<h2>`, put the footer social links in a `<ul>`, wrap the breadcrumb in `<nav aria-label=\"Breadcrumb\">`, and move the content block flagged by axe `region` inside a landmark."
+     ]
+    },
+    "use_it": {
+     "label": "Use it",
+     "earned": 3.5,
+     "max": 8.0,
+     "full_max": 8.0,
+     "checks": [
+      {
+       "id": "U1",
+       "question": "Can every link, button and control be reached and operated with the keyboard alone?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard, switch and screen reader users",
+       "result": "Partial",
+       "confidence": "Low",
+       "score_field": "1.5",
+       "evidence": "All visible content links, the search field and the Search `<button>` are native and appear in the Tab order (stops 1-30 follow HTML order). Two problems remain. (1) The main-nav dropdowns \"Living\", \"Business\" and \"City Government\" (shown with a chevron) have hidden submenus (e.g. \"Arts and Culture\", \"Guelph Museums\", \"Market Square\" marked [hidden]). Tab goes straight from \"Living\" (stop 5) to \"Business\" (stop 6), with no separate toggle button, so the submenu links seem to open only on hover and cannot be reached by keyboard. (2) The language switcher is a custom control: `<a href=\"#\">` \"English\" (stop 10) inside `<div class=\"gt_switcher notranslate\">`, which has cursor:pointer but cannot take focus. Nothing in the evidence shows it opens with Enter/Space or closes with Esc. The log covers only 30 of about 119 focusable elements.",
+       "fix": "Add a `<button aria-expanded=\"false\" aria-controls=\"...\">` toggle next to each of the \"Living\", \"Business\" and \"City Government\" nav links that opens the submenu on Enter/Space and closes it on Esc. Rebuild the GTranslate \"English\" switcher as a native `<button aria-expanded>` (or a `<select>`) that works with Enter, Space and Esc.",
+       "points": 1.5
+      },
+      {
+       "id": "U3",
+       "question": "Is a visible focus indicator shown on every focused element?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.4.7 (Level AA) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard users",
+       "result": "Fail",
+       "confidence": "High",
+       "score_field": "0",
+       "evidence": "The CSS rule `a:active, a:focus, img:active, img:focus {outline: none !important; border-style: none !important}` removes the focus outline from every link. Only the skip link (stop 1), the search input and button (stops 3-4) and the top nav links (stops 5-9, light-blue `box-shadow` glow) show focus. 22 of 30 logged stops show no visible change: \"City of Guelph\" logo (stop 2), \"English\" (stop 10), \"Home\" (stop 11), \"Report a Problem\" (stop 13, border-color changes but nothing is visible), and every content link in stops 12 and 14-30 (e.g. \"info@guelph.ca\", \"mail slot at the front of City Hall\", \"ServiceGuelph\", \"recreation@guelph.ca\", \"Guelph Transit\"). For these the log shows only `outline-offset` changed with `outline none`, and the screenshots match the unfocused state. Since the rule applies to all `<a>`, the rest of the page's roughly 90 content and footer links are affected too.",
+       "fix": "Remove `outline: none !important` from the `a:focus, img:focus` rule and add a visible style such as `a:focus-visible { outline: 3px solid #1a5490; outline-offset: 2px; }` (use a light colour, e.g. `#fff`, on the dark nav bar and the blue header).",
+       "points": 0.0
+      },
+      {
+       "id": "U6",
+       "question": "Is there a skip link or landmarks to bypass repeated navigation?",
+       "section": "use_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Keyboard, screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "2",
+       "evidence": "The first Tab stop is a visible \"Skip to content\" link (href=#wp--skip-link--target, target exists, shown in tab_01). The page also has `<header>`, `<nav>`, `<main>`, `<aside>` and `<footer>` landmarks. axe `bypass` and `skip-link` pass.",
+       "fix": "None",
+       "points": 2.0
+      }
+     ],
+     "priorities": [
+      "U3: Remove `outline: none !important` from `a:focus, img:focus` and add a visible `:focus-visible` outline for all links, including the logo, \"English\", \"Home\", \"Report a Problem\" and every content link.",
+      "U1: Make the \"Living\", \"Business\" and \"City Government\" submenus reachable with toggle buttons that work with Enter, Space and Esc, and rebuild the \"English\" language switcher as a native button or select."
+     ]
+    },
+    "understand_it": {
+     "label": "Understand it",
+     "earned": 7.0,
+     "max": 7.0,
+     "full_max": 7.0,
+     "checks": [
+      {
+       "id": "D1",
+       "question": "Do all form fields have visible labels or instructions tied to the input?",
+       "section": "understand_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "3.3.2 / 1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "3",
+       "evidence": "The only form field is the header search box (`#wp-block-search__input-1`, type=search), which has a programmatically linked visually-hidden `<label>` \"Search\", a visible \"Search\" placeholder and an adjacent \"Search\" submit button; axe `label` passes and an empty submit gives the browser message \"Please fill out this field.\"",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "D3",
+       "question": "Is each link's purpose clear from its text (no bare \"click here\" or \"read more\")?",
+       "section": "understand_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.4 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "2",
+       "evidence": "All 206 links have descriptive names (department/facility names, email addresses, phone numbers); there are no \"click here\"/\"read more\" links and no same-name links going to different places; the 8 image-only links (logo, social icons, \"Have Your Say\") have accessible names; the one domain-text link \"guelph.ca\" is made clear by its sentence (\"online services at guelph.ca\"); axe `link-name` passes.",
+       "fix": "None",
+       "points": 2.0
+      },
+      {
+       "id": "D6",
+       "question": "Does each page have a unique, descriptive `<title>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "2.4.2 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users, all users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<title>` is \"Contact us - City of Guelph\", which names the page and the site and matches the h1 \"Contact Us\".",
+       "fix": "None",
+       "points": 1.0
+      },
+      {
+       "id": "D7",
+       "question": "Is the page language set with a `lang` attribute on `<html>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "3.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<html lang=\"en-CA\">` is present and valid; axe `html-has-lang` and `html-lang-valid` pass.",
+       "fix": "None",
+       "points": 1.0
+      }
+     ],
+     "priorities": [
+      "None"
+     ]
+    }
+   },
+   "errors": [],
+   "earned": 18.0,
+   "max": 24.0,
+   "full_max": 24.0,
+   "percent": 75.0
+  },
+  {
+   "page": "garbage-and-recycling",
+   "url": "https://guelph.ca/living/environment/garbage-and-recycling/",
+   "sections": {
+    "see_it": {
+     "label": "See it",
+     "earned": 7.5,
+     "max": 9.0,
+     "full_max": 9.0,
+     "checks": [
+      {
+       "id": "S1",
+       "question": "Do all informative images have meaningful alt text, and decorative images an empty alt (`alt=\"\"`)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Blind / screen reader users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "All visible informative images have meaningful alt: header logo link \"City of Guelph\", app badges (\"Download the Guelph Waste app for Android from the Google Play Store\" / \"...for iOS from the Apple App Store\"), 7 footer social icon links (\"Bluesky\", \"Facebook\", \"Instagram\", \"LinkedIn\", \"X\", \"YouTube\", \"Have Your Say\"); the 4 ReCollect tab icons next to visible text correctly use `alt=\"\"`; axe `image-alt` passes. Only nit: the flag `img alt=\"en\"` duplicates the adjacent \"English\" link text.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S2",
+       "question": "Does body text have at least 4.5:1 contrast against its background (3:1 for large text)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.4.3 (Level AA) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Low vision, colour-blind users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "No axe color-contrast violations. The 6 incomplete items (the \"English\" language link, the two favicon-background external links, `#locale-menubutton`, `#social-menubutton`, `#rCw-title` \"Calendar\") could not be computed because of background images, but in the screenshots they are white text on the dark nav bar or dark green widget bar, or dark blue link text on white, and all appear to meet 4.5:1. Grey post dates and body text on white also look sufficient.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S3",
+       "question": "Are headings, lists, tables and landmarks marked up with proper semantic HTML?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "Main structure is sound: one h1 \"Garbage and Recycling\", logical h2/h3 order, news items and the 22 section links are coded as `<ul>`, no tables. Issues: (1) the sidebar title \"Garbage and Recycling\" (`<div class=\"custom-page-title\">`, 19.32px bold, shown as a dark header bar) looks like a heading but is a `<div>`; (2) that sidebar menu of 22 links is not inside a `<nav>` or `<aside>` landmark. The only `<nav>` is the header menu, so the breadcrumb trail (\"Home \u00bb Living in Guelph \u00bb Climate Change and the Environment \u00bb Garbage and Recycling\") is also outside any navigation landmark and is not coded as a list.",
+       "fix": "Change `div.custom-page-title` to `<h2>`. Wrap the sidebar link list in `<nav aria-label=\"Garbage and Recycling section\">`. Wrap the breadcrumb in `<nav aria-label=\"Breadcrumb\">` with an `<ol>`, and add `aria-label=\"Main\"` to the header `<nav>`.",
+       "points": 1.5
+      }
+     ],
+     "priorities": [
+      "S3: Recode `div.custom-page-title` as `<h2>`, wrap the sidebar menu in `<nav aria-label=\"Garbage and Recycling section\">`, and mark up the breadcrumb as `<nav aria-label=\"Breadcrumb\"><ol>\u2026</ol></nav>`."
+     ]
+    },
+    "use_it": {
+     "label": "Use it",
+     "earned": 2.0,
+     "max": 8.0,
+     "full_max": 8.0,
+     "checks": [
+      {
+       "id": "U1",
+       "question": "Can every link, button and control be reached and operated with the keyboard alone?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard, switch and screen reader users",
+       "result": "Fail",
+       "confidence": "Medium",
+       "score_field": "0",
+       "evidence": "The 4 view switches in the waste collection widget, `<a href=\"#\">` \"Calendar\", \"Wizard\", \"Waste Facility\" and \"Need help?\", all have `tabindex=\"-1\"` (focusable=no). The Tab log goes straight from \"Share\" (stop 16) to the address combobox (stop 17) and skips all four. None of them has tabindex 0 and they have no tab roles, so there is no roving-tabindex/arrow-key pattern. Keyboard users cannot open the Wizard, Waste Facility or Need help views, which blocks those tasks. Also unconfirmed: the widget's `<a role=\"button\" href=\"#\">` \"Search\" (stop 18) needs Space activation added by script; the `div.gt_switcher` \"English\" (cursor:pointer) is not focusable; the \"Living\", \"Business\" and \"City Government\" nav items have dropdown chevrons, but nothing shows their hidden submenus open from the keyboard; and nothing shows the language and \"Share\" `aria-haspopup` buttons close with Esc. Native header links, the search form and the content links are all reached in order.",
+       "fix": "Remove `tabindex=\"-1\"` from the Calendar/Wizard/Waste Facility/Need help links, or give them `role=\"tab\"` inside a `role=\"tablist\"` with roving `tabindex=\"0\"` on the active tab and arrow-key handling. Change `<a role=\"button\" href=\"#\">Search</a>` to a native `<button type=\"button\">`. Make the nav submenus open on keyboard focus/Enter with a toggle button using `aria-expanded`, and close the language/Share pop-ups on Esc.",
+       "points": 0.0
+      },
+      {
+       "id": "U3",
+       "question": "Is a visible focus indicator shown on every focused element?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.4.7 (Level AA) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard users",
+       "result": "Fail",
+       "confidence": "High",
+       "score_field": "0",
+       "evidence": "The CSS rule `a:active, a:focus, img:active, img:focus {outline: none !important; border-style: none !important}` removes the focus ring from links, and most links get nothing in its place. In the Tab log, 17 of 30 stops show only `outline-offset` changed with `outline none`: stop 2 (logo \"City of Guelph\"), 10 (\"English\"), 11-13 (breadcrumbs), 14 (\"Guelph page of the Circular Materials website.\"), 19-21 (\"Privacy\", \"Terms of Service\", \"Cookie Policy\"), 22 (\"List of Materials\"), 23 (\"ReCollect\"), 24-26 (Latest Updates links), and 28-29 (Google Play and App Store badges). The screenshots of these stops look the same as the unfocused page. Stop 27 (\"More Garbage and Recycling News\") loses its border on focus, so it looks less focused, not more. Stop 30 only changes border colour on a dark blue tile, which is barely visible. Visible indicators appear only on the search fields and buttons (stops 3, 4, 17, 18), the main nav glow (stops 5-9), the language/Share underline (stops 15-16) and the skip link (stop 1). The remaining ~42 links (sidebar, body links, footer) use the same `a:focus` rule, so the failure covers most of the page.",
+       "fix": "Replace `a:focus {outline: none !important}` with a visible style, e.g. `a:focus-visible, button:focus-visible {outline: 3px solid #005fcc !important; outline-offset: 2px;}`. Make sure the ring contrasts at least 3:1 against both the blue header and dark tiles, and stop removing the border on `.more-news` links on focus.",
+       "points": 0.0
+      },
+      {
+       "id": "U6",
+       "question": "Is there a skip link or landmarks to bypass repeated navigation?",
+       "section": "use_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Keyboard, screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "2",
+       "evidence": "The first Tab stop is a visible-on-focus \"Skip to content\" link to `#wp--skip-link--target`, and the target exists. The page also has `<header>`, `<nav>`, `<main>` and `<footer>` landmarks, and axe passes `bypass` and `skip-link`.",
+       "fix": "None",
+       "points": 2.0
+      }
+     ],
+     "priorities": [
+      "U1 (Fail, High): Remove `tabindex=\"-1\"` from the waste widget's Calendar/Wizard/Waste Facility/Need help links (or build them as a proper ARIA tablist with roving tabindex) so keyboard users can reach every view, and replace `<a role=\"button\" href=\"#\">Search</a>` with a native `<button>`.",
+      "U3 (Fail, High): Remove `outline: none !important` from the `a:focus, img:focus` rule and add a visible `:focus-visible` outline (at least 3:1 contrast) for all links, including breadcrumbs, body links, app badges, sidebar and footer links."
+     ]
+    },
+    "understand_it": {
+     "label": "Understand it",
+     "earned": 7.0,
+     "max": 7.0,
+     "full_max": 7.0,
+     "checks": [
+      {
+       "id": "D1",
+       "question": "Do all form fields have visible labels or instructions tied to the input?",
+       "section": "understand_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "3.3.2 / 1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "Both inputs have programmatic labels (axe `label` passes): the header search box (`#wp-block-search__input-1`, role=search form) has a visually-hidden `<label>` \"Search\" plus placeholder and a search submit button, and the waste-calendar address field has the visible label \"Please type your home address:\" next to a \"Search\" button.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "D3",
+       "question": "Is each link's purpose clear from its text (no bare \"click here\" or \"read more\")?",
+       "section": "understand_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.4 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "2",
+       "evidence": "No vague or URL-like link text; all visible links are descriptive (e.g. \"How to Dispose of Household Hazardous Waste\", \"More Garbage and Recycling News\") and image-only links have names (\"Download the Guelph Waste app for iOS from the Apple App Store\", \"Facebook\"); axe `link-name` passes. The two \"Privacy\" links (calendar widget footer vs site footer) are distinguished by their surrounding context.",
+       "fix": "None",
+       "points": 2.0
+      },
+      {
+       "id": "D6",
+       "question": "Does each page have a unique, descriptive `<title>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "2.4.2 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users, all users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<title>` is \"Garbage and Recycling - City of Guelph\", matching the h1 and identifying the site.",
+       "fix": "None",
+       "points": 1.0
+      },
+      {
+       "id": "D7",
+       "question": "Is the page language set with a `lang` attribute on `<html>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "3.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<html lang=\"en-CA\">` is present and valid (axe `html-has-lang` and `html-lang-valid` pass).",
+       "fix": "None",
+       "points": 1.0
+      }
+     ],
+     "priorities": [
+      "None"
+     ]
+    }
+   },
+   "errors": [],
+   "earned": 16.5,
+   "max": 24.0,
+   "full_max": 24.0,
+   "percent": 68.8
+  },
+  {
+   "page": "home",
+   "url": "https://guelph.ca/",
+   "sections": {
+    "see_it": {
+     "label": "See it",
+     "earned": 4.5,
+     "max": 9.0,
+     "full_max": 9.0,
+     "checks": [
+      {
+       "id": "S1",
+       "question": "Do all informative images have meaningful alt text, and decorative images an empty alt (`alt=\"\"`)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Blind / screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "No image is missing alt, and the important ones are meaningful: header and footer logo `alt=\"City of Guelph\"`, the Related Websites logos (\"Guelph Police Service\", \"Guelph Public Library\" and others), the social icons (\"Facebook\", \"YouTube\" and others) and \"Front of south end community centre\". However, the 16 decorative quick-link icons sit inside links that already have visible text, yet they have generic non-empty alt such as `alt=\"City Icon\"` (Book a Facility), `alt=\"Briefcase Icon\"`, `alt=\"Gavel Icon\"` and `alt=\"Water Icon\"`. Screen readers therefore read link names like \"City Icon Book a Facility\" (WCAG failure F39). Two Featured images repeat their link text: `img.wp-image-199819` `alt=\"Downtown Infrastructure Renewal Program\"` (axe image-redundant-alt) and `alt=\"Strategic Plan\"` next to the link text \"Guelph's Strategic Plan\". The language flag `alt=\"en\"` sits next to the text \"English\" and adds only a language code. That is about 19 noisy or redundant alts, while the informative images are covered.",
+       "fix": "Set `alt=\"\"` on the 16 quick-link icon images (icons8-*.png) and on the gtranslate flag images. Set `alt=\"\"` on the Featured images whose link already has text (downtown-infrastructure.png, funding-and-incentives.jpg, SP_WebHead-home2-768x206.jpg), or give the link one name.",
+       "points": 1.5
+      },
+      {
+       "id": "S2",
+       "question": "Does body text have at least 4.5:1 contrast against its background (3:1 for large text)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.4.3 (Level AA) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Low vision, colour-blind users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "axe found no contrast violations. Its 5 incomplete items (the \"English\" language link and the `.external-link-favicon` event and \"Downtown Infrastructure Renewal Program\" links) are only unresolved because of background images. In the screenshots they show as dark grey or dark blue text on white, or white text on a dark bar. The other text also looks sufficient: navigation and footer are white on near-black, news links dark blue and dates grey on white.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S3",
+       "question": "Are headings, lists, tables and landmarks marked up with proper semantic HTML?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader users",
+       "result": "Fail",
+       "confidence": "Medium",
+       "score_field": "0",
+       "evidence": "The heading structure is broken: - There is no `<h1>` on the page (axe page-has-heading-one). - The page has only 4 headings, and the first two are `h3` \"News and Notices\" and `h3` \"Upcoming Events\". They come before the only `h2`, \"Featured\", so the levels are skipped and in the wrong order. - The 16-item quick-link icon grid (Book a Facility \u2026 Water Bill) has no heading at all. The landmarks are also invalid: there are two `<main>` elements, with `main.wp-block-group` nested inside `main#wp--skip-link--target` (axe landmark-no-duplicate-main, landmark-main-is-top-level and landmark-unique). Several visual groups are built from `<div>`s instead of lists: the 16 quick-link cards, the 4 Featured cards, the 5 Related Websites logos and the 7 social media links. The only content lists coded as lists are the news list, the events list and the footer links. Navigation menus are correctly coded as `<ul>`, and there are no tables.",
+       "fix": "Add one `<h1>` (for example a visually hidden `<h1>City of Guelph</h1>` at the top of the main content). Make \"News and Notices\", \"Upcoming Events\", \"Featured\" and \"Related Websites\" `<h2>`. Add an `<h2>` such as \"Popular Services\" above the icon grid. Change the inner `<main class=\"wp-block-group has-global-padding\">` to a `<div>` or `<section>` so there is one top-level `<main>`. Wrap the quick links, Featured cards, Related Websites logos and social links each in a `<ul>` with `<li>` items.",
+       "points": 0.0
+      }
+     ],
+     "priorities": [
+      "S3 (Fail, High): Add a single `<h1>`, renumber the section headings to `<h2>` (adding a heading for the quick-link grid), remove the nested duplicate `<main>`, and code the quick-link, Featured, Related Websites and social link groups as `<ul>`/`<li>` lists.",
+      "S1 (Partial, High): Set `alt=\"\"` on the 16 quick-link icons, the language flag images and the Featured images that repeat their link text."
+     ]
+    },
+    "use_it": {
+     "label": "Use it",
+     "earned": 3.5,
+     "max": 8.0,
+     "full_max": 8.0,
+     "checks": [
+      {
+       "id": "U1",
+       "question": "Can every link, button and control be reached and operated with the keyboard alone?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard, switch and screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "Almost all controls are native `<a href>` links, the search `<input>` and a native `<button>` \"Search\", and the first 30 Tab stops reach them in logical order (skip link, logo, search, main nav, quick links, news). Two custom controls cannot be confirmed as operable: (1) the language switcher is an `<a href=\"#\">` \"English\" (stop 10) wrapped in `<div class=\"gt_switcher notranslate\">` with cursor:pointer and no tabindex; nothing shows that Enter/Space opens its language list or that Esc closes it. (2) The main-nav items \"Living\", \"Business\" and \"City Government\" show dropdown chevrons and have hidden submenus (e.g. \"Arts and Culture\", \"Guelph Museums\", \"Market Square\" are [hidden]); Tab goes straight from \"Living\" (stop 5) to \"Business\" (stop 6) without opening them, so it cannot be confirmed that the submenus open from the keyboard rather than on hover only (the CSS includes `.ubermenu-accessible .ubermenu-target`). Parent pages are reachable as links, so a workaround exists. Only 30 of about 58 visible focusable elements were logged.",
+       "fix": "Make the main-nav dropdown toggles (Living, Business, City Government) open their submenus with Enter and Space and close with Esc, exposing `aria-expanded`; replace the GTranslate `<a href=\"#\">` \"English\" switcher with a native `<button aria-expanded>` or `<select>` so the language list opens with Enter/Space and closes with Esc.",
+       "points": 1.5
+      },
+      {
+       "id": "U3",
+       "question": "Is a visible focus indicator shown on every focused element?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.4.7 (Level AA) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard users",
+       "result": "Fail",
+       "confidence": "High",
+       "score_field": "0",
+       "evidence": "The rule `a:active, a:focus, img:active, img:focus {outline: none !important; border-style: none !important}` removes the focus outline from all links. In the Tab log 22 of 30 stops change only `outline-offset` with `outline none` and no box-shadow: stop 2 \"City of Guelph\" logo, stop 10 \"English\", stops 11-26 (all 16 quick links such as \"Book a Facility\", \"Parking\", \"Water Bill\") and stops 27-30 (news links such as \"Guelph Transit launches digital signage\"); their screenshots (tab_02, tab_10-tab_30) look identical to the unfocused state. Only the skip link, search input, search button and the 5 main-nav links (faint `box-shadow rgb(44,196,255) 0 0 5px` glow) show an indicator. Keyboard users cannot see where focus is across most of the page.",
+       "fix": "Replace `a:focus {outline: none !important}` with a visible style, e.g. `a:focus-visible, button:focus-visible {outline: 3px solid #005fcc; outline-offset: 2px;}` so the logo, language switcher, quick-link tiles, news and footer links all show a clear focus ring.",
+       "points": 0.0
+      },
+      {
+       "id": "U6",
+       "question": "Is there a skip link or landmarks to bypass repeated navigation?",
+       "section": "use_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Keyboard, screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "2",
+       "evidence": "First Tab stop is \"Skip to content\" (href=#wp--skip-link--target, target exists), visible on focus (tab_01), and the page has `<header>`, `<nav>`, `<main>` and `<footer>` landmarks; axe `bypass` and `skip-link` pass.",
+       "fix": "None",
+       "points": 2.0
+      }
+     ],
+     "priorities": [
+      "U3: Remove `outline: none !important` from `a:focus` and add a visible `:focus-visible` outline for all links (logo, \"English\", quick-link tiles, news and footer links).",
+      "U1: Make the Living/Business/City Government dropdowns and the \"English\" language switcher open with Enter and Space and close with Esc (native `<button aria-expanded>` toggles)."
+     ]
+    },
+    "understand_it": {
+     "label": "Understand it",
+     "earned": 7.0,
+     "max": 7.0,
+     "full_max": 7.0,
+     "checks": [
+      {
+       "id": "D1",
+       "question": "Do all form fields have visible labels or instructions tied to the input?",
+       "section": "understand_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "3.3.2 / 1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "The only form field, the site search `input#wp-block-search__input-1` (type=search), has a programmatic `<label>` \"Search\" (visually hidden), a \"Search\" placeholder and a magnifier submit button named \"Search\"; axe `label` passes, and the search-box pattern makes its purpose clear.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "D3",
+       "question": "Is each link's purpose clear from its text (no bare \"click here\" or \"read more\")?",
+       "section": "understand_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.4 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "2",
+       "evidence": "All visible links have descriptive text (e.g. \"Pay Fine or Ticket\", \"More News\", \"More Events\"), and image-only links have names such as \"Guelph Police Service\" and \"Facebook\"; there are no vague or duplicate names, and axe `link-name` passes.",
+       "fix": "None",
+       "points": 2.0
+      },
+      {
+       "id": "D6",
+       "question": "Does each page have a unique, descriptive `<title>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "2.4.2 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users, all users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<title>City of Guelph</title>` clearly identifies the site's home page; axe `document-title` passes.",
+       "fix": "None",
+       "points": 1.0
+      },
+      {
+       "id": "D7",
+       "question": "Is the page language set with a `lang` attribute on `<html>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "3.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<html lang=\"en-CA\">` is present and valid; axe `html-has-lang` and `html-lang-valid` pass.",
+       "fix": "None",
+       "points": 1.0
+      }
+     ],
+     "priorities": [
+      "None"
+     ]
+    }
+   },
+   "errors": [],
+   "earned": 15.0,
+   "max": 24.0,
+   "full_max": 24.0,
+   "percent": 62.5
+  }
+ ]
+}

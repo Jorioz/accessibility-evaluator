@@ -1,0 +1,1043 @@
+{
+ "stops_requested": 30,
+ "entries": [
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Skip to content",
+   "href": "#wp--skip-link--target",
+   "ix": 0,
+   "in_iframe": false,
+   "html": "<a class=\"skip-link screen-reader-text\" id=\"wp-skip-link\" href=\"#wp--skip-link--target\" data-a11y-ix=\"0\">",
+   "viewport_box": {
+    "x": 4,
+    "y": 4,
+    "w": 166,
+    "h": 49
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(68, 68, 68)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(68, 68, 68)",
+    "border-width": "0px",
+    "background-color": "rgb(238, 238, 238)",
+    "color": "rgb(68, 68, 68)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-color",
+    "outline-offset",
+    "border-color",
+    "background-color",
+    "color",
+    "text-decoration-line"
+   ],
+   "stop": 1,
+   "screenshot": "tab_01.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "City of Guelph",
+   "href": "/",
+   "ix": 1,
+   "in_iframe": false,
+   "html": "<a href=\"/\" data-a11y-ix=\"1\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 20,
+    "w": 250,
+    "h": 82
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 2,
+   "screenshot": "tab_02.jpg"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "",
+   "href": null,
+   "ix": 2,
+   "in_iframe": false,
+   "html": "<input class=\"wp-block-search__input\" id=\"wp-block-search__input-1\" placeholder=\"Search\" value=\"\" type=\"search\" name=\"q\" required=\"\" data-a11y-ix=\"2\">",
+   "viewport_box": {
+    "x": 855,
+    "y": 41,
+    "w": 273,
+    "h": 40
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "solid",
+    "outline-width": "2px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgb(102, 102, 102)",
+    "border-width": "0px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(102, 102, 102)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 3,
+   "screenshot": "tab_03.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Search",
+   "href": null,
+   "ix": 3,
+   "in_iframe": false,
+   "html": "<button aria-label=\"Search\" class=\"wp-block-search__button has-icon wp-element-button\" type=\"submit\" data-a11y-ix=\"3\">",
+   "viewport_box": {
+    "x": 1138,
+    "y": 41,
+    "w": 40,
+    "h": 40
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "solid",
+    "outline-width": "2px",
+    "outline-color": "rgb(17, 17, 17)",
+    "outline-offset": "2px",
+    "box-shadow": "none",
+    "border-color": "rgb(99, 99, 99)",
+    "border-width": "0px",
+    "background-color": "rgb(221, 221, 221)",
+    "color": "rgb(249, 249, 249)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "border-color"
+   ],
+   "stop": 4,
+   "screenshot": "tab_04.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Living",
+   "href": "/living/",
+   "ix": 5,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/living/\" data-a11y-ix=\"5\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 122,
+    "w": 90,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 5,
+   "screenshot": "tab_05.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Business",
+   "href": "/business/",
+   "ix": 42,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/business/\" data-a11y-ix=\"42\">",
+   "viewport_box": {
+    "x": 192,
+    "y": 122,
+    "w": 112,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 6,
+   "screenshot": "tab_06.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "City Government",
+   "href": "/city-government/",
+   "ix": 55,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/city-government/\" data-a11y-ix=\"55\">",
+   "viewport_box": {
+    "x": 304,
+    "y": 122,
+    "w": 172,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 7,
+   "screenshot": "tab_07.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Careers",
+   "href": "/employment-careers/",
+   "ix": 85,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"/employment-careers/\" data-a11y-ix=\"85\">",
+   "viewport_box": {
+    "x": 477,
+    "y": 122,
+    "w": 99,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 8,
+   "screenshot": "tab_08.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "News",
+   "href": "https://guelph.ca/news/",
+   "ix": 86,
+   "in_iframe": false,
+   "html": "<a class=\"ubermenu-target ubermenu-item-layout-default ubermenu-item-layout-text_only\" href=\"https://guelph.ca/news/\" data-a11y-ix=\"86\">",
+   "viewport_box": {
+    "x": 576,
+    "y": 122,
+    "w": 83,
+    "h": 51
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "1px",
+    "box-shadow": "rgb(44, 196, 255) 0px 0px 5px 0px",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(34, 34, 34)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "box-shadow"
+   ],
+   "stop": 9,
+   "screenshot": "tab_09.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "English",
+   "href": "#",
+   "ix": 87,
+   "in_iframe": false,
+   "html": "<a href=\"#\" data-a11y-ix=\"87\">",
+   "viewport_box": {
+    "x": 1005,
+    "y": 132,
+    "w": 171,
+    "h": 30
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(247, 247, 247)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(247, 247, 247)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(247, 247, 247)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 10,
+   "screenshot": "tab_10.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Home",
+   "href": "https://guelph.ca/",
+   "ix": 101,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelph.ca/\" data-a11y-ix=\"101\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 192,
+    "w": 47,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 11,
+   "screenshot": "tab_11.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "info@guelph.ca",
+   "href": "mailto:info@guelph.ca",
+   "ix": 102,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:info@guelph.ca\" data-a11y-ix=\"102\">",
+   "viewport_box": {
+    "x": 387,
+    "y": 484,
+    "w": 147,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 12,
+   "screenshot": "tab_12.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Report a Problem",
+   "href": "https://experience.arcgis.com/experience/aa79df9526ab4c99914adc950eca9141",
+   "ix": 103,
+   "in_iframe": false,
+   "html": "<a class=\"wp-block-button__link has-base-2-color has-custom-cog-dark-blue-background-color has-text-color has-background has-link-color wp-element-button external-link-favicon\" href=\"https://experience.arcgis.com/experience/aa79df9526ab4c99914adc950eca9141\" target=\"_blank\" rel=\"noopener\" data-a11y-i",
+   "viewport_box": {
+    "x": 102,
+    "y": 559,
+    "w": 741,
+    "h": 45
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(255, 255, 255)",
+    "outline-offset": "2px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(23, 79, 135)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-offset",
+    "border-color"
+   ],
+   "stop": 13,
+   "screenshot": "tab_13.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "info@guelph.ca",
+   "href": "mailto:info@guelph.ca",
+   "ix": 104,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:info@guelph.ca\" data-a11y-ix=\"104\">",
+   "viewport_box": {
+    "x": 102,
+    "y": 857,
+    "w": 147,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 14,
+   "screenshot": "tab_14.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "mail slot at the front of City Hall",
+   "href": "/wp-content/uploads/mail-slot-city-hall.jpg",
+   "ix": 105,
+   "in_iframe": false,
+   "html": "<a href=\"/wp-content/uploads/mail-slot-city-hall.jpg\" data-a11y-ix=\"105\">",
+   "viewport_box": {
+    "x": 583,
+    "y": 440,
+    "w": 251,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 15,
+   "screenshot": "tab_15.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "guelph.ca",
+   "href": "https://guelph.ca",
+   "ix": 106,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelph.ca\" data-a11y-ix=\"106\">",
+   "viewport_box": {
+    "x": 693,
+    "y": 492,
+    "w": 77,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 16,
+   "screenshot": "tab_16.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "ServiceGuelph",
+   "href": "/city-government/city-hall/services/serviceguelph/",
+   "ix": 107,
+   "in_iframe": false,
+   "html": "<a href=\"/city-government/city-hall/services/serviceguelph/\" data-a11y-ix=\"107\">",
+   "viewport_box": {
+    "x": 112,
+    "y": 770,
+    "w": 116,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 17,
+   "screenshot": "tab_17.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "info@guelph.ca",
+   "href": "mailto:info@guelph.ca",
+   "ix": 108,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:info@guelph.ca\" data-a11y-ix=\"108\">",
+   "viewport_box": {
+    "x": 667,
+    "y": 769,
+    "w": 147,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 18,
+   "screenshot": "tab_18.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "clerks@guelph.ca",
+   "href": "mailto:clerks@guelph.ca",
+   "ix": 109,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:clerks@guelph.ca\" data-a11y-ix=\"109\">",
+   "viewport_box": {
+    "x": 667,
+    "y": 839,
+    "w": 164,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 19,
+   "screenshot": "tab_19.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Centennial Park Arena",
+   "href": "/living/recreation/rec-facilities/centennial-park-arena/",
+   "ix": 110,
+   "in_iframe": false,
+   "html": "<a href=\"/living/recreation/rec-facilities/centennial-park-arena/\" data-a11y-ix=\"110\">",
+   "viewport_box": {
+    "x": 112,
+    "y": 427,
+    "w": 125,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 20,
+   "screenshot": "tab_20.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "recreation@guelph.ca",
+   "href": "mailto:recreation@guelph.ca",
+   "ix": 111,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:recreation@guelph.ca\" data-a11y-ix=\"111\">",
+   "viewport_box": {
+    "x": 667,
+    "y": 426,
+    "w": 164,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 21,
+   "screenshot": "tab_21.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Evergreen Seniors Centre",
+   "href": "/living/recreation/rec-facilities/evergreen-seniors-community-centre/",
+   "ix": 112,
+   "in_iframe": false,
+   "html": "<a href=\"/living/recreation/rec-facilities/evergreen-seniors-community-centre/\" data-a11y-ix=\"112\">",
+   "viewport_box": {
+    "x": 112,
+    "y": 499,
+    "w": 144,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 22,
+   "screenshot": "tab_22.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "recreation@guelph.ca",
+   "href": "mailto:recreation@guelph.ca",
+   "ix": 113,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:recreation@guelph.ca\" data-a11y-ix=\"113\">",
+   "viewport_box": {
+    "x": 667,
+    "y": 498,
+    "w": 164,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 23,
+   "screenshot": "tab_23.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Exhibition Park Arena",
+   "href": "/living/recreation/rec-facilities/exhibition-park-arena/",
+   "ix": 114,
+   "in_iframe": false,
+   "html": "<a href=\"/living/recreation/rec-facilities/exhibition-park-arena/\" data-a11y-ix=\"114\">",
+   "viewport_box": {
+    "x": 112,
+    "y": 571,
+    "w": 118,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 24,
+   "screenshot": "tab_24.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "recreation@guelph.ca",
+   "href": "mailto:recreation@guelph.ca",
+   "ix": 115,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:recreation@guelph.ca\" data-a11y-ix=\"115\">",
+   "viewport_box": {
+    "x": 667,
+    "y": 570,
+    "w": 164,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 25,
+   "screenshot": "tab_25.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Victoria Road Community Centre",
+   "href": "/living/recreation/rec-facilities/victoria-road-recreationcentre/",
+   "ix": 116,
+   "in_iframe": false,
+   "html": "<a href=\"/living/recreation/rec-facilities/victoria-road-recreationcentre/\" data-a11y-ix=\"116\">",
+   "viewport_box": {
+    "x": 112,
+    "y": 642,
+    "w": 149,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 26,
+   "screenshot": "tab_26.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "recreation@guelph.ca",
+   "href": "mailto:recreation@guelph.ca",
+   "ix": 117,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:recreation@guelph.ca\" data-a11y-ix=\"117\">",
+   "viewport_box": {
+    "x": 667,
+    "y": 641,
+    "w": 164,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 27,
+   "screenshot": "tab_27.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "West End Community Centre",
+   "href": "/living/recreation/rec-facilities/west-end-community-centre/",
+   "ix": 118,
+   "in_iframe": false,
+   "html": "<a href=\"/living/recreation/rec-facilities/west-end-community-centre/\" data-a11y-ix=\"118\">",
+   "viewport_box": {
+    "x": 112,
+    "y": 714,
+    "w": 149,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 28,
+   "screenshot": "tab_28.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "recreation@guelph.ca",
+   "href": "mailto:recreation@guelph.ca",
+   "ix": 119,
+   "in_iframe": false,
+   "html": "<a href=\"mailto:recreation@guelph.ca\" data-a11y-ix=\"119\">",
+   "viewport_box": {
+    "x": 667,
+    "y": 713,
+    "w": 164,
+    "h": 46
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 29,
+   "screenshot": "tab_29.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Guelph Transit",
+   "href": "/living/getting-around/bus/",
+   "ix": 120,
+   "in_iframe": false,
+   "html": "<a href=\"/living/getting-around/bus/\" data-a11y-ix=\"120\">",
+   "viewport_box": {
+    "x": 112,
+    "y": 440,
+    "w": 115,
+    "h": 20
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "3px",
+    "outline-color": "rgb(23, 79, 135)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(23, 79, 135)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(23, 79, 135)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-offset"
+   ],
+   "stop": 30,
+   "screenshot": "tab_30.jpg"
+  }
+ ],
+ "focusable_on_page": 119
+}

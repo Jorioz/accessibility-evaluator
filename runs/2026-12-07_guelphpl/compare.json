@@ -1,0 +1,422 @@
+{
+ "baseline": "baseline\\site1_guelphpl",
+ "run": "runs\\2026-12-07_guelphpl",
+ "pages_compared": [
+  "digital-library",
+  "home",
+  "librarycard"
+ ],
+ "pages_only_in_baseline": [],
+ "pages_only_in_run": [],
+ "checks_compared": 30,
+ "totals": {
+  "match": 24,
+  "miss": 5,
+  "false_positive": 1,
+  "na_disagreement": 0,
+  "invalid": 0
+ },
+ "avg_abs_score_difference": 2.0,
+ "per_page": [
+  {
+   "page": "digital-library",
+   "human": 17.0,
+   "human_max": 24.0,
+   "agent": 20.0,
+   "agent_max": 24.0,
+   "difference": 3.0
+  },
+  {
+   "page": "home",
+   "human": 17.0,
+   "human_max": 24.0,
+   "agent": 18.5,
+   "agent_max": 24.0,
+   "difference": 1.5
+  },
+  {
+   "page": "librarycard",
+   "human": 21.0,
+   "human_max": 24.0,
+   "agent": 22.5,
+   "agent_max": 24.0,
+   "difference": 1.5
+  }
+ ],
+ "per_check": {
+  "S1": {
+   "match": 3
+  },
+  "S2": {
+   "match": 3
+  },
+  "S3": {
+   "miss": 2,
+   "match": 1
+  },
+  "U1": {
+   "miss": 3
+  },
+  "U3": {
+   "match": 2,
+   "false_positive": 1
+  },
+  "U6": {
+   "match": 3
+  },
+  "D1": {
+   "match": 3
+  },
+  "D3": {
+   "match": 3
+  },
+  "D6": {
+   "match": 3
+  },
+  "D7": {
+   "match": 3
+  }
+ },
+ "confidence": {
+  "Medium": {
+   "right": 14,
+   "wrong": 5
+  },
+  "High": {
+   "right": 10,
+   "wrong": 1
+  }
+ },
+ "rows": [
+  {
+   "page": "digital-library",
+   "check": "S1",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "All 17 images have alt. Logo alt \"Guelph Public Library\" is correct. The 12 category icons, banner photo and Tech Help card photo are decorative and use `alt=\"\"`; each icon sits next to a text button with the same name.",
+   "agent_evidence": "Logo link img has alt=\"Guelph Public Library\" and the Google Translate logo has alt=\"Google Translate\"; the 12 category icons (e.g. Automotive-and-En\u2026), the library card photo and the Tech Help photo are decorative next to visible text labels and correctly use alt=\"\" (most also aria-hidden); all visible SVG icons are aria-hidden inside buttons/links with text; axe image-alt passes."
+  },
+  {
+   "page": "digital-library",
+   "check": "S2",
+   "impact": "High",
+   "human": "Fail",
+   "agent": "Fail",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Body text, headings, links and footer all pass. Fails: the 13 green buttons (white on `#508072`, 4.495:1), the \"Get a Library card\" banner description (white on `#008bb4`, 3.92:1) and the \"Learn more\" button (3.92:1). Every main call-to-action fails.",
+   "agent_evidence": "axe color-contrast flags 15 elements: all 13 green link buttons (`.s-link-button-text-*`, e.g. \"A to Z resources\", \"Automotive and engine repair\", \"Research and reference\") are white #ffffff on #508072 at 16px = 4.49:1; the \"Get a Library card\" banner description `div[data-key=\"banner-description\"]` is white on #008bb4 at 14px = 3.92:1; and the banner \"Learn more\" link (`a.d-md-inline-block`) is #008bb4 on #ffffff at 16px = 3.92:1. These cover the page's main category navigation and the library-card call to action. The two header search `<select>`s marked incomplete look like dark grey on white in the screenshot and pass."
+  },
+  {
+   "page": "digital-library",
+   "check": "S3",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "miss",
+   "human_evidence": "One `<h1>`, correct landmarks, FAQ headings nested properly. Issues: ~16 header menu headings (incl. \"Programs and events DRAFT\") come before the `<h1>`, two unlabelled `<nav>`s, the category grid is `<div>`s instead of a list, and \"Contact the Library\" heading is duplicated in the footer.",
+   "agent_evidence": "Single h1 \"Digital library\", followed by h2 sections (\"Get a Library card\", \"eBooks and eAudiobooks\", \"Contact us\") with h3 FAQ items and footer h3s under a visually-hidden h2, so no levels are skipped. Lists use `<ul>`/`<li>` (0 stray `<li>`), there are no data tables, and header/nav/main/footer landmarks are present. axe heading-order, list, listitem and landmark rules pass."
+  },
+  {
+   "page": "digital-library",
+   "check": "U1",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "miss",
+   "human_evidence": "Tabbed the whole page (75 stops): everything reachable, no traps. \"Hours & Locations\", \"Help\" and \"Log In / My GPL\" are links acting as buttons; Enter opens them but Space scrolls the page. Esc doesn't close open menus.",
+   "agent_evidence": "All 30 logged Tab stops reach the expected controls in order (skip links, translate select, header menus, search form, main nav buttons, alert buttons, resource cards). No clickable elements lack keyboard focus. Dropdown menus are native `<button aria-expanded>` elements, and the \"Open chat\" `div[role=button]` has tabindex=0."
+  },
+  {
+   "page": "digital-library",
+   "check": "U3",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Every stop shows a focus indicator. Mostly the thin browser outline, faint but visible on the green category cards. Search box uses a blue glow instead.",
+   "agent_evidence": "All 30 focus screenshots show a visible outline (auto 1-5px dark ring, plus background or underline changes on resource cards and skip links). The search input (stop 12) sets `outline: none` but replaces it with a blue border and a box-shadow. No readable CSS removes the outline without a replacement."
+  },
+  {
+   "page": "digital-library",
+   "check": "U6",
+   "impact": "Medium",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "Three skip links are the first Tab stops and appear on focus. `<main>` and `<nav>` landmarks present.",
+   "agent_evidence": "Tab stops 1-3 are visible-on-focus skip links, including \"Skip to content\" (href=#content-start, target exists). The page also has `<header>`, `<nav>`, `<main>` and `<footer>` landmarks, and axe passes `bypass` and `skip-link`."
+  },
+  {
+   "page": "digital-library",
+   "check": "D1",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Only header forms on this page. Search selects and the locations/FAQ inputs have visible labels. The main search box uses `aria-label` but sits in the visible \"Search the \u2026 for\" sentence, which is enough.",
+   "agent_evidence": "All visible fields are labelled: header selects use `<label>` \"Search the\" and \"by\", the catalogue search `<input type=search>` has aria-label=\"Enter search term\" next to visible \"Search the Catalogue by Keyword\" text and a \"Search\" submit button, and the translate `<select>` has aria-label=\"Language Translate Widget\" with visible \"Select Language\"; axe `label` and `select-name` pass, and the empty submit of form #2 just runs a search with no error needed."
+  },
+  {
+   "page": "digital-library",
+   "check": "D3",
+   "impact": "Medium",
+   "human": "Partial",
+   "agent": "Partial",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Most links are descriptive. Weak: bare \"Learn more\" in the library card banner (l.1128), separated from its heading, and a generic \"SERVICE\" link (l.1185).",
+   "agent_evidence": "Most of the 165 links have clear text, but a few fail: 2 \"Learn more\" links go to different places (https://www.guelphpl.ca/news/some-main-library-programs-shift-to-alternative-sp\u2026 and https://www.guelphpl.ca/librarycard/) with no aria-label; 1 image-only link to https://www.guelphpl.ca/tech-help/ has an empty accessible name (text=\"\" name=\"\"); and the \"SERVICE\" link (\u2192 /explore/?post-type=service) is vague out of context."
+  },
+  {
+   "page": "digital-library",
+   "check": "D6",
+   "impact": "Low",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "\"Digital library | Guelph Public Library\" (l.3).",
+   "agent_evidence": "`<title>` is \"Digital library | Guelph Public Library\", which matches the h1 and names the site."
+  },
+  {
+   "page": "digital-library",
+   "check": "D7",
+   "impact": "Low",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "`<html lang=\"en-CA\">` (l.1).",
+   "agent_evidence": "`<html lang=\"en-CA\">` is present and valid; axe html-has-lang and html-lang-valid pass."
+  },
+  {
+   "page": "home",
+   "check": "S1",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "All images have alt. Logo is correct; hero image matches its heading. Card, banner and app-promo images are decorative and use `alt=\"\"`.",
+   "agent_evidence": "No missing alt (axe image-alt passed). The home-link logo has alt=\"Guelph Public Library\" and the Translate logo has alt=\"Google Translate\". The Holiday Programs banner (alt=\"\", aria-hidden) sits in a link named \"Holiday programs at the Library\", which gives its main message. Spotlight photos, staff-list placeholders, the email envelope and Apps.png are decorative and use alt=\"\". The 21 book covers use alt=\"\" inside links that carry the title and author. All icon SVGs are aria-hidden."
+  },
+  {
+   "page": "home",
+   "check": "S2",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Partial",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "Body text, links, headings, alert bar and app-promo row pass. One fail: newsletter banner description, 16px white on `#508072` (4.495:1).",
+   "agent_evidence": "axe reports 1 violation: the email sign-up description `.c-banner__description--email` (\"Sign up to get the latest updates on what's happening at Guelph Public Library!\") is white #ffffff on green #508072 at 16px normal, ratio 4.49:1 (needs 4.5:1). This is an isolated, borderline failure. The 2 axe \"incomplete\" header selects (\"Catalogue\", \"Keyword\") show dark grey text on white in the screenshot and look readable. The banner text over the photo sits on a dark overlay and reads clearly. All other text passes."
+  },
+  {
+   "page": "home",
+   "check": "S3",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "miss",
+   "human_evidence": "Landmarks, one `<h1>`, real lists and tabs are fine. Issues: ~15 menu headings (incl. \"Programs and events DRAFT\") come before the `<h1>`, unlabelled `<nav>`, and the \"New Email Sign Up\" heading text is doubled.",
+   "agent_evidence": "There is one h1 (\"Guelph Public Library Homepage\", visually hidden) with a logical h2/h3 hierarchy (axe heading-order and page-has-heading-one passed). No text is styled as a heading without being coded as one. Nav menus, events, app links, book carousel and footer links all use `<ul>`/`<li>` (axe list and listitem passed). Landmarks header, nav, search, main and footer are present (axe landmark rules passed). There are no tables."
+  },
+  {
+   "page": "home",
+   "check": "U1",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "miss",
+   "human_evidence": "Tabbed the whole page (113 stops): everything reachable in order, no traps. The 3 header dropdowns (\"Hours & Locations\", \"Help\", \"Log In / My GPL\") open on Enter but Space scrolls the page. Esc doesn't close menus once focus is inside. Chat launcher didn't open in testing.",
+   "agent_evidence": "All 30 logged Tab stops land in a logical order on native links, buttons, selects and the search input, including the header menu triggers (\"Hours & Locations\", \"Help\", \"Log In / My GPL\" as role=button with aria-expanded) and the main nav menu buttons (\"Browse the library\", \"Programs and events\", \"Services\"); no clickable elements without keyboard focus were found. The only tabindex=-1 items are duplicate image links next to focusable title links, inactive tabs in roving-tabindex tablists, and off-screen carousel items."
+  },
+  {
+   "page": "home",
+   "check": "U3",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Partial",
+   "agent_confidence": "Medium",
+   "outcome": "false_positive",
+   "human_evidence": "Every stop shows a visible focus indicator (browser focus ring; blue glow on the search box).",
+   "agent_evidence": "29 of 30 focus screenshots show a clear dark outline (skip links, header buttons, selects, nav buttons, alert buttons, event links). The search input (stop 12) sets `outline: none` but replaces it with a blue border and glow, which is faint but still visible. One failure: stop 23, the homepage banner link \"Holiday programs at the Library\" (875x22px, `outline auto 1px`), shows no visible outline in its focus screenshot. The ring is hidden at the bottom of the banner image. Only the first 30 of about 92 focusable elements were logged."
+  },
+  {
+   "page": "home",
+   "check": "U6",
+   "impact": "Medium",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "Three skip links appear on focus and work. Header, nav, main and footer landmarks present.",
+   "agent_evidence": "Tab stops 1 to 3 are visible-on-focus skip links (\"Skip to main navigation\", \"Skip to search\", \"Skip to content\" -> #content-start, target exists), and the page has `<header>`, `<nav>`, `<main>` and `<footer>` landmarks; axe `bypass` and `skip-link` pass."
+  },
+  {
+   "page": "home",
+   "check": "D1",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Partial",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Most fields have visible labels. Newsletter email field (l.1240) has a hidden label, so the placeholder is the only visible cue and it disappears on typing.",
+   "agent_evidence": "axe `label`/`select-name` pass and every visible field has an accessible name, and the header \"Search the [Catalogue] by [Keyword]\" selects have visible `<label>`s. But 2 of the 5 visible fields have no visible label. (1) The \"New Email Sign Up\" input (`#js-email-input-m-98psvyc3uanw`, form #4) has a visually-hidden \"Email Address\" label, so its only visible label is placeholder=\"Your Email Address\", which disappears when the user types. After an empty submit it gets aria-invalid=true and is described by \"Please enter a valid email address\", but the form_4 screenshot shows no visible error text next to the field, only a darker border. (2) The catalogue search input (`input[type=search]`, form #2) has only aria-label=\"Enter search term\" and an icon-only magnifier button, with no visible label or \"Search\" button text. The Google Translate select (aria-label=\"Language Translate Widget\") has the visible \"Select Language\" option text, so it passes."
+  },
+  {
+   "page": "home",
+   "check": "D3",
+   "impact": "Medium",
+   "human": "Partial",
+   "agent": "Partial",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Most links are descriptive. Weak: \"Find out more\" in the territorial acknowledgement banner (l.1757), separated from its heading, and repeated \"View All\" links that go to different searches.",
+   "agent_evidence": "Most of the 197 links have clear text (nav items, event titles, footer links, eBook records). But 8 image-only card links have an empty accessible name: 4 Spotlight images (/tech-help/, /printing-scanning-and-copying/, /technology-resources/, /makerspace/) and 4 Staff picks images (bibliocommons list/display/2855384487/3139629667, 2822736187/3124088307, 2855384487/3139654557, 2855380647/3139695657). Each one repeats an adjacent titled link. There is also vague link text: \"Learn more\" in the alert banner (\u2192 /news/some-main-library-programs-shift-\u2026), \"Find out more\" (\u2192 /truth-and-reconciliation/), and 7 repeated category links \"SERVICE\" / \"STAFF LIST\" that don't say where they go. Some names are duplicated or odd (\"Hours & Locations Hours & Locations\", \"Log In / My GPL User Log In / My GPL.\")."
+  },
+  {
+   "page": "home",
+   "check": "D6",
+   "impact": "Low",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "\"Guelph Public Library\" (l.3). Fine for a homepage.",
+   "agent_evidence": "`<title>` is \"Guelph Public Library\", which names the site and is a suitable title for its homepage. axe `document-title` passes."
+  },
+  {
+   "page": "home",
+   "check": "D7",
+   "impact": "Low",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "`<html lang=\"en-CA\">` (l.1).",
+   "agent_evidence": "`<html lang=\"en-CA\">` is present and valid. axe `html-has-lang` and `html-lang-valid` pass."
+  },
+  {
+   "page": "librarycard",
+   "check": "S1",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Only content image is the logo, with correct alt. Icons are `aria-hidden` inside named links/buttons.",
+   "agent_evidence": "Both visible `<img>` elements have meaningful alt (logo link `alt=\"Guelph Public Library\"`, `alt=\"Google Translate\"`); all visible icon SVGs are `aria-hidden=\"true\"` inside named buttons/links; the hero photo of a library card is a decorative banner not exposed as an `<img>`; axe `image-alt` passed."
+  },
+  {
+   "page": "librarycard",
+   "check": "S2",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "All visible text passes. Lowest is the alert bar at 4.83:1.",
+   "agent_evidence": "axe `color-contrast` passed with no violations; the 2 incomplete items (header search `<select>`s \"Catalogue\"/\"Keyword\") show dark grey text on white in the screenshot, and body text, white-on-purple nav/footer and white-on-dark-grey sidebar text all read clearly."
+  },
+  {
+   "page": "librarycard",
+   "check": "S3",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Partial",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Main content outline, lists and landmarks are good. Issues: both tables (l.995, l.1037) use `<td><strong>` instead of `<th>`, empty `<h4>` (l.1086), ~16 header menu headings before the `<h1>`, unlabelled `<nav>`s. Tables are small and still readable, so Partial.",
+   "agent_evidence": "Headings (single h1 \"Get a Library card\", logical h2/h3/h4), lists and landmarks (header, nav, main, aside, footer) are coded correctly, but both data tables (2 of 2) have 0 `<th>`: the \"Borrowing\" table uses `<td><strong>Item Borrowed</strong></td><td><strong>Loan Period</strong></td><td><strong>Renewals</strong></td>` and the \"Delivery schedule of notices\" table uses `<td><strong>Notice type</strong></td>...` as fake header rows, so cells are not associated with headers. Minor: an empty visually-hidden `<h4>` (\"\") in main."
+  },
+  {
+   "page": "librarycard",
+   "check": "U1",
+   "impact": "High",
+   "human": "Partial",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "miss",
+   "human_evidence": "Tabbed the whole page (68 stops): everything reachable, no traps. The 3 header dropdowns open on Enter but not Space. Chat launcher works with both. Esc doesn't close the mega menu.",
+   "agent_evidence": "All 30 logged Tab stops land in logical order on native links, selects, the search input and `<button>` menu toggles (\"Browse the library\", \"Programs and events\", \"Services\", \"Read more\", \"Close message 1 of 1\"); utility-bar toggles are `<a role=\"button\">` that receive focus; the \"Open chat\" `<div role=\"button\">` has tabindex=0; no clickable elements without keyboard focus were found and axe reports no tabindex/nested-interactive/scrollable-region violations."
+  },
+  {
+   "page": "librarycard",
+   "check": "U3",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Every stop shows a visible outline. Search box uses a blue border and glow instead.",
+   "agent_evidence": "All 30 focus screenshots (tab_01 to tab_30) show a visible dark/white outline ring around the focused element; the search input (stop 12) removes the outline but shows a blue border/box-shadow change, which is faint but visible; no outline:none rules found in readable stylesheets."
+  },
+  {
+   "page": "librarycard",
+   "check": "U6",
+   "impact": "Medium",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "Three skip links are the first Tab stops and appear on focus. `<main>` and `<nav>` landmarks present.",
+   "agent_evidence": "Tab stop 3 is a visible-on-focus \"Skip to content\" link (href=#content-start, target exists), after \"Skip to main navigation\" and \"Skip to search\"; the page also has `<header>`, `<nav>`, `<main>` and `<footer>` landmarks, and axe passes bypass and skip-link."
+  },
+  {
+   "page": "librarycard",
+   "check": "D1",
+   "impact": "High",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Only header forms. Selects and inputs are labelled; the search box sits in the visible \"Search the \u2026 by \u2026\" sentence next to the search button.",
+   "agent_evidence": "All visible fields are labelled: the header search selects have visible labels \"Search the\" and \"by\", the catalogue search box has aria-label=\"Enter search term\" beside a Search submit button, and the Google Translate select has aria-label=\"Language Translate Widget\" with visible \"Select Language\" text; axe `label` and `select-name` pass, and the unlabelled translate_voting inputs are hidden."
+  },
+  {
+   "page": "librarycard",
+   "check": "D3",
+   "impact": "Medium",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "Medium",
+   "outcome": "match",
+   "human_evidence": "Links are descriptive. \"Learn more\" (l.782), \"FAQ to learn more.\" (l.1104) and \"account\" (l.994) are each explained by their sentence.",
+   "agent_evidence": "Link names are descriptive (e.g. \"Contact the library\", \"Interlibrary Loans Department\", and the social icons are named \"Guelph Public Library on Facebook\"); the only vague link is a single \"Learn more\" in the alert banner, and the sentence around it gives its context; axe `link-name` passes."
+  },
+  {
+   "page": "librarycard",
+   "check": "D6",
+   "impact": "Low",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "\"Get a Library card | Guelph Public Library\" (l.3).",
+   "agent_evidence": "`<title>` is \"Get a Library card | Guelph Public Library\", which matches the h1 and names the site."
+  },
+  {
+   "page": "librarycard",
+   "check": "D7",
+   "impact": "Low",
+   "human": "Pass",
+   "agent": "Pass",
+   "agent_confidence": "High",
+   "outcome": "match",
+   "human_evidence": "`<html lang=\"en-CA\">` (l.1).",
+   "agent_evidence": "`<html lang=\"en-CA\">` is present and valid; axe `html-has-lang` and `html-lang-valid` pass."
+  }
+ ]
+}

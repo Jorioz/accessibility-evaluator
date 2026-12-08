@@ -1,0 +1,39 @@
+{
+ "url": "https://guelph.ca/",
+ "final_url": "https://guelph.ca/",
+ "collected": "2026-12-07T23:41:53",
+ "browser": "chromium (Playwright)",
+ "axe_version": "4.14.1",
+ "tab_stops": 30,
+ "screenshots": {
+  "desktop": [
+   "desktop_1.jpg",
+   "desktop_2.jpg"
+  ],
+  "w320": [
+   "w320_1.jpg",
+   "w320_2.jpg",
+   "w320_3.jpg"
+  ],
+  "w320_horizontal_scroll": false,
+  "zoom200": [
+   "zoom200_1.jpg",
+   "zoom200_2.jpg",
+   "zoom200_3.jpg",
+   "zoom200_4.jpg",
+   "zoom200_5.jpg"
+  ],
+  "zoom200_horizontal_scroll": false
+ },
+ "warnings": [],
+ "timings_s": {
+  "load": 2.7,
+  "probe": 0.2,
+  "axe": 0.3,
+  "screens_desktop": 0.2,
+  "tab_log": 9.8,
+  "screens_responsive": 5.9,
+  "form_test": 8.2
+ },
+ "total_s": 28.0
+}

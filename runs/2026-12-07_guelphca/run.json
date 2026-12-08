@@ -1,0 +1,86 @@
+{
+ "site": "guelphca",
+ "created": "2026-12-07T23:43:03",
+ "note": "site 2 validation: final scanner (run 2 version), unchanged",
+ "model": "claude-opus-5-5 (Claude Code subagents, no API)",
+ "dry_run": false,
+ "git_commit": "81e581d",
+ "evidence_from": null,
+ "tab_stops": 30,
+ "pages": {
+  "home": "https://guelph.ca/",
+  "contact": "https://guelph.ca/contact/",
+  "garbage-and-recycling": "https://guelph.ca/living/environment/garbage-and-recycling/"
+ },
+ "agents": [
+  {
+   "page": "home",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "home",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "home",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "contact",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "contact",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "contact",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "garbage-and-recycling",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "garbage-and-recycling",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "garbage-and-recycling",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  }
+ ],
+ "tokens": {
+  "input": 0,
+  "output": 0
+ },
+ "seconds": 98.6,
+ "agent_mode": "site 2 validation with the final (run 2) scanner, unchanged: prompts from agents.py filled by 9 fresh Claude Code subagents, one per page and section, with no access to baseline/ or other runs; checked with agents.check(); all 9 valid on the first attempt"
+}
