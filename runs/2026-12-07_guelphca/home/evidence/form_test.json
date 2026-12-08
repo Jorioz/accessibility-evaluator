@@ -1,0 +1,37 @@
+{
+ "forms": [
+  {
+   "form_index": 0,
+   "before": {
+    "invalid": [
+     {
+      "html": "<input class=\"wp-block-search__input\" id=\"wp-block-search__input-1\" placeholder=\"Search\" value=\"\" type=\"search\" name=\"q\" required=\"\" style=\"border-radius: 6px;font-size: clamp(0.984rem, 0.984rem + ((1",
+      "message": "Please fill out this field.",
+      "aria_invalid": null,
+      "describedby": null
+     }
+    ],
+    "alerts": [],
+    "dialogs": 0
+   },
+   "submitted_with": "",
+   "url_changed": false,
+   "url_after": null,
+   "blocked_requests": [],
+   "after": {
+    "invalid": [
+     {
+      "html": "<input class=\"wp-block-search__input\" id=\"wp-block-search__input-1\" placeholder=\"Search\" value=\"\" type=\"search\" name=\"q\" required=\"\" style=\"border-radius: 6px;font-size: clamp(0.984rem, 0.984rem + ((1",
+      "message": "Please fill out this field.",
+      "aria_invalid": null,
+      "describedby": null
+     }
+    ],
+    "alerts": [],
+    "dialogs": 0
+   },
+   "screenshot": "form_0.jpg"
+  }
+ ],
+ "changes": []
+}

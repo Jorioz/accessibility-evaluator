@@ -1,0 +1,706 @@
+- link "Skip to content":
+  - /url: "#wp--skip-link--target"
+- banner:
+  - link "City of Guelph":
+    - /url: /
+    - img "City of Guelph"
+  - search:
+    - text: Search
+    - searchbox "Search"
+    - button "Search":
+      - img
+  - navigation:
+    - list:
+      - listitem:
+        - link "Living ":
+          - /url: /living/
+      - listitem:
+        - link "Business ":
+          - /url: /business/
+      - listitem:
+        - link "City Government ":
+          - /url: /city-government/
+      - listitem:
+        - link "Careers":
+          - /url: /employment-careers/
+      - listitem:
+        - link "News":
+          - /url: https://guelph.ca/news/
+      - listitem:
+        - link "en English":
+          - /url: "#"
+          - img "en"
+          - text: English
+- link "Home":
+  - /url: https://guelph.ca/
+- text: » Contact Us
+- main:
+  - heading "Contact Us" [level=1]
+  - heading "Need to Contact the City but Not Sure Where to Start?" [level=2]
+  - paragraph:
+    - text: ServiceGuelph | 519-822-1260 |
+    - link "info@guelph.ca":
+      - /url: mailto:info@guelph.ca
+  - link "Report a Problem":
+    - /url: https://experience.arcgis.com/experience/aa79df9526ab4c99914adc950eca9141
+  - heading "Guelph City Hall" [level=2]
+  - paragraph: 1 Carden Street Guelph, Ontario N1H 3A1
+  - paragraph:
+    - text: 519-822-1260 TTY 519-826-9771
+    - link "info@guelph.ca":
+      - /url: mailto:info@guelph.ca
+  - paragraph: Emergency after-hours contact number for City services 519-822-1260 extension 9
+  - heading "Hours of Operation" [level=3]
+  - paragraph:
+    - strong: Phone (general customer service)
+    - text: Monday to Friday 8:30 a.m. to 4:30 p.m.
+  - paragraph:
+    - strong: In person (ServiceGuelph)
+    - text: Monday to Friday 8:30 a.m. to 4 p.m.
+  - paragraph: General inquiries are best directed to departments whose contact info is listed below.
+  - paragraph:
+    - text: Please consider using the
+    - link "mail slot at the front of City Hall":
+      - /url: /wp-content/uploads/mail-slot-city-hall.jpg
+    - text: (please include the name of the department you are looking to contact) or online services at
+    - link "guelph.ca":
+      - /url: https://guelph.ca
+    - text: .
+  - paragraph: Offices are closed on all statutory holidays, Easter Monday, John Galt Day (Civic Holiday), and Remembrance Day.
+  - heading "City Hall Contacts" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Department/Facility Location Phone E-mail":
+          - columnheader "Department/Facility"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "ServiceGuelph City Hall, 1 Carden Street 519-822-1260 info@guelph.ca":
+          - cell "ServiceGuelph":
+            - link "ServiceGuelph":
+              - /url: /city-government/city-hall/services/serviceguelph/
+          - cell "City Hall, 1 Carden Street"
+          - cell "519-822-1260"
+          - cell "info@guelph.ca":
+            - link "info@guelph.ca":
+              - /url: mailto:info@guelph.ca
+        - row "Clerk’s Office City Hall, 1 Carden Street 519-837-5603 clerks@guelph.ca":
+          - cell "Clerk’s Office"
+          - cell "City Hall, 1 Carden Street"
+          - cell "519-837-5603"
+          - cell "clerks@guelph.ca":
+            - link "clerks@guelph.ca":
+              - /url: mailto:clerks@guelph.ca
+  - heading "Recreation" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Facility Location Phone E-mail":
+          - columnheader "Facility"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Centennial Park Arena 373-377 College Avenue West 519-837-5699 recreation@guelph.ca":
+          - cell "Centennial Park Arena":
+            - link "Centennial Park Arena":
+              - /url: /living/recreation/rec-facilities/centennial-park-arena/
+          - cell "373-377 College Avenue West"
+          - cell "519-837-5699"
+          - cell "recreation@guelph.ca":
+            - link "recreation@guelph.ca":
+              - /url: mailto:recreation@guelph.ca
+        - row "Evergreen Seniors Centre 683 Woolwich Street 519-823-1291 recreation@guelph.ca":
+          - cell "Evergreen Seniors Centre":
+            - link "Evergreen Seniors Centre":
+              - /url: /living/recreation/rec-facilities/evergreen-seniors-community-centre/
+          - cell "683 Woolwich Street"
+          - cell "519-823-1291"
+          - cell "recreation@guelph.ca":
+            - link "recreation@guelph.ca":
+              - /url: mailto:recreation@guelph.ca
+        - row "Exhibition Park Arena 70 Division Street 519-837-5699 recreation@guelph.ca":
+          - cell "Exhibition Park Arena":
+            - link "Exhibition Park Arena":
+              - /url: /living/recreation/rec-facilities/exhibition-park-arena/
+          - cell "70 Division Street"
+          - cell "519-837-5699"
+          - cell "recreation@guelph.ca":
+            - link "recreation@guelph.ca":
+              - /url: mailto:recreation@guelph.ca
+        - row "Victoria Road Community Centre 151 Victoria Road North 519-837-5699 recreation@guelph.ca":
+          - cell "Victoria Road Community Centre":
+            - link "Victoria Road Community Centre":
+              - /url: /living/recreation/rec-facilities/victoria-road-recreationcentre/
+          - cell "151 Victoria Road North"
+          - cell "519-837-5699"
+          - cell "recreation@guelph.ca":
+            - link "recreation@guelph.ca":
+              - /url: mailto:recreation@guelph.ca
+        - row "West End Community Centre 21 Imperial Road South 519-837-5699 recreation@guelph.ca":
+          - cell "West End Community Centre":
+            - link "West End Community Centre":
+              - /url: /living/recreation/rec-facilities/west-end-community-centre/
+          - cell "21 Imperial Road South"
+          - cell "519-837-5699"
+          - cell "recreation@guelph.ca":
+            - link "recreation@guelph.ca":
+              - /url: mailto:recreation@guelph.ca
+  - heading "Guelph Transit" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Department/Program Location Phone E-mail":
+          - columnheader "Department/Program"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Guelph Transit (general) 170 Watson Road South 519-822-1811 Option 0 transit@guelph.ca":
+          - cell "Guelph Transit (general)":
+            - link "Guelph Transit":
+              - /url: /living/getting-around/bus/
+            - text: (general)
+          - cell "170 Watson Road South"
+          - cell "519-822-1811 Option 0"
+          - cell "transit@guelph.ca":
+            - link "transit@guelph.ca":
+              - /url: mailto:transit@guelph.ca
+        - row "On Your Way 170 Watson Road South 519-822-1811 Option 3 onyourway@guelph.ca":
+          - cell "On Your Way":
+            - link "On Your Way":
+              - /url: /living/getting-around/bus/fares-and-passes/onyourway-fare-card/
+          - cell "170 Watson Road South"
+          - cell "519-822-1811 Option 3"
+          - cell "onyourway@guelph.ca":
+            - link "onyourway@guelph.ca":
+              - /url: mailto:onyourway@guelph.ca
+        - row "Mobility Transit 170 Watson Road South 519-822-1811 Option 1 mobility.transit@guelph.ca":
+          - cell "Mobility Transit":
+            - link "Mobility Transit":
+              - /url: /living/getting-around/bus/mobility-service/
+          - cell "170 Watson Road South"
+          - cell "519-822-1811 Option 1"
+          - cell "mobility.transit@guelph.ca":
+            - link "mobility.transit@guelph.ca":
+              - /url: mailto:mobility.transit@guelph.ca
+        - row "OnDemand Transit 170 Watson Road South 519-822-1811 Option 5 ondemand@guelph.ca":
+          - cell "OnDemand Transit":
+            - link "OnDemand Transit":
+              - /url: /living/getting-around/bus/schedules/on-demand-bus-service/
+          - cell "170 Watson Road South"
+          - cell "519-822-1811 Option 5"
+          - cell "ondemand@guelph.ca":
+            - link "ondemand@guelph.ca":
+              - /url: mailto:ondemand@guelph.ca
+  - heading "Guelph Public Library" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Facility Location Phone E-mail":
+          - columnheader "Facility"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Main/Administration 100 NorfolkStreet 519-824-6220 askus@guelphpl.ca":
+          - cell "Main/Administration":
+            - link "Main/Administration":
+              - /url: https://www.guelphpl.ca/
+          - cell "100 NorfolkStreet"
+          - cell "519-824-6220"
+          - cell "askus@guelphpl.ca":
+            - link "askus@guelphpl.ca":
+              - /url: mailto:askus@guelphpl.ca
+        - row "Bullfrog Mall branch 380 Eramosa Road 519-829-4401 askus@guelphpl.ca":
+          - cell "Bullfrog Mall branch":
+            - link "Bullfrog Mall branch":
+              - /url: https://www.guelphpl.ca/locations/5/
+          - cell "380 Eramosa Road"
+          - cell "519-829-4401"
+          - cell "askus@guelphpl.ca":
+            - link "askus@guelphpl.ca":
+              - /url: mailto:askus@guelphpl.ca
+        - row "Scottsdale Centre branch 650 Scottsdale Drive 519-829-4402 askus@guelphpl.ca":
+          - cell "Scottsdale Centre branch":
+            - link "Scottsdale Centre branch":
+              - /url: https://www.guelphpl.ca/locations/6/
+          - cell "650 Scottsdale Drive"
+          - cell "519-829-4402"
+          - cell "askus@guelphpl.ca":
+            - link "askus@guelphpl.ca":
+              - /url: mailto:askus@guelphpl.ca
+        - row "West End branch 21 Imperial Road South 519-829-4403 askus@guelphpl.ca":
+          - cell "West End branch":
+            - link "West End branch":
+              - /url: https://www.guelphpl.ca/locations/7/
+          - cell "21 Imperial Road South"
+          - cell "519-829-4403"
+          - cell "askus@guelphpl.ca":
+            - link "askus@guelphpl.ca":
+              - /url: mailto:askus@guelphpl.ca
+        - row "Westminster Square branch 100-31 Farley Drive 519-829-4404 askus@guelphpl.ca":
+          - cell "Westminster Square branch":
+            - link "Westminster Square branch":
+              - /url: https://www.guelphpl.ca/locations/8/
+          - cell "100-31 Farley Drive"
+          - cell "519-829-4404"
+          - cell "askus@guelphpl.ca":
+            - link "askus@guelphpl.ca":
+              - /url: mailto:askus@guelphpl.ca
+        - row "East Side branch 1 Starwood Drive. 519-829-4405 askus@guelphpl.ca":
+          - cell "East Side branch":
+            - link "East Side branch":
+              - /url: https://www.guelphpl.ca/locations/9/
+          - cell "1 Starwood Drive."
+          - cell "519-829-4405"
+          - cell "askus@guelphpl.ca":
+            - link "askus@guelphpl.ca":
+              - /url: mailto:askus@guelphpl.ca
+  - heading "Arts and Culture" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Facility Location Phone E-mail":
+          - columnheader "Facility"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Guelph Civic Museum 52 Norfolk Street 519-836-1221 museum@guelph.ca":
+          - cell "Guelph Civic Museum":
+            - link "Guelph Civic Museum":
+              - /url: https://guelphmuseums.ca/
+          - cell "52 Norfolk Street"
+          - cell "519-836-1221"
+          - cell "museum@guelph.ca":
+            - link "museum@guelph.ca":
+              - /url: mailto:museum@guelph.ca
+        - row "McCrae House 108 Water Street 519-836-1482 museum@guelph.ca":
+          - cell "McCrae House":
+            - link "McCrae House":
+              - /url: https://guelphmuseums.ca/venue/mccrae-house/
+          - cell "108 Water Street"
+          - cell "519-836-1482"
+          - cell "museum@guelph.ca":
+            - link "museum@guelph.ca":
+              - /url: mailto:museum@guelph.ca
+        - row "River Run Centre 35 Woolwich Street 519-837-5662 519-763-3000 (Box Office) info@riverrun.ca":
+          - cell "River Run Centre":
+            - link "River Run Centre":
+              - /url: https://riverrun.ca/
+          - cell "35 Woolwich Street"
+          - cell "519-837-5662 519-763-3000 (Box Office)"
+          - cell "info@riverrun.ca":
+            - link "info@riverrun.ca":
+              - /url: mailto:info@riverrun.ca
+        - row "Sleeman Centre 50 Woolwich Street 519-822-4900 fanexperience@guelph.ca":
+          - cell "Sleeman Centre":
+            - link "Sleeman Centre":
+              - /url: https://thesleemancentre.com/
+          - cell "50 Woolwich Street"
+          - cell "519-822-4900"
+          - cell "fanexperience@guelph.ca":
+            - link "fanexperience@guelph.ca":
+              - /url: mailto:fanexperience@guelph.ca
+        - row "Tourism City Hall 519-837-1335 visit@guelph.ca":
+          - cell "Tourism":
+            - link "Tourism":
+              - /url: https://visitguelphwellington.ca/
+          - cell "City Hall"
+          - cell "519-837-1335"
+          - cell "visit@guelph.ca":
+            - link "visit@guelph.ca":
+              - /url: mailto:visit@guelph.ca
+  - heading "Corporate Administration" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Department Location Phone E-mail":
+          - columnheader "Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "CAO’s Office City Hall 519-837-5602 cao@guelph.ca":
+          - cell "CAO’s Office"
+          - cell "City Hall"
+          - cell "519-837-5602"
+          - cell "cao@guelph.ca":
+            - link "cao@guelph.ca":
+              - /url: mailto:cao@guelph.ca
+        - row "Legal and Realty Services City Hall 519-837-5637 legal@guelph.ca":
+          - cell "Legal and Realty Services"
+          - cell "City Hall"
+          - cell "519-837-5637"
+          - cell "legal@guelph.ca"
+  - heading "Corporate Services" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Service/Department Location Phone E-mail":
+          - columnheader "Service/Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Human Resources City Hall 519-837-5601 hr@guelph.ca":
+          - cell "Human Resources"
+          - cell "City Hall"
+          - cell "519-837-5601"
+          - cell "hr@guelph.ca":
+            - link "hr@guelph.ca":
+              - /url: mailto:hr@guelph.ca
+        - row "Job applications City Hall 519-837-5601 careers@guelph.ca":
+          - cell "Job applications"
+          - cell "City Hall"
+          - cell "519-837-5601"
+          - cell "careers@guelph.ca":
+            - link "careers@guelph.ca":
+              - /url: mailto:careers@guelph.ca
+        - row "Corporate Communications City Hall 519-822-1260 communications@guelph.ca":
+          - cell "Corporate Communications"
+          - cell "City Hall"
+          - cell "519-822-1260"
+          - cell "communications@guelph.ca":
+            - link "communications@guelph.ca":
+              - /url: mailto:communications@guelph.ca
+        - row "Court Services 59 Carden Street 519-826-0762 courtservices@guelph.ca prosecutions@guelph.ca":
+          - cell "Court Services"
+          - cell "59 Carden Street"
+          - cell "519-826-0762"
+          - cell "courtservices@guelph.ca prosecutions@guelph.ca":
+            - link "courtservices@guelph.ca":
+              - /url: mailto:courtservices@guelph.ca
+            - link "prosecutions@guelph.ca":
+              - /url: mailto:prosecutions@guelph.ca
+        - row "Information Technology City Hall 519-822-1260 extension 2499":
+          - cell "Information Technology"
+          - cell "City Hall"
+          - cell "519-822-1260 extension 2499"
+          - cell
+  - heading "Mayor’s Office" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Department Location Phone E-mail":
+          - columnheader "Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Mayor’s Office City Hall 519-837-5643 mayor@guelph.ca":
+          - cell "Mayor’s Office":
+            - link "Mayor’s Office":
+              - /url: /city-government/mayor-and-council/mayors-office/
+          - cell "City Hall"
+          - cell "519-837-5643"
+          - cell "mayor@guelph.ca":
+            - link "mayor@guelph.ca":
+              - /url: mailto:mayor@guelph.ca
+  - heading "Councillors" [level=2]
+  - paragraph:
+    - text: Visit the
+    - link "City Council":
+      - /url: /city-government/mayor-and-council/city-council/
+    - text: section for contact information
+  - heading "Infrastructure, Development and Environment" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Service/Department Location Phone E-mail":
+          - columnheader "Service/Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Building Services City Hall 519-837-5615 building@guelph.ca":
+          - cell "Building Services":
+            - link "Building Services":
+              - /url: /city-government/building-permits-inspections/
+          - cell "City Hall"
+          - cell "519-837-5615"
+          - cell "building@guelph.ca":
+            - link "building@guelph.ca":
+              - /url: mailto:building@guelph.ca
+        - row "Business Development and Enterprise City Hall 519-837-5600 bizinfo@guelph.ca":
+          - cell "Business Development and Enterprise"
+          - cell "City Hall"
+          - cell "519-837-5600"
+          - cell "bizinfo@guelph.ca":
+            - link "bizinfo@guelph.ca":
+              - /url: mailto:bizinfo@guelph.ca
+        - row "Economic Development City Hall 519-837-5600 bizinfo@guelph.ca":
+          - cell "Economic Development":
+            - link "Economic Development":
+              - /url: /business/economic-development-office/
+          - cell "City Hall"
+          - cell "519-837-5600"
+          - cell "bizinfo@guelph.ca":
+            - link "bizinfo@guelph.ca":
+              - /url: mailto:bizinfo@guelph.ca
+        - row "Engineering Services City Hall 519-837-5604 engineering@guelph.ca":
+          - cell "Engineering Services"
+          - cell "City Hall"
+          - cell "519-837-5604"
+          - cell "engineering@guelph.ca":
+            - link "engineering@guelph.ca":
+              - /url: mailto:engineering@guelph.ca
+        - row "Planning Services City Hall 519-837-5616 planning@guelph.ca":
+          - cell "Planning Services":
+            - link "Planning Services":
+              - /url: /city-government/planning-and-development/
+          - cell "City Hall"
+          - cell "519-837-5616"
+          - cell "planning@guelph.ca":
+            - link "planning@guelph.ca":
+              - /url: mailto:planning@guelph.ca
+        - row "Traffic Investigations City Hall 519-837-5604 traffic@guelph.ca":
+          - cell "Traffic Investigations"
+          - cell "City Hall"
+          - cell "519-837-5604"
+          - cell "traffic@guelph.ca":
+            - link "traffic@guelph.ca":
+              - /url: mailto:traffic@guelph.ca
+        - row "Wastewater Services 530 Wellington Street 519-837-5629 wastewater@guelph.ca":
+          - cell "Wastewater Services":
+            - link "Wastewater Services":
+              - /url: /living/environment/water/groundwater/wastewater/
+          - cell "530 Wellington Street"
+          - cell "519-837-5629"
+          - cell "wastewater@guelph.ca":
+            - link "wastewater@guelph.ca":
+              - /url: mailto:wastewater@guelph.ca
+        - row "Water Services 29 Waterworks Place Monday to Friday 8 a.m.-4 p.m. 519-837-5627 waterservices@guelph.ca":
+          - cell "Water Services":
+            - link "Water Services":
+              - /url: /living/environment/water/
+          - cell "29 Waterworks Place"
+          - cell "Monday to Friday 8 a.m.-4 p.m. 519-837-5627"
+          - cell "waterservices@guelph.ca":
+            - link "waterservices@guelph.ca":
+              - /url: mailto:waterservices@guelph.ca
+  - heading "Operations" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Service/Department Location Phone E-mail":
+          - columnheader "Service/Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Business licensing, apply for a business licence City Hall 519-822-1260 extension 2551 licensing@guelph.ca":
+          - cell "Business licensing, apply for a business licence"
+          - cell "City Hall"
+          - cell "519-822-1260 extension 2551"
+          - cell "licensing@guelph.ca":
+            - link "licensing@guelph.ca":
+              - /url: mailto:licensing@guelph.ca
+        - row "Corporate and Community Safety (parking violations, bylaw enforcement etc,) City Hall 519-837-2529 Report a problem online":
+          - cell "Corporate and Community Safety (parking violations, bylaw enforcement etc,)"
+          - cell "City Hall"
+          - cell "519-837-2529"
+          - cell "Report a problem online":
+            - link "Report a problem online":
+              - /url: https://experience.arcgis.com/experience/aa79df9526ab4c99914adc950eca9141
+        - row "Parking permits City Hall 519-822-1260 press 0 info@guelph.ca":
+          - cell "Parking permits"
+          - cell "City Hall"
+          - cell "519-822-1260 press 0"
+          - cell "info@guelph.ca":
+            - link "info@guelph.ca":
+              - /url: mailto:info@guelph.ca
+        - row "Road and sidewalk maintenance, snow removal, broken traffic signs or signals. 45 Municipal Street 519-837-5628 Report a problem online":
+          - cell "Road and sidewalk maintenance, snow removal, broken traffic signs or signals."
+          - cell "45 Municipal Street"
+          - cell "519-837-5628"
+          - cell "Report a problem online":
+            - link "Report a problem online":
+              - /url: https://experience.arcgis.com/experience/aa79df9526ab4c99914adc950eca9141
+        - row "Solid Waste Resources (Waste Resource Innovation Centre) 110 Dunlop Drive 519-767-0598 waste@guelph.ca":
+          - cell "Solid Waste Resources (Waste Resource Innovation Centre)":
+            - link "Solid Waste Resources":
+              - /url: https://guelph.ca/waste
+            - text: (Waste Resource Innovation Centre)
+          - cell "110 Dunlop Drive"
+          - cell "519-767-0598"
+          - cell "waste@guelph.ca":
+            - link "waste@guelph.ca":
+              - /url: mailto:waste@guelph.ca
+  - heading "Finance" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Service/Department Location Phone E-mail":
+          - columnheader "Service/Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Accounts Payable City Hall 519-822-1260 extension 2408 accountspayable@guelph.ca":
+          - cell "Accounts Payable"
+          - cell "City Hall"
+          - cell "519-822-1260 extension 2408"
+          - cell "accountspayable@guelph.ca":
+            - link "accountspayable@guelph.ca":
+              - /url: mailto:accountspayable@guelph.ca
+        - row "Accounts Receivable City Hall 519-822-1260 extension 2308 accountsreceivable@guelph.ca":
+          - cell "Accounts Receivable"
+          - cell "City Hall"
+          - cell "519-822-1260 extension 2308"
+          - cell "accountsreceivable@guelph.ca":
+            - link "accountsreceivable@guelph.ca":
+              - /url: mailto:accountsreceivable@guelph.ca
+        - row "Administration City Hall 519-837-5610 finance@guelph.ca":
+          - cell "Administration"
+          - cell "City Hall"
+          - cell "519-837-5610"
+          - cell "finance@guelph.ca":
+            - link "finance@guelph.ca":
+              - /url: mailto:finance@guelph.ca
+        - row "Procurement and Risk Management City Hall 519-837-5610 purchasing@guelph.ca":
+          - cell "Procurement and Risk Management"
+          - cell "City Hall"
+          - cell "519-837-5610"
+          - cell "purchasing@guelph.ca":
+            - link "purchasing@guelph.ca":
+              - /url: mailto:purchasing@guelph.ca
+        - row "Revenue and Treasury City Hall 519-822-1260 extension 5605 tax@guelph.ca":
+          - cell "Revenue and Treasury"
+          - cell "City Hall"
+          - cell "519-822-1260 extension 5605"
+          - cell "tax@guelph.ca":
+            - link "tax@guelph.ca":
+              - /url: mailto:tax@guelph.ca
+  - heading "Enterprise Services" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Service/Department Location Phone E-mail":
+          - columnheader "Service/Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Community Energy City Hall 519-822-1260 extension 2079 energy@guelph.ca":
+          - cell "Community Energy":
+            - link "Community Energy":
+              - /url: /living/environment/energy/
+          - cell "City Hall"
+          - cell "519-822-1260 extension 2079"
+          - cell "energy@guelph.ca":
+            - link "energy@guelph.ca":
+              - /url: mailto:energy@guelph.ca
+        - row "Downtown Renewal City Hall 519-822-1260 extension 2475 downtown@guelph.ca":
+          - cell "Downtown Renewal"
+          - cell "City Hall"
+          - cell "519-822-1260 extension 2475"
+          - cell "downtown@guelph.ca":
+            - link "downtown@guelph.ca":
+              - /url: mailto:downtown@guelph.ca
+  - heading "Police, Fire and Emergency Services" [level=2]
+  - figure:
+    - table:
+      - rowgroup:
+        - row "Service/Department Location Phone E-mail":
+          - columnheader "Service/Department"
+          - columnheader "Location"
+          - columnheader "Phone"
+          - columnheader "E-mail"
+      - rowgroup:
+        - row "Emergency Not applicable 911 Not applicable":
+          - cell "Emergency":
+            - strong: Emergency
+          - cell "Not applicable"
+          - cell "911":
+            - strong: "911"
+          - cell "Not applicable"
+        - row "Fire Services 50 Wyndham Street South 519-824-3232 fire@guelph.ca":
+          - cell "Fire Services":
+            - link "Fire Services":
+              - /url: /living/emergency-services/fire-service/
+          - cell "50 Wyndham Street South"
+          - cell "519-824-3232"
+          - cell "fire@guelph.ca":
+            - link "fire@guelph.ca":
+              - /url: mailto:fire@guelph.ca
+        - row "Paramedic Administration 160 Clair Road West 519-822-1260 extension 2880 PS-ES-Incomingemsemails@guelph.ca":
+          - cell "Paramedic Administration":
+            - link "Paramedic Administration":
+              - /url: /living/emergency-services/ambulance-service/
+          - cell "160 Clair Road West"
+          - cell "519-822-1260 extension 2880"
+          - cell "PS-ES-Incomingemsemails@guelph.ca":
+            - link "PS-ES-Incomingemsemails@guelph.ca":
+              - /url: mailto:PS-ES-Incomingemsemails@guelph.ca
+        - row "Police Administration 15 Wyndham Street South 519-824-1212 Email list":
+          - cell "Police Administration":
+            - link "Police Administration":
+              - /url: https://www.guelphpolice.ca/
+          - cell "15 Wyndham Street South"
+          - cell "519-824-1212"
+          - cell "Email list":
+            - link "Email list":
+              - /url: https://www.guelphpolice.ca/subscribe/
+- complementary:
+  - text: Contact Us
+  - list:
+    - listitem:
+      - link "After-Hours Contact Numbers":
+        - /url: https://guelph.ca/contact/after-hours-contact-numbers/
+    - listitem:
+      - link "Holiday Hours":
+        - /url: https://guelph.ca/contact/holiday-hours/
+    - listitem:
+      - link "Organizational Chart":
+        - /url: https://guelph.ca/contact/organizational-contacts/
+- contentinfo:
+  - figure:
+    - img "City of Guelph"
+  - paragraph:
+    - strong: City of Guelph
+    - text: 1 Carden Street Guelph, Ontario N1H 3A1
+    - link "519-822-1260":
+      - /url: tel:519-822-1260
+    - text: TTY
+    - link "519-826-9771":
+      - /url: tel:5198269771
+    - link "info@guelph.ca":
+      - /url: mailto:info@guelph.ca
+  - list:
+    - listitem:
+      - link "Accessibility":
+        - /url: https://guelph.ca/living/accessibility/
+    - listitem:
+      - link "Contact":
+        - /url: /contact/
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy/
+    - listitem:
+      - link "Sitemap":
+        - /url: /sitemap/
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/guelph.ca
+    - img "Bluesky"
+  - link "Facebook":
+    - /url: https://facebook.com/cityofguelph
+    - img "Facebook"
+  - link "Instagram":
+    - /url: https://www.instagram.com/cityofguelph/
+    - img "Instagram"
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/company/city-of-guelph
+    - img "LinkedIn"
+  - link "X":
+    - /url: https://x.com/cityofguelph
+    - img "X"
+  - link "YouTube":
+    - /url: https://youtube.com/user/cityofguelph
+    - img "YouTube"
+  - link "Have Your Say":
+    - /url: https://haveyoursay.guelph.ca/en/
+    - img "Have Your Say"

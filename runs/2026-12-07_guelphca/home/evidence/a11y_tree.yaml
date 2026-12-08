@@ -1,0 +1,248 @@
+- link "Skip to content":
+  - /url: "#wp--skip-link--target"
+- banner:
+  - link "City of Guelph":
+    - /url: /
+    - img "City of Guelph"
+  - search:
+    - text: Search
+    - searchbox "Search"
+    - button "Search":
+      - img
+  - navigation:
+    - list:
+      - listitem:
+        - link "Living ":
+          - /url: /living/
+      - listitem:
+        - link "Business ":
+          - /url: /business/
+      - listitem:
+        - link "City Government ":
+          - /url: /city-government/
+      - listitem:
+        - link "Careers":
+          - /url: /employment-careers/
+      - listitem:
+        - link "News":
+          - /url: https://guelph.ca/news/
+      - listitem:
+        - link "en English":
+          - /url: "#"
+          - img "en"
+          - text: English
+- main:
+  - figure:
+    - img "City of Guelph"
+  - paragraph:
+    - link "City Icon Book a Facility":
+      - /url: https://guelph.ca/living/recreation/facility-rentals/
+      - img "City Icon"
+      - text: Book a Facility
+  - paragraph:
+    - link "Briefcase Icon Careers / Jobs":
+      - /url: https://guelph.ca/employment-careers/careers-jobs/
+      - img "Briefcase Icon"
+      - text: Careers / Jobs
+  - paragraph:
+    - link "Construction Icon Construction Projects":
+      - /url: https://guelph.ca/construction
+      - img "Construction Icon"
+      - text: Construction Projects
+  - paragraph:
+    - link "Gavel Icon Council Meetings":
+      - /url: https://guelph.ca/city-government/mayor-and-council/city-council/agendas-and-minutes/
+      - img "Gavel Icon"
+      - text: Council Meetings
+  - paragraph:
+    - link "Card Icon Fares & Passes":
+      - /url: https://guelph.ca/living/getting-around/bus/fares-and-passes/
+      - img "Card Icon"
+      - text: Fares & Passes
+  - paragraph:
+    - link "Garbage Truck Icon Garbage & Recycling":
+      - /url: https://guelph.ca/living/environment/garbage-and-recycling/
+      - img "Garbage Truck Icon"
+      - text: Garbage & Recycling
+  - paragraph:
+    - link "Car Icon Parking":
+      - /url: https://guelph.ca/living/getting-around/drive/parking/
+      - img "Car Icon"
+      - text: Parking
+  - paragraph:
+    - link "Ticket Icon Pay Fine or Ticket":
+      - /url: https://guelph.ca/living/provincial-offences-court/
+      - img "Ticket Icon"
+      - text: Pay Fine or Ticket
+  - paragraph:
+    - link "Inspection Icon Permits & Inspections":
+      - /url: https://guelph.ca/city-government/building-permits-inspections/
+      - img "Inspection Icon"
+      - text: Permits & Inspections
+  - paragraph:
+    - link "House Icon Property Taxes":
+      - /url: https://guelph.ca/city-government/budget-and-finance/property-taxes/
+      - img "House Icon"
+      - text: Property Taxes
+  - paragraph:
+    - link "Artist Icon Recreation Programs":
+      - /url: https://guelph.ca/living/recreation/recreation-programs/
+      - img "Artist Icon"
+      - text: Recreation Programs
+  - paragraph:
+    - link "Map Icon Report a Problem":
+      - /url: https://experience.arcgis.com/experience/aa79df9526ab4c99914adc950eca9141
+      - img "Map Icon"
+      - text: Report a Problem
+  - paragraph:
+    - link "Swimming Icon Swimming & Splashing":
+      - /url: https://guelph.ca/living/recreation/recreation-programs/swimming/
+      - img "Swimming Icon"
+      - text: Swimming & Splashing
+  - paragraph:
+    - link "Bus Icon Transit Schedules & Maps":
+      - /url: https://guelph.ca/living/getting-around/bus/schedules/
+      - img "Bus Icon"
+      - text: Transit Schedules & Maps
+  - paragraph:
+    - link "Helping Icon Volunteer Opportunities":
+      - /url: https://guelph.ca/living/volunteer-opportunities/
+      - img "Helping Icon"
+      - text: Volunteer Opportunities
+  - paragraph:
+    - link "Water Icon Water Bill":
+      - /url: https://guelph.ca/waterbill/
+      - img "Water Icon"
+      - text: Water Bill
+  - heading "News and Notices" [level=3]
+  - separator
+  - list:
+    - listitem:
+      - link "Request for Interest (RFI) Guelph Emergency Response & Preparedness Network":
+        - /url: https://guelph.ca/2026/12/request-for-interest-rfi-guelph-emergency-response-preparedness-network/
+      - time: December 7, 2026
+    - listitem:
+      - link "Guelph Transit launches digital signage":
+        - /url: https://guelph.ca/2026/12/guelph-transit-launches-digital-signage/
+      - time: December 7, 2026
+    - listitem:
+      - 'link "Proposed development in your community: 52 and 54 Nottingham Street"':
+        - /url: https://guelph.ca/2026/12/proposed-development-in-your-community-52-and-54-nottingham-street/
+      - time: December 3, 2026
+    - listitem:
+      - 'link "Construction notice: Road closure at intersection of Watson Road North and York Road"':
+        - /url: https://guelph.ca/2026/12/road-closure-at-york-road-and-watson-road-north-intersection/
+      - time: December 2, 2026
+    - listitem:
+      - 'link "Construction notice: Full closure on Arthur Street North due to Sewer pipe installation"':
+        - /url: https://guelph.ca/2026/12/road-closure-on-arthur-street-north/
+      - time: December 2, 2026
+  - paragraph:
+    - link "More News":
+      - /url: /news/
+  - heading "Upcoming Events" [level=3]
+  - separator
+  - list:
+    - listitem:
+      - link "Post-election Survey":
+        - /url: https://events.guelph.ca/event/post-election-survey/
+      - time: December 1, 2026
+    - listitem:
+      - link "Local Service Policy Survey":
+        - /url: https://events.guelph.ca/event/local-service-policy-survey/
+      - time: November 17, 2026
+  - paragraph
+  - paragraph:
+    - link "More Events":
+      - /url: https://events.guelph.ca/
+  - main:
+    - heading "Featured" [level=2]
+    - separator
+    - figure:
+      - img "Front of south end community centre"
+    - paragraph:
+      - link "South End Community Centre":
+        - /url: https://guelph.ca/living/recreation/rec-facilities/south-end-community-centre/
+    - paragraph:
+      - link "Downtown Infrastructure Renewal Program Downtown Infrastructure Renewal Program":
+        - /url: https://haveyoursay.guelph.ca/en/folders/downtown-renewal
+        - img "Downtown Infrastructure Renewal Program"
+        - text: Downtown Infrastructure Renewal Program
+    - paragraph:
+      - link "apartment building being constructed Housing in Guelph":
+        - /url: /living/house-and-home/housing-in-guelph/
+        - img "apartment building being constructed"
+        - text: Housing in Guelph
+    - paragraph:
+      - link "Strategic Plan Guelph’s Strategic Plan":
+        - /url: /plans-and-strategies/strategic-plan/
+        - img "Strategic Plan"
+        - text: Guelph’s Strategic Plan
+  - heading "Related Websites" [level=3]
+  - figure:
+    - link "Guelph Museums - Your stories live here.":
+      - /url: https://guelphmuseums.ca/
+      - img "Guelph Museums - Your stories live here."
+  - figure:
+    - link "Guelph Police Service":
+      - /url: https://www.guelphpolice.ca/
+      - img "Guelph Police Service"
+  - figure:
+    - link "Guelph Public Library":
+      - /url: https://www.guelphpl.ca/
+      - img "Guelph Public Library"
+  - figure:
+    - link "River Run Centre":
+      - /url: https://riverrun.ca/
+      - img "River Run Centre"
+  - figure:
+    - link "Sleeman Centre":
+      - /url: https://thesleemancentre.com/
+      - img "Sleeman Centre"
+- contentinfo:
+  - figure:
+    - img "City of Guelph"
+  - paragraph:
+    - strong: City of Guelph
+    - text: 1 Carden Street Guelph, Ontario N1H 3A1
+    - link "519-822-1260":
+      - /url: tel:519-822-1260
+    - text: TTY
+    - link "519-826-9771":
+      - /url: tel:5198269771
+    - link "info@guelph.ca":
+      - /url: mailto:info@guelph.ca
+  - list:
+    - listitem:
+      - link "Accessibility":
+        - /url: https://guelph.ca/living/accessibility/
+    - listitem:
+      - link "Contact":
+        - /url: /contact/
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy/
+    - listitem:
+      - link "Sitemap":
+        - /url: /sitemap/
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/guelph.ca
+    - img "Bluesky"
+  - link "Facebook":
+    - /url: https://facebook.com/cityofguelph
+    - img "Facebook"
+  - link "Instagram":
+    - /url: https://www.instagram.com/cityofguelph/
+    - img "Instagram"
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/company/city-of-guelph
+    - img "LinkedIn"
+  - link "X":
+    - /url: https://x.com/cityofguelph
+    - img "X"
+  - link "YouTube":
+    - /url: https://youtube.com/user/cityofguelph
+    - img "YouTube"
+  - link "Have Your Say":
+    - /url: https://haveyoursay.guelph.ca/en/
+    - img "Have Your Say"

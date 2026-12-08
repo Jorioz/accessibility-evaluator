@@ -1,0 +1,48 @@
+{
+ "url": "https://guelph.ca/contact/",
+ "final_url": "https://guelph.ca/contact/",
+ "collected": "2026-12-07T23:42:23",
+ "browser": "chromium (Playwright)",
+ "axe_version": "4.14.1",
+ "tab_stops": 30,
+ "screenshots": {
+  "desktop": [
+   "desktop_1.jpg",
+   "desktop_2.jpg",
+   "desktop_3.jpg",
+   "desktop_4.jpg",
+   "desktop_5.jpg"
+  ],
+  "w320": [
+   "w320_1.jpg",
+   "w320_2.jpg",
+   "w320_3.jpg",
+   "w320_4.jpg",
+   "w320_5.jpg",
+   "w320_6.jpg",
+   "(page continues: only the first 9600px of 15018px were captured)"
+  ],
+  "w320_horizontal_scroll": false,
+  "zoom200": [
+   "zoom200_1.jpg",
+   "zoom200_2.jpg",
+   "zoom200_3.jpg",
+   "zoom200_4.jpg",
+   "zoom200_5.jpg",
+   "zoom200_6.jpg",
+   "(page continues: only the first 4800px of 9265px were captured)"
+  ],
+  "zoom200_horizontal_scroll": false
+ },
+ "warnings": [],
+ "timings_s": {
+  "load": 3.5,
+  "probe": 0.2,
+  "axe": 0.5,
+  "screens_desktop": 0.5,
+  "tab_log": 10.3,
+  "screens_responsive": 6.4,
+  "form_test": 7.9
+ },
+ "total_s": 29.9
+}
