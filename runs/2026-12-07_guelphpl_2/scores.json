@@ -1,0 +1,623 @@
+{
+ "site": "2026-12-07_guelphpl_2",
+ "source": "runs\\2026-12-07_guelphpl_2",
+ "generated": "2026-12-07T23:36:16",
+ "pages": [
+  {
+   "page": "digital-library",
+   "url": "https://www.guelphpl.ca/digital-library/",
+   "sections": {
+    "see_it": {
+     "label": "See it",
+     "earned": 4.5,
+     "max": 9.0,
+     "full_max": 9.0,
+     "checks": [
+      {
+       "id": "S1",
+       "question": "Do all informative images have meaningful alt text, and decorative images an empty alt (`alt=\"\"`)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Blind / screen reader users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "Logo link img has alt=\"Guelph Public Library\" and the Google Translate img has alt=\"Google Translate\". The 12 category icons, the \"Get a Library card\" photo and the Tech Help card photo all use alt=\"\" (most with aria-hidden) because the visible text next to them already gives the same information. All visible SVG icons are aria-hidden. axe image-alt passes.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S2",
+       "question": "Does body text have at least 4.5:1 contrast against its background (3:1 for large text)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.4.3 (Level AA) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Low vision, colour-blind users",
+       "result": "Fail",
+       "confidence": "Medium",
+       "score_field": "0",
+       "evidence": "axe color-contrast flags 15 elements. 13 of them are the green link buttons (white #ffffff on #508072, 4.49:1, 16px normal text): \"A to Z resources\" plus all 12 category buttons such as \"Automotive and engine repair\" and \"Research and reference\". These buttons are the page's main content. The \"Get a Library card\" banner text `div[data-key=\"banner-description\"]` (\"Your Guelph Public Library card gives you access to our online resources.\") is white on #008bb4 at 3.92:1 (14px). The banner callout link `a.d-md-inline-block` (\"Learn more\") is #008bb4 on white at 3.92:1. The two header search `<select>`s that axe marked incomplete show dark grey text on white in the screenshot, so they look fine.",
+       "fix": "Darken the button background in `.s-link-button` from #508072 to #4e7d70 or darker (for example #467266) so white text reaches 4.5:1 or more. Darken the banner colour #008bb4 to #007599 or darker, both for the `.c-banner__description` background and for the \"Learn more\" callout text.",
+       "points": 0.0
+      },
+      {
+       "id": "S3",
+       "question": "Are headings, lists, tables and landmarks marked up with proper semantic HTML?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "The core structure is sound: one h1 \"Digital library\" inside `<main>`, a logical h2/h3 order, header, nav, main and footer landmarks, no tables, and axe heading-order, list and landmark rules pass. Problems found: - The 12-card category grid (\"Automotive and engine repair\" \u2026 \"Research and reference\") is not coded as a list. None of the 29 `<ul>`s holds these items. - The mega-menu `<nav>` has a leftover heading \"Programs and events DRAFT\" and repeats the \"By Audience\", \"By Interest\" and \"Featured Programs\" h3s. It also holds 11 headings that come before the h1. - Three empty `<ul>` elements have 0 items. - The footer h3 \"Contact the Library\" appears twice.",
+       "fix": "Wrap the 12 category cards in `<ul>`/`<li>`. Remove the duplicate \"Programs and events DRAFT\" menu block and its repeated h3s. Remove the empty `<ul>` elements. Keep only one \"Contact the Library\" h3 in the footer.",
+       "points": 1.5
+      }
+     ],
+     "priorities": [
+      "S2 (Fail, High): Darken the #508072 button background (13 link buttons) and the #008bb4 banner colour (banner text and the \"Learn more\" link) so all text reaches at least 4.5:1.",
+      "S3 (Partial, High): Mark up the 12 category cards as a `<ul>` list, remove the leftover \"Programs and events DRAFT\" menu heading block and the empty `<ul>`s, and remove the duplicate \"Contact the Library\" heading."
+     ]
+    },
+    "use_it": {
+     "label": "Use it",
+     "earned": 6.5,
+     "max": 8.0,
+     "full_max": 8.0,
+     "checks": [
+      {
+       "id": "U1",
+       "question": "Can every link, button and control be reached and operated with the keyboard alone?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard, switch and screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "All 30 logged Tab stops land on visible controls in a logical order, and no clickable `<div>`/`<span>` without focus was found. Native `<button>` elements are used for the main menu (\"Browse the library\", \"Programs and events\", \"Services\"), the alert (\"Read more\", \"Close message 1 of 1\") and the 5 FAQ accordions. However 4 custom controls are not native buttons: the 3 header pop-up toggles `<a role=\"button\" href=\"#\" aria-haspopup=\"true\" aria-expanded=\"false\">` \"Hours & Locations\" and \"Help\", and `<a role=\"button\" href=\"javascript:void(0);\">` \"Log In / My GPL\" (Tab stops 6-8), plus `<div role=\"button\" tabindex=\"0\">` \"Open chat\" (outside the logged stops). As links, the 3 anchors get only Enter from the browser, and the div gets neither Enter nor Space. Nothing in the evidence shows that Space opens them or that Esc closes their overlays. The log covers only 30 of about 74 focusable elements.",
+       "fix": "Replace the 3 header `<a role=\"button\">` toggles (Hours & Locations, Help, Log In / My GPL) and `div[role=button]` \"Open chat\" with native `<button type=\"button\">` elements, or add keydown handlers so Enter and Space open them, and close the opened overlays with Esc, returning focus to the toggle.",
+       "points": 1.5
+      },
+      {
+       "id": "U3",
+       "question": "Is a visible focus indicator shown on every focused element?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.4.7 (Level AA) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "All 30 focus screenshots show a visible dark outline (outline auto 1-5px), and the resource tiles also darken. The search input (stop 12) uses `outline: none` but replaces it with a blue border and box-shadow. No outline-removal CSS was found in readable stylesheets, but only 30 of about 74 stops were logged.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "U6",
+       "question": "Is there a skip link or landmarks to bypass repeated navigation?",
+       "section": "use_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Keyboard, screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "2",
+       "evidence": "The first 3 Tab stops are visible-on-focus skip links (\"Skip to main navigation\", \"Skip to search\", \"Skip to content\" href=#content-start), and all of their targets exist. The page also has `<header>`, `<nav>`, `<main>` and `<footer>` landmarks, and axe passes `bypass` and `skip-link`.",
+       "fix": "None",
+       "points": 2.0
+      }
+     ],
+     "priorities": [
+      "U1 (Partial, High): Make the header toggles \"Hours & Locations\", \"Help\" and \"Log In / My GPL\" (`a[role=button]`) and the \"Open chat\" `div[role=button]` native `<button>` elements, or script Enter and Space to open them and Esc to close their overlays."
+     ]
+    },
+    "understand_it": {
+     "label": "Understand it",
+     "earned": 6.0,
+     "max": 7.0,
+     "full_max": 7.0,
+     "checks": [
+      {
+       "id": "D1",
+       "question": "Do all form fields have visible labels or instructions tied to the input?",
+       "section": "understand_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "3.3.2 / 1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "All visible fields are labelled: the header search selects use `<label>` \"Search the\" and \"by\", the search input has aria-label=\"Enter search term\" next to the visible \"Search the Catalogue by Keyword\" text and a submit button named \"Search\", and the Google Translate `<select>` has aria-label=\"Language Translate Widget\" and shows \"Select Language\". axe `label` and `select-name` pass. The unlabelled Google Translate inputs in form #4 are hidden.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "D3",
+       "question": "Is each link's purpose clear from its text (no bare \"click here\" or \"read more\")?",
+       "section": "understand_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.4 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1",
+       "evidence": "Most of the 165 links are descriptive, but 3 are not. Two links both named \"Learn more\" go to different places (https://www.guelphpl.ca/news/some-main-library-programs-shift-to-alternative-sp\u2026 in the alert banner, and https://www.guelphpl.ca/librarycard/ in the \"Get a Library card\" banner). Neither has an aria-label that tells them apart. One image-only link to https://www.guelphpl.ca/tech-help/ has an empty accessible name (text=\"\", name=\"\").",
+       "fix": "Add aria-label=\"Learn more about program location changes at Main Library\" to the alert-banner \"Learn more\" link and aria-label=\"Learn more about getting a library card\" to the library-card banner link. On the image-only Tech Help link, give the `<img>` alt=\"Tech Help\", or remove the duplicate image link from the tab order with aria-hidden=\"true\" tabindex=\"-1\" because \"Access Tech Help\" already links to the same URL.",
+       "points": 1.0
+      },
+      {
+       "id": "D6",
+       "question": "Does each page have a unique, descriptive `<title>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "2.4.2 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users, all users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<title>` \"Digital library | Guelph Public Library\" names the page and the site, and it matches the h1 \"Digital library\".",
+       "fix": "None",
+       "points": 1.0
+      },
+      {
+       "id": "D7",
+       "question": "Is the page language set with a `lang` attribute on `<html>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "3.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<html lang=\"en-CA\">` is present and valid; axe `html-has-lang` and `html-lang-valid` pass.",
+       "fix": "None",
+       "points": 1.0
+      }
+     ],
+     "priorities": [
+      "D3 (Partial, Medium): Give the two \"Learn more\" links unique accessible names (e.g. aria-label=\"Learn more about getting a library card\"), and give the image-only Tech Help link alt=\"Tech Help\" or hide it from assistive technology."
+     ]
+    }
+   },
+   "errors": [],
+   "earned": 17.0,
+   "max": 24.0,
+   "full_max": 24.0,
+   "percent": 70.8
+  },
+  {
+   "page": "home",
+   "url": "https://www.guelphpl.ca/",
+   "sections": {
+    "see_it": {
+     "label": "See it",
+     "earned": 6.0,
+     "max": 9.0,
+     "full_max": 9.0,
+     "checks": [
+      {
+       "id": "S1",
+       "question": "Do all informative images have meaningful alt text, and decorative images an empty alt (`alt=\"\"`)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Blind / screen reader users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "Logo has alt=\"Guelph Public Library\"; the Holiday Programs banner, Spotlight photos, staff-pick placeholders, email envelope and app graphics use alt=\"\" (and aria-hidden) next to link/heading text that carries the same meaning (e.g. banner link text \"Holiday programs at the Library\"); book covers use alt=\"\" inside links whose text gives title and author; all visible SVG icons are aria-hidden; axe image-alt passes.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S2",
+       "question": "Does body text have at least 4.5:1 contrast against its background (3:1 for large text)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.4.3 (Level AA) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Low vision, colour-blind users",
+       "result": "Partial",
+       "confidence": "High",
+       "score_field": "1.5",
+       "evidence": "axe color-contrast violation on 1 element: the email sign-up description `.c-banner__description--email` (\"Sign up to get the latest updates on what's happening at Guelph Public Library!\") is #ffffff on #508072 at 16px normal = 4.49:1 (needs 4.5:1). The two axe \"incomplete\" header search `<select>`s (Catalogue / Keyword) show dark grey text on white in the screenshot and look fine; other body text (grey card descriptions, nav, footer, banners) looks sufficient in the screenshots.",
+       "fix": "Darken the email banner background (e.g. change #508072 to #4a776a or darker) or otherwise raise `.c-banner__description--email` contrast to at least 4.5:1.",
+       "points": 1.5
+      },
+      {
+       "id": "S3",
+       "question": "Are headings, lists, tables and landmarks marked up with proper semantic HTML?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "Structure is mostly sound (one h1 \"Guelph Public Library Homepage\", h2 sections, footer lists, header/nav/main/footer landmarks, axe heading-order/list/landmark rules pass), but: (1) leftover heading \"Programs and events DRAFT\" plus a duplicated \"By Audience / By Interest / Featured Programs\" sub-menu (16 mega-menu h2/h3 headings all come before the h1); (2) duplicated heading text: h2 \"Newly added\" twice (second visually hidden) and h3 \"Contact the Library\" twice; (3) the 4 Spotlight cards and 4 \"Curated for you\" staff-pick cards are visual groups of cards not coded as a list; (4) two `role=search` landmarks with no label, and 3 empty `<ul>` elements (0 items).",
+       "fix": "Remove the \"Programs and events DRAFT\" heading and its duplicate sub-menu; remove the duplicate visually-hidden h2 \"Newly added\" and hidden h3 \"Contact the Library\"; wrap the Spotlight and staff-pick cards in `<ul>`/`<li>`; give each search landmark an aria-label (e.g. aria-label=\"Catalogue search\") and remove the empty `<ul>`s.",
+       "points": 1.5
+      }
+     ],
+     "priorities": [
+      "S3 (Partial, High): remove the \"Programs and events DRAFT\" heading and duplicate menu block, remove duplicate \"Newly added\"/\"Contact the Library\" headings, and code the Spotlight and staff-pick card grids as `<ul>`/`<li>`.",
+      "S2 (Partial, High): raise the email sign-up banner text contrast (white on #508072, 4.49:1) to at least 4.5:1 by darkening the background."
+     ]
+    },
+    "use_it": {
+     "label": "Use it",
+     "earned": 6.5,
+     "max": 8.0,
+     "full_max": 8.0,
+     "checks": [
+      {
+       "id": "U1",
+       "question": "Can every link, button and control be reached and operated with the keyboard alone?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard, switch and screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "All 30 logged Tab stops reach their controls in a logical order and no clickable element without focus was found. Most controls are native (`<button>` for \"Browse the library\", \"Programs and events\", \"Services\", \"Read more\", \"Close message 1 of 1\", \"Search\"; `<select>`s; `<a href>` links). However, 3 utility-bar menu toggles are custom links: `<a role=\"button\" href=\"#\" aria-expanded=\"false\" aria-haspopup=\"true\">` \"Hours & Locations\", `<a role=\"button\" href=\"#\">` \"Help\" and `<a role=\"button\" href=\"javascript:void(0);\">` \"Log In / My GPL\" (stops 6-8). As links they get Enter from the browser, but nothing in the evidence shows they open with Space or that their overlays close with Esc. The three `role=\"tab\"` tablists (\"Curated for you\", \"Newly added\", \"New to CloudLibrary\") use roving tabindex (only the selected tab is focusable), so arrow-key switching is required but could not be confirmed. The log covers only 30 of about 92 focusable elements.",
+       "fix": "Change the \"Hours & Locations\", \"Help\" and \"Log In / My GPL\" toggles from `<a role=\"button\" href=\"#\">` to native `<button type=\"button\" aria-expanded=\"false\">` (or add a keydown handler that opens them on Space and closes the overlay on Esc, returning focus to the toggle), and make sure the `role=\"tablist\"` widgets switch tabs with Left/Right arrow keys.",
+       "points": 1.5
+      },
+      {
+       "id": "U3",
+       "question": "Is a visible focus indicator shown on every focused element?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.4.7 (Level AA) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "All 30 logged stops change style on focus and the crops show a clear dark outline (skip links, nav buttons, event links, \"View more events\"); the search input (stop 12) uses `outline: none` but replaces it with a blue border and box-shadow that is visible in tab_12; no `outline: none` rules were found in readable stylesheets (log covers 30 of about 92 stops).",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "U6",
+       "question": "Is there a skip link or landmarks to bypass repeated navigation?",
+       "section": "use_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Keyboard, screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "2",
+       "evidence": "The first three Tab stops are visible-on-focus skip links (\"Skip to main navigation\", \"Skip to search\", \"Skip to content\" -> `#content-start`, target exists), and the page has `<header>`, `<nav>`, `<main>` and `<footer>` landmarks; axe `bypass` and `skip-link` pass.",
+       "fix": "None",
+       "points": 2.0
+      }
+     ],
+     "priorities": [
+      "U1 (Partial, High): Make the \"Hours & Locations\", \"Help\" and \"Log In / My GPL\" `<a role=\"button\">` toggles native `<button>` elements (or script Space to open and Esc to close), and confirm arrow-key support in the `role=\"tablist\"` widgets."
+     ]
+    },
+    "understand_it": {
+     "label": "Understand it",
+     "earned": 4.5,
+     "max": 7.0,
+     "full_max": 7.0,
+     "checks": [
+      {
+       "id": "D1",
+       "question": "Do all form fields have visible labels or instructions tied to the input?",
+       "section": "understand_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "3.3.2 / 1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "All visible fields have a programmatic name (axe `label` and `select-name` pass): the \"Search the\" and \"by\" selects have visible labels, and the Google Translate select has aria-label=\"Language Translate Widget\" with visible \"Select Language\" text. 1 visible field has no visible label. The newsletter email input (`input#js-email-input-m-98psvyc3uanw.c-banner__input`, form #4 \"New Email Sign Up\") has only a visually-hidden `<label>` \"Email Address\" and placeholder=\"Your Email Address\". On screen, the placeholder is the only label and it disappears once the user types. The input is `required`, but nothing visible says so. The catalogue search box (`input[type=search]`, aria-label=\"Enter search term\") also has no visible label, but the visible \"Search the Catalogue by Keyword\" text and the search button give enough context, so it is acceptable.",
+       "fix": "Make the email field's existing `<label>` \"Email Address\" visible (remove the visually-hidden class) or add a persistent visible label above `input.c-banner__input`, and mark it as required in the visible label text (e.g. \"Email address (required)\").",
+       "points": 1.5
+      },
+      {
+       "id": "D3",
+       "question": "Is each link's purpose clear from its text (no bare \"click here\" or \"read more\")?",
+       "section": "understand_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.4 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1",
+       "evidence": "Most of the 197 links have descriptive text (navigation, event titles, book titles, footer links). The collected link data reports 8 image-only card links with an empty accessible name (text=\"\" name=\"\"): 4 in the Spotlight section (e.g. `a[href=\"https://www.guelphpl.ca/tech-help/\"]`, `/printing-scanning-and-copying/`, `/technology-resources/`, `/makerspace/`) and 4 in Staff picks (e.g. `a[href=\".../v2/list/display/2855384487/3139629667\"]`). axe `link-name` passed, so these links may be hidden from assistive technology. Each one duplicates the title link next to it. The alert-bar link \"Learn more\" (\u2192 /news/some-main-library-programs-shift-to-alternative-sp\u2026) is vague on its own. The repeated \"SERVICE\" (3 instances) and \"STAFF LIST\" (4 instances) category links do not say where they go. The \"Hours & Locations Hours & Locations\" and \"Help Help\" links have names that repeat themselves. These are isolated problems, not widespread.",
+       "fix": "Give each Spotlight/Staff picks image link `aria-hidden=\"true\" tabindex=\"-1\"`, or combine it with its title link (or give it alt text matching the title, e.g. alt=\"Access Tech Help\"). Change the alert link to \"Learn more about Main Library program location changes\". Change the category links to e.g. \"All services\" / \"All staff lists\" or add `aria-label=\"Browse all services\"`.",
+       "points": 1.0
+      },
+      {
+       "id": "D6",
+       "question": "Does each page have a unique, descriptive `<title>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "2.4.2 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users, all users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<title>Guelph Public Library</title>` names the site, which suits its homepage; axe `document-title` passes.",
+       "fix": "None",
+       "points": 1.0
+      },
+      {
+       "id": "D7",
+       "question": "Is the page language set with a `lang` attribute on `<html>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "3.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<html lang=\"en-CA\">` is present and valid; axe `html-has-lang` and `html-lang-valid` pass.",
+       "fix": "None",
+       "points": 1.0
+      }
+     ],
+     "priorities": [
+      "D1 (Partial, High): Add a persistent visible \"Email address (required)\" label to the newsletter sign-up input `input.c-banner__input`, instead of relying on the placeholder.",
+      "D3 (Partial, Medium): Name or hide the 8 empty image links in Spotlight and Staff picks, make the alert-bar \"Learn more\" link descriptive, and make the \"SERVICE\"/\"STAFF LIST\" category link text clear."
+     ]
+    }
+   },
+   "errors": [],
+   "earned": 17.0,
+   "max": 24.0,
+   "full_max": 24.0,
+   "percent": 70.8
+  },
+  {
+   "page": "librarycard",
+   "url": "https://www.guelphpl.ca/librarycard/",
+   "sections": {
+    "see_it": {
+     "label": "See it",
+     "earned": 4.5,
+     "max": 9.0,
+     "full_max": 9.0,
+     "checks": [
+      {
+       "id": "S1",
+       "question": "Do all informative images have meaningful alt text, and decorative images an empty alt (`alt=\"\"`)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Blind / screen reader users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "Both visible `<img>` elements have meaningful alt: the linked logo `alt=\"Guelph Public Library\"` (link to the home page) and `alt=\"Google Translate\"`; all icon SVGs (chevrons, close, footer Facebook/Instagram/YouTube icons) are `aria-hidden=\"true\"`, the only empty-alt image is a hidden Translate logo, and the library-card hero photo is not an `<img>` (decorative CSS background); axe `image-alt` passes.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "S2",
+       "question": "Does body text have at least 4.5:1 contrast against its background (3:1 for large text)?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.4.3 (Level AA) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Low vision, colour-blind users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "Body text (dark grey on white), headings, white-on-purple nav/Contact band and white-on-grey alert bar (about 4.9:1) all pass, and axe `color-contrast` has no violations; the 2 axe \"incomplete\" items are the header search `<select>`s (\"Catalogue\", \"Keyword\"), which render as dark grey on white in the screenshot and pass. One isolated failure: the fixed \"Ask a Question\" side tab shows white text on light green (sampled about #87BE64), roughly 2.2:1, below even the 3:1 large-text minimum.",
+       "fix": "Darken the \"Ask a Question\" tab background to at least #3B7A2A (or similar green giving 4.5:1 with white text), or switch its text to a dark colour such as #1A1A1A.",
+       "points": 1.5
+      },
+      {
+       "id": "S3",
+       "question": "Are headings, lists, tables and landmarks marked up with proper semantic HTML?",
+       "section": "see_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader users",
+       "result": "Fail",
+       "confidence": "Medium",
+       "score_field": "0",
+       "evidence": "Both data tables on the page (2 of 2) have no `<th>` or caption: the \"Borrowing\" loan-period table and the \"Delivery schedule of notices\" table code their header rows as `<td><strong>Item Borrowed</strong></td>` / `<td><strong>Notice type</strong></td>`, so cells are not associated with headers. Also: 16 hidden mega-menu headings (h2 \"Search\", \"Browse the library\", etc.) come before the `<h1>` \"Get a Library card\"; leftover heading text h2 \"Programs and events DRAFT\" duplicates the \"Programs and events\" menu headings; an empty visually-hidden `<h4>` sits after \"Delivery schedule of notices\"; the header `<nav>` has no `aria-label` while three other `<nav>`s share the same label \"Your Library top nav\". Body headings, lists and the main/header/footer landmarks are otherwise coded correctly.",
+       "fix": "Change the first row of each table to `<th scope=\"col\">` cells (e.g. `<th scope=\"col\">Item Borrowed</th>`, `<th scope=\"col\">Notice type</th>`) inside a `<thead>`, and add a `<caption>`; remove the \"Programs and events DRAFT\" menu block and the empty `<h4>`; add `aria-label=\"Main\"` to the header `<nav>` and give the duplicate \"Your Library top nav\" navs distinct labels or remove the duplicate copies.",
+       "points": 0.0
+      }
+     ],
+     "priorities": [
+      "S3: Recode the header rows of the \"Borrowing\" and \"Delivery schedule of notices\" tables as `<th scope=\"col\">` in a `<thead>`, and clean up the \"DRAFT\" menu heading, empty `<h4>` and unlabelled/duplicate-label `<nav>`s.",
+      "S2: Darken the \"Ask a Question\" tab background (or use dark text) so its text reaches at least 4.5:1."
+     ]
+    },
+    "use_it": {
+     "label": "Use it",
+     "earned": 6.5,
+     "max": 8.0,
+     "full_max": 8.0,
+     "checks": [
+      {
+       "id": "U1",
+       "question": "Can every link, button and control be reached and operated with the keyboard alone?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard, switch and screen reader users",
+       "result": "Partial",
+       "confidence": "Medium",
+       "score_field": "1.5",
+       "evidence": "All 30 logged Tab stops reached their controls in a logical order and no clickable element without focus was found (\"Clickable-looking elements that cannot get keyboard focus: None found\"). However, 4 custom controls are not native buttons: 3 header links with `role=\"button\"` and `aria-expanded`/`aria-haspopup` (\"Hours & Locations\" `href=\"#\"`, \"Help\" `href=\"#\"`, \"Log In / My GPL\" `href=\"javascript:void(0);\"`) and `<div role=\"button\" tabindex=\"0\">` \"Open chat\". A link gets only Enter from the browser and a div gets neither, and nothing in the evidence shows these open with Space or that their pop-ups close with Esc. The main-nav menu toggles (\"Browse the library\", \"Programs and events\", \"Services\") are native `<button>`s. Only 30 of about 69 focusable elements were logged, so \"Open chat\" was not seen receiving focus.",
+       "fix": "Replace the `<a role=\"button\">` header toggles (Hours & Locations, Help, Log In / My GPL) and `div[role=\"button\"]` \"Open chat\" with native `<button type=\"button\">` elements, or add keydown handlers so Enter and Space open them and Esc closes the opened overlay and returns focus to the toggle.",
+       "points": 1.5
+      },
+      {
+       "id": "U3",
+       "question": "Is a visible focus indicator shown on every focused element?",
+       "section": "use_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "2.4.7 (Level AA) | AODA baseline: Yes",
+       "test_method": "Manual",
+       "who": "Keyboard users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "All 30 logged stops show a visible focus change in the screenshots (dark/white outline rings on links, buttons and selects; the search input at stop 12 swaps outline for a blue border and box-shadow), and no `outline: none` rules were found in readable stylesheets; the remaining ~39 focusable elements were not logged.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "U6",
+       "question": "Is there a skip link or landmarks to bypass repeated navigation?",
+       "section": "use_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Keyboard, screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "2",
+       "evidence": "Tab stops 1-3 are visible-on-focus skip links (\"Skip to main navigation\", \"Skip to search\", \"Skip to content\" -> `#content-start`, target exists), and the page has `<main>`, `<nav>`, `<header>` and `<footer>` landmarks; axe `bypass` and `skip-link` passed.",
+       "fix": "None",
+       "points": 2.0
+      }
+     ],
+     "priorities": [
+      "U1 (Partial, High): Make the `<a role=\"button\">` header toggles (Hours & Locations, Help, Log In / My GPL) and `div[role=\"button\"]` \"Open chat\" native `<button>` elements, or script Enter/Space to open and Esc to close them."
+     ]
+    },
+    "understand_it": {
+     "label": "Understand it",
+     "earned": 7.0,
+     "max": 7.0,
+     "full_max": 7.0,
+     "checks": [
+      {
+       "id": "D1",
+       "question": "Do all form fields have visible labels or instructions tied to the input?",
+       "section": "understand_it",
+       "impact": "High",
+       "weight": 3,
+       "wcag": "3.3.2 / 1.3.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "3",
+       "evidence": "All visible fields are labelled: header selects use visible `<label>`s \"Search the\" and \"by\", the catalogue search input has aria-label=\"Enter search term\" next to a Search submit button, and the Google Translate select has aria-label=\"Language Translate Widget\" with visible \"Select Language\" text; the unlabelled translate_voting inputs are hidden; axe `label` and `select-name` pass.",
+       "fix": "None",
+       "points": 3.0
+      },
+      {
+       "id": "D3",
+       "question": "Is each link's purpose clear from its text (no bare \"click here\" or \"read more\")?",
+       "section": "understand_it",
+       "impact": "Medium",
+       "weight": 2,
+       "wcag": "2.4.4 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto + Manual",
+       "who": "Screen reader, cognitive users",
+       "result": "Pass",
+       "confidence": "Medium",
+       "score_field": "2",
+       "evidence": "Link text is descriptive across 181 links; image-only logo/social links have accessible names (axe `link-name` passes); the only vague link is a single \"Learn more\" in the alert banner whose purpose comes from its surrounding alert text about the accessible lift being out of service, with no repeated vague links going to different places.",
+       "fix": "None",
+       "points": 2.0
+      },
+      {
+       "id": "D6",
+       "question": "Does each page have a unique, descriptive `<title>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "2.4.2 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users, all users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<title>` is \"Get a Library card | Guelph Public Library\", which matches the h1 and names the site.",
+       "fix": "None",
+       "points": 1.0
+      },
+      {
+       "id": "D7",
+       "question": "Is the page language set with a `lang` attribute on `<html>`?",
+       "section": "understand_it",
+       "impact": "Low",
+       "weight": 1,
+       "wcag": "3.1.1 (Level A) | AODA baseline: Yes",
+       "test_method": "Auto",
+       "who": "Screen reader users",
+       "result": "Pass",
+       "confidence": "High",
+       "score_field": "1",
+       "evidence": "`<html lang=\"en-CA\">` is present and valid; axe `html-has-lang` and `html-lang-valid` pass.",
+       "fix": "None",
+       "points": 1.0
+      }
+     ],
+     "priorities": [
+      "None"
+     ]
+    }
+   },
+   "errors": [],
+   "earned": 18.0,
+   "max": 24.0,
+   "full_max": 24.0,
+   "percent": 75.0
+  }
+ ]
+}

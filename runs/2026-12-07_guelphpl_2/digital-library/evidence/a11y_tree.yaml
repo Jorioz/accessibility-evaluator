@@ -1,0 +1,253 @@
+- link "Skip to main navigation":
+  - /url: "#header_main_nav"
+- link "Skip to search":
+  - /url: "#desktop_search_form"
+- link "Skip to content":
+  - /url: "#content-start"
+- banner:
+  - combobox "Language Translate Widget":
+    - option "Select Language" [selected]
+    - option "Amharic"
+    - option "Arabic"
+    - option "Chinese (Simplified)"
+    - option "Czech"
+    - option "Dutch"
+    - option "Filipino"
+    - option "French (Canada)"
+    - option "German"
+    - option "Gujarati"
+    - option "Hindi"
+    - option "Hungarian"
+    - option "Italian"
+    - option "Japanese"
+    - option "Korean"
+    - option "Nepali"
+    - option "Persian"
+    - option "Polish"
+    - option "Portuguese (Brazil)"
+    - option "Punjabi (Gurmukhi)"
+    - option "Russian"
+    - option "Serbian"
+    - option "Somali"
+    - option "Spanish"
+    - option "Swahili"
+    - option "Tamil"
+    - option "Tigrinya"
+    - option "Turkish"
+    - option "Ukrainian"
+    - option "Urdu"
+    - option "Vietnamese"
+  - text: Powered by
+  - link "Google TranslateTranslate":
+    - /url: https://translate.google.com
+    - img "Google Translate"
+    - text: Translate
+  - button "Hours & Locations"
+  - button "Help"
+  - button "User Log In / My GPL."
+  - link "Guelph Public Library":
+    - /url: https://www.guelphpl.ca
+    - img "Guelph Public Library"
+  - search:
+    - text: Search the
+    - combobox "Search the":
+      - option "Catalogue" [selected]
+      - option "Website"
+      - option "FAQs"
+      - option "Events"
+    - text: by
+    - combobox "by":
+      - option "Keyword" [selected]
+      - option "Title"
+      - option "Author"
+      - option "Subject"
+      - option "Series"
+      - option "Tag"
+      - option "List"
+      - option "User"
+      - option "Broadened Keyword"
+    - searchbox "Enter search term"
+    - button "Search"
+    - link "Advanced Search":
+      - /url: https://guelphpl.bibliocommons.com/search
+  - navigation:
+    - list:
+      - listitem:
+        - button "Browse the library"
+      - listitem:
+        - button "Programs and events"
+      - listitem:
+        - link "Digital library":
+          - /url: https://www.guelphpl.ca/digital-library
+      - listitem:
+        - button "Services"
+      - listitem:
+        - link "Get a library card":
+          - /url: https://www.guelphpl.ca/library-cards
+- main:
+  - text: 1 message from the library
+  - list:
+    - listitem:
+      - text: The accessible lift for the Main Library Program Room is out of service. We're adjusting some of our program locations to make them accessible for everyone.
+      - link "Learn more":
+        - /url: https://www.guelphpl.ca/news/some-main-library-programs-shift-to-alternative-spaces-while-program-room-lift-is-out-of-service/
+      - text: .
+      - button "Read more"
+      - button "Close message 1 of 1"
+  - article:
+    - heading "Digital library" [level=1]
+    - link "A to Z resources , opens a new window":
+      - /url: https://www.guelphpl.ca/resource/
+    - link "Automotive and engine repair":
+      - /url: https://www.guelphpl.ca/resources/automotive-engine-repair/
+    - link "Books and literature":
+      - /url: https://www.guelphpl.ca/resources/books-literature/
+    - link "Business and careers":
+      - /url: https://www.guelphpl.ca/resources/business-careers/
+    - link "Canadian content":
+      - /url: https://www.guelphpl.ca/resources/canadian-content/
+    - link "Consumer and lifestyle":
+      - /url: https://www.guelphpl.ca/resources/consumer-lifestyle/
+    - link "eBooks and eAudiobooks":
+      - /url: https://www.guelphpl.ca/resources/ebooks-and-eaudiobooks/
+    - link "Entertainment and streaming":
+      - /url: https://www.guelphpl.ca/resources/entertainment-streaming/
+    - link "Language learning":
+      - /url: https://www.guelphpl.ca/resources/language-learning/
+    - link "Learning and education":
+      - /url: https://www.guelphpl.ca/resources/learning-education/
+    - link "Local history and genealogy":
+      - /url: https://www.guelphpl.ca/resources/local-history-genealogy/
+    - link "News and current events":
+      - /url: https://www.guelphpl.ca/resources/news-current-events/
+    - link "Research and reference":
+      - /url: https://www.guelphpl.ca/resources/research-reference/
+    - heading "Get a Library card" [level=2]
+    - text: Your Guelph Public Library card gives you access to our online resources.
+    - link "Learn more":
+      - /url: https://www.guelphpl.ca/librarycard/
+    - heading "Get Tech help service" [level=2]
+    - link "Service":
+      - /url: https://www.guelphpl.ca/explore/?post-type=service
+    - heading "Access Tech Help" [level=3]:
+      - link "Access Tech Help":
+        - /url: https://www.guelphpl.ca/tech-help/
+    - text: Our Tech Help service pairs you with a staff member who will provide free, one-on-one tech help.
+    - heading "eBooks and eAudiobooks" [level=2]
+    - list:
+      - listitem:
+        - heading "Can I use CloudLibrary with my device?" [level=3]:
+          - button "Can I use CloudLibrary with my device?"
+      - listitem:
+        - heading "Can I use my Chromebook with CloudLibrary?" [level=3]:
+          - button "Can I use my Chromebook with CloudLibrary?"
+      - listitem:
+        - heading "Are there accessible eBooks and eAudiobooks?" [level=3]:
+          - button "Are there accessible eBooks and eAudiobooks?"
+      - listitem:
+        - heading "How do I send CloudLibrary eBooks directly to my Kobo?" [level=3]:
+          - button "How do I send CloudLibrary eBooks directly to my Kobo?"
+      - listitem:
+        - heading "Can I be shown how to use CloudLibrary in-person?" [level=3]:
+          - button "Can I be shown how to use CloudLibrary in-person?"
+    - link "View more about CloudLibrary":
+      - /url: https://www.guelphpl.ca/faq/online-resources/#cloudlibrary
+    - heading "Contact us" [level=2]
+    - link "519-824-6220":
+      - /url: tel:+15198246220
+    - link "askus@guelphpl.ca":
+      - /url: mailto:askus@guelphpl.ca
+- contentinfo:
+  - heading "Footer Menu" [level=2]
+  - list:
+    - listitem:
+      - link "Guelph Public Library on Facebook":
+        - /url: https://www.facebook.com/GuelphLibrary/
+    - listitem:
+      - link "Guelph Public Library on Instagram":
+        - /url: https://www.instagram.com/guelphpubliclibrary/?hl=en
+    - listitem:
+      - link "Guelph Public Library on Youtube":
+        - /url: https://www.youtube.com/user/GuelphPublicLibrary
+  - heading "Your Library" [level=3]
+  - list:
+    - listitem:
+      - link "About us":
+        - /url: https://www.guelphpl.ca/about-us/
+    - listitem:
+      - link "Accessibility":
+        - /url: https://www.guelphpl.ca/accessibility/
+    - listitem:
+      - link "Get a Library card":
+        - /url: https://www.guelphpl.ca/librarycard/
+    - listitem:
+      - link "Library Board":
+        - /url: https://www.guelphpl.ca/library-board/
+    - listitem:
+      - link "Policies":
+        - /url: https://www.guelphpl.ca/policies/
+    - listitem:
+      - link "Truth and reconciliation":
+        - /url: https://www.guelphpl.ca/truth-and-reconciliation/
+    - listitem:
+      - link "Central Library Public Art":
+        - /url: https://www.guelphpl.ca/central-library-public-art/
+  - heading "Stay informed" [level=3]
+  - list:
+    - listitem:
+      - link "New Central Library":
+        - /url: https://www.guelphpl.ca/newcentrallibrary/
+    - listitem:
+      - link "Newsroom":
+        - /url: https://www.guelphpl.ca/newsroom/
+  - heading "Get involved" [level=3]
+  - list:
+    - listitem:
+      - link "Career opportunities":
+        - /url: https://www.guelphpl.ca/careers/
+    - listitem:
+      - link "Donate":
+        - /url: https://www.guelphpl.ca/donate/
+    - listitem:
+      - link "Friends of the Guelph Public Library":
+        - /url: https://fgpl.ca/
+    - listitem:
+      - link "Volunteer":
+        - /url: https://www.guelphpl.ca/volunteer/
+  - heading "Connect" [level=3]
+  - list:
+    - listitem:
+      - link "Contact us":
+        - /url: https://www.guelphpl.ca/contact/
+    - listitem:
+      - link "Hours and locations":
+        - /url: https://guelphpl.bibliocommons.com/v2/locations
+    - listitem:
+      - link "Ask a Librarian":
+        - /url: https://chat.mosio.com/par/chat/new_chat/GuelphPublicLibrary
+    - listitem:
+      - link "Attend a program":
+        - /url: https://guelphpl.bibliocommons.com/v2/events
+    - listitem:
+      - link "Newsletter sign up":
+        - /url: https://www.guelphpl.ca/preferences-for-customization
+    - listitem:
+      - link "Share your story":
+        - /url: https://www.guelphpl.ca/shareyourstory/
+  - heading "Contact the Library" [level=3]
+  - text: Guelph Public Library 100 Norfolk St Guelph ON N1H 4J6
+  - link "519-824-6220":
+    - /url: tel:5198246220
+  - link "Contact Us":
+    - /url: https://www.guelphpl.ca/contact-us/
+  - link "Terms of Use , opens a new window":
+    - /url: http://guelphpl.bibliocommons.com/info/terms
+  - link "Privacy Statement , opens a new window":
+    - /url: http://guelphpl.bibliocommons.com/info/privacy
+  - link "Accessibility Statement , opens a new window":
+    - /url: https://guelphpl.bibliocommons.com/info/accessibility/
+  - text: © 2026 Guelph Public Library
+  - paragraph: Powered by BiblioCommons.
+  - paragraph: "BiblioWeb: app08 Version 4.39.1 Last updated 2026/12/02 08:52"
+- button "Open chat"
+- img
