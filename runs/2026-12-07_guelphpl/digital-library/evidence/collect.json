@@ -1,0 +1,43 @@
+{
+ "url": "https://www.guelphpl.ca/digital-library/",
+ "final_url": "https://www.guelphpl.ca/digital-library/",
+ "collected": "2026-12-07T23:29:26",
+ "browser": "chromium (Playwright)",
+ "axe_version": "4.14.1",
+ "tab_stops": 30,
+ "screenshots": {
+  "desktop": [
+   "desktop_1.jpg",
+   "desktop_2.jpg"
+  ],
+  "w320": [
+   "w320_1.jpg",
+   "w320_2.jpg",
+   "w320_3.jpg",
+   "w320_4.jpg",
+   "w320_5.jpg"
+  ],
+  "w320_horizontal_scroll": false,
+  "zoom200": [
+   "zoom200_1.jpg",
+   "zoom200_2.jpg",
+   "zoom200_3.jpg",
+   "zoom200_4.jpg",
+   "zoom200_5.jpg",
+   "zoom200_6.jpg",
+   "(page continues: only the first 4800px of 7167px were captured)"
+  ],
+  "zoom200_horizontal_scroll": false
+ },
+ "warnings": [],
+ "timings_s": {
+  "load": 3.0,
+  "probe": 0.2,
+  "axe": 0.6,
+  "screens_desktop": 0.3,
+  "tab_log": 10.3,
+  "screens_responsive": 7.0,
+  "form_test": 35.9
+ },
+ "total_s": 57.9
+}

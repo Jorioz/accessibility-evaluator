@@ -1,0 +1,86 @@
+{
+ "site": "guelphpl",
+ "created": "2026-12-07T23:29:26",
+ "note": "run 1: initial version; agents run as Claude Code subagents (Opus 5.5), no API",
+ "model": "claude-opus-5-5 (Claude Code subagents, no API)",
+ "dry_run": false,
+ "git_commit": "0423227",
+ "evidence_from": null,
+ "tab_stops": 30,
+ "pages": {
+  "home": "https://www.guelphpl.ca/",
+  "librarycard": "https://www.guelphpl.ca/librarycard/",
+  "digital-library": "https://www.guelphpl.ca/digital-library/"
+ },
+ "agents": [
+  {
+   "page": "home",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "home",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "home",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "librarycard",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "librarycard",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "librarycard",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "digital-library",
+   "section": "see_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "digital-library",
+   "section": "use_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  },
+  {
+   "page": "digital-library",
+   "section": "understand_it",
+   "valid": true,
+   "error": null,
+   "attempts": 1
+  }
+ ],
+ "tokens": {
+  "input": 0,
+  "output": 0
+ },
+ "seconds": 185.8,
+ "agent_mode": "prompts from agents.py (--dry-run) filled by 9 fresh Claude Code subagents, one per page and section, with no access to baseline/; checked with agents.check(); all 9 valid on the first attempt"
+}

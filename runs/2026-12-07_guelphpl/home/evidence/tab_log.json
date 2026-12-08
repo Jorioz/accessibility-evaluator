@@ -1,0 +1,1133 @@
+{
+ "stops_requested": 30,
+ "entries": [
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Skip to main navigation",
+   "href": "#header_main_nav",
+   "ix": 1,
+   "in_iframe": false,
+   "html": "<a class=\"hidden-xs hidden-sm screen_reader_nav\" href=\"#header_main_nav\" data-js=\"skip_to_main_nav\" data-a11y-ix=\"1\">",
+   "viewport_box": {
+    "x": 0,
+    "y": 0,
+    "w": 174,
+    "h": 33
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(51, 51, 51)",
+    "border-width": "1px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(0, 102, 130)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "border-color",
+    "border-width",
+    "background-color",
+    "color",
+    "text-decoration-line"
+   ],
+   "stop": 1,
+   "screenshot": "tab_01.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Skip to search",
+   "href": "#desktop_search_form",
+   "ix": 3,
+   "in_iframe": false,
+   "html": "<a class=\"hidden-xs hidden-sm screen_reader_nav\" href=\"#desktop_search_form\" data-js=\"skip_to_search_field\" data-a11y-ix=\"3\">",
+   "viewport_box": {
+    "x": 0,
+    "y": 0,
+    "w": 113,
+    "h": 33
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(51, 51, 51)",
+    "border-width": "1px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(0, 102, 130)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "border-color",
+    "border-width",
+    "background-color",
+    "color",
+    "text-decoration-line"
+   ],
+   "stop": 2,
+   "screenshot": "tab_02.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Skip to content",
+   "href": "#content-start",
+   "ix": 5,
+   "in_iframe": false,
+   "html": "<a href=\"#content-start\" class=\"screen_reader_nav\" data-a11y-ix=\"5\">",
+   "viewport_box": {
+    "x": 0,
+    "y": 0,
+    "w": 120,
+    "h": 33
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(51, 51, 51)",
+    "border-width": "1px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(0, 102, 130)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "border-color",
+    "border-width",
+    "background-color",
+    "color",
+    "text-decoration-line"
+   ],
+   "stop": 3,
+   "screenshot": "tab_03.jpg"
+  },
+  {
+   "tag": "select",
+   "role": null,
+   "name": "Language Translate Widget",
+   "href": null,
+   "ix": 6,
+   "in_iframe": false,
+   "html": "<select class=\"goog-te-combo\" aria-label=\"Language Translate Widget\" data-a11y-ix=\"6\">",
+   "viewport_box": {
+    "x": 30,
+    "y": 12,
+    "w": 149,
+    "h": 21
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgb(0, 109, 152)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 109, 152)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 4,
+   "screenshot": "tab_04.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Translate",
+   "href": "https://translate.google.com",
+   "ix": 7,
+   "in_iframe": false,
+   "html": "<a class=\"VIpgJd-ZVi9od-l4eHX-hSRGPd\" href=\"https://translate.google.com\" target=\"_blank\" data-a11y-ix=\"7\">",
+   "viewport_box": {
+    "x": 254,
+    "y": 15,
+    "w": 91,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(2, 114, 158)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(2, 114, 158)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "text-decoration-line"
+   ],
+   "stop": 5,
+   "screenshot": "tab_05.jpg"
+  },
+  {
+   "tag": "a",
+   "role": "button",
+   "name": "Hours & Locations Hours & Locations",
+   "href": "#",
+   "ix": 10,
+   "in_iframe": false,
+   "html": "<a href=\"#\" aria-expanded=\"false\" aria-haspopup=\"true\" class=\"biblio_bar_link dropdown-toggle hide_trigger_icon\" data-toggle=\"dropdown\" id=\"header_locations_dropdown_trigger\" role=\"button\" testid=\"header_locations_dropdown_trigger\" data-a11y-ix=\"10\">",
+   "viewport_box": {
+    "x": 841,
+    "y": 0,
+    "w": 162,
+    "h": 45
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(2, 114, 158)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(2, 114, 158)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 6,
+   "screenshot": "tab_06.jpg"
+  },
+  {
+   "tag": "a",
+   "role": "button",
+   "name": "Help Help",
+   "href": "#",
+   "ix": 15,
+   "in_iframe": false,
+   "html": "<a href=\"#\" aria-expanded=\"false\" aria-haspopup=\"true\" class=\"biblio_bar_link dropdown-toggle hide_trigger_icon\" data-toggle=\"dropdown\" id=\"header_help_dropdown_trigger\" role=\"button\" testid=\"header_help_dropdown_trigger\" data-a11y-ix=\"15\">",
+   "viewport_box": {
+    "x": 1022,
+    "y": 0,
+    "w": 72,
+    "h": 45
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(2, 114, 158)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(2, 114, 158)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 7,
+   "screenshot": "tab_07.jpg"
+  },
+  {
+   "tag": "a",
+   "role": "button",
+   "name": "Log In / My GPL User Log In / My GPL.",
+   "href": "javascript:void(0);",
+   "ix": 22,
+   "in_iframe": false,
+   "html": "<a href=\"javascript:void(0);\" class=\"dropdown-toggle my_account_toggle biblio_bar_link hide_trigger_icon\" data-test-id=\"user_state_logged_out\" id=\"biblionav_account_trigger\" data-js=\"biblionav_account_trigger\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"button\" data-a11y-",
+   "viewport_box": {
+    "x": 1115,
+    "y": 0,
+    "w": 150,
+    "h": 45
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(126, 12, 110)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 8,
+   "screenshot": "tab_08.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Guelph Public Library",
+   "href": "https://www.guelphpl.ca",
+   "ix": 37,
+   "in_iframe": false,
+   "html": "<a href=\"https://www.guelphpl.ca\" data-a11y-ix=\"37\">",
+   "viewport_box": {
+    "x": 15,
+    "y": 84,
+    "w": 271,
+    "h": 19
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(51, 51, 51)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(51, 51, 51)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "text-decoration-line"
+   ],
+   "stop": 9,
+   "screenshot": "tab_09.jpg"
+  },
+  {
+   "tag": "select",
+   "role": null,
+   "name": "Catalogue Website FAQs Events",
+   "href": null,
+   "ix": 41,
+   "in_iframe": false,
+   "html": "<select class=\"form-control header_search_select\" data-js=\"header_search_target\" data-test-id=\"header-other-search-options\" id=\"header_search_target_id_2gqmldkunt2onhhkr5fceef2qh\" name=\"searchOpt\" testid=\"search_scope\" data-a11y-ix=\"41\">",
+   "viewport_box": {
+    "x": 562,
+    "y": 78,
+    "w": 120,
+    "h": 34
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(204, 204, 204)",
+    "border-width": "1px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(102, 102, 102)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 10,
+   "screenshot": "tab_10.jpg"
+  },
+  {
+   "tag": "select",
+   "role": null,
+   "name": "Keyword Title Author Subject Series Tag List User Broadened Keyword",
+   "href": null,
+   "ix": 42,
+   "in_iframe": false,
+   "html": "<select class=\"form-control header_search_select\" data-js=\"search_type\" data-test-id=\"header-search-type-dropdown\" id=\"search_filter_id_3ee01qf78crif4an37vutg3cis\" name=\"t\" testid=\"search_filter\" data-a11y-ix=\"42\">",
+   "viewport_box": {
+    "x": 726,
+    "y": 78,
+    "w": 112,
+    "h": 34
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(204, 204, 204)",
+    "border-width": "1px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(102, 102, 102)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 11,
+   "screenshot": "tab_11.jpg"
+  },
+  {
+   "tag": "input",
+   "role": null,
+   "name": "Enter search term",
+   "href": null,
+   "ix": 44,
+   "in_iframe": false,
+   "html": "<input aria-activedescendant=\"\" aria-autocomplete=\"both\" aria-haspopup=\"listbox\" aria-label=\"Enter search term\" aria-owns=\"header_auto_suggest_id_54c0i0en4lgk2q9vmdui4q0tgi\" autocomplete=\"off\" class=\"form-control main_search_input text\" data-js=\"main_search_input\" id=\"search_box_id_3uin7lo4469oj51d0",
+   "viewport_box": {
+    "x": 858,
+    "y": 78,
+    "w": 363,
+    "h": 34
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "none",
+    "outline-width": "0px",
+    "outline-color": "rgb(86, 86, 86)",
+    "outline-offset": "0px",
+    "box-shadow": "rgba(0, 0, 0, 0.075) 0px 1px 1px 0px inset, rgba(102, 175, 233, 0.6) 0px 0px 8px 0px",
+    "border-color": "rgb(102, 175, 233)",
+    "border-width": "1px",
+    "background-color": "rgb(255, 255, 255)",
+    "color": "rgb(86, 86, 86)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-width",
+    "box-shadow",
+    "border-color"
+   ],
+   "stop": 12,
+   "screenshot": "tab_12.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Search",
+   "href": null,
+   "ix": 46,
+   "in_iframe": false,
+   "html": "<button type=\"submit\" class=\"btn btn-primary btn-flat\" data-a11y-ix=\"46\">",
+   "viewport_box": {
+    "x": 1219,
+    "y": 78,
+    "w": 46,
+    "h": 35
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(126, 12, 110)",
+    "border-width": "1px",
+    "background-color": "rgb(79, 8, 69)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "background-color"
+   ],
+   "stop": 13,
+   "screenshot": "tab_13.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Advanced Search",
+   "href": "https://guelphpl.bibliocommons.com/search?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw",
+   "ix": 48,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelphpl.bibliocommons.com/search?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw\" test_id=\"link_advancedsearch\" data-a11y-ix=\"48\">",
+   "viewport_box": {
+    "x": 1169,
+    "y": 119,
+    "w": 96,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(51, 51, 51)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(51, 51, 51)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "text-decoration-line"
+   ],
+   "stop": 14,
+   "screenshot": "tab_14.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Browse the library",
+   "href": null,
+   "ix": 58,
+   "in_iframe": false,
+   "html": "<button aria-expanded=\"false\" aria-haspopup=\"menu\" class=\"dropdown-toggle hide_trigger_icon\" data-analytics-payload=\"{&quot;method&quot;:&quot;trackNavigate&quot;,&quot;args&quot;:[{&quot;ui&quot;:{&quot;ui_component_label&quot;:&quot;Browse the library&quot;,&quot;ui_component_type&quot;:&quot;drop",
+   "viewport_box": {
+    "x": 30,
+    "y": 143,
+    "w": 186,
+    "h": 50
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(126, 12, 110)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 15,
+   "screenshot": "tab_15.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Programs and events",
+   "href": null,
+   "ix": 78,
+   "in_iframe": false,
+   "html": "<button aria-expanded=\"false\" aria-haspopup=\"menu\" class=\"dropdown-toggle hide_trigger_icon\" data-analytics-payload=\"{&quot;method&quot;:&quot;trackNavigate&quot;,&quot;args&quot;:[{&quot;ui&quot;:{&quot;ui_component_label&quot;:&quot;Programs and events&quot;,&quot;ui_component_type&quot;:&quot;dro",
+   "viewport_box": {
+    "x": 216,
+    "y": 143,
+    "w": 234,
+    "h": 50
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(126, 12, 110)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 16,
+   "screenshot": "tab_16.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Digital library",
+   "href": "https://www.guelphpl.ca/digital-library",
+   "ix": 98,
+   "in_iframe": false,
+   "html": "<a href=\"https://www.guelphpl.ca/digital-library\" data-analytics-payload=\"{&quot;method&quot;:&quot;trackNavigate&quot;,&quot;args&quot;:[{&quot;metadata&quot;:{&quot;metadata_category_type&quot;:&quot;navigation&quot;,&quot;metadata_value&quot;:&quot;https://www.guelphpl.ca/digital-library&quot;},&",
+   "viewport_box": {
+    "x": 450,
+    "y": 143,
+    "w": 134,
+    "h": 50
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(126, 12, 110)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 17,
+   "screenshot": "tab_17.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Services",
+   "href": null,
+   "ix": 99,
+   "in_iframe": false,
+   "html": "<button aria-expanded=\"false\" aria-haspopup=\"menu\" class=\"dropdown-toggle hide_trigger_icon\" data-analytics-payload=\"{&quot;method&quot;:&quot;trackNavigate&quot;,&quot;args&quot;:[{&quot;ui&quot;:{&quot;ui_component_label&quot;:&quot;Services&quot;,&quot;ui_component_type&quot;:&quot;dropdown-menu&",
+   "viewport_box": {
+    "x": 585,
+    "y": 143,
+    "w": 107,
+    "h": 50
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(126, 12, 110)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 18,
+   "screenshot": "tab_18.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Get a library card",
+   "href": "https://www.guelphpl.ca/library-cards",
+   "ix": 113,
+   "in_iframe": false,
+   "html": "<a href=\"https://www.guelphpl.ca/library-cards\" data-analytics-payload=\"{&quot;method&quot;:&quot;trackNavigate&quot;,&quot;args&quot;:[{&quot;metadata&quot;:{&quot;metadata_category_type&quot;:&quot;navigation&quot;,&quot;metadata_value&quot;:&quot;https://www.guelphpl.ca/library-cards&quot;},&quot",
+   "viewport_box": {
+    "x": 692,
+    "y": 143,
+    "w": 164,
+    "h": 50
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgb(126, 12, 110)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 19,
+   "screenshot": "tab_19.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Learn more",
+   "href": "https://www.guelphpl.ca/news/some-main-library-programs-shift-to-alternative-spaces-while-program-room-lift-is-out-of-service/",
+   "ix": 137,
+   "in_iframe": false,
+   "html": "<a href=\"https://www.guelphpl.ca/news/some-main-library-programs-shift-to-alternative-spaces-while-program-room-lift-is-out-of-service/\" target=\"\" data-a11y-ix=\"137\">",
+   "viewport_box": {
+    "x": 274,
+    "y": 206,
+    "w": 87,
+    "h": 22
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 20,
+   "screenshot": "tab_20.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Read more",
+   "href": null,
+   "ix": 138,
+   "in_iframe": false,
+   "html": "<button class=\"cp-button cp-text-button toggle button--left-aligned\" aria-expanded=\"false\" aria-controls=\"system-message-3147600037_Expandable\" type=\"button\" data-key=\"is-expanded-toggle\" data-a11y-ix=\"138\">",
+   "viewport_box": {
+    "x": 1062,
+    "y": 197,
+    "w": 122,
+    "h": 40
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgba(0, 0, 0, 0)",
+    "border-width": "1px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "text-decoration-line"
+   ],
+   "stop": 21,
+   "screenshot": "tab_21.jpg"
+  },
+  {
+   "tag": "button",
+   "role": null,
+   "name": "Close message 1 of 1",
+   "href": null,
+   "ix": 139,
+   "in_iframe": false,
+   "html": "<button class=\"cp-button dismiss-button\" data-key=\"dismiss-button\" data-a11y-ix=\"139\">",
+   "viewport_box": {
+    "x": 1184,
+    "y": 197,
+    "w": 48,
+    "h": 40
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "5px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "0px",
+    "box-shadow": "none",
+    "border-color": "rgb(255, 255, 255)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 22,
+   "screenshot": "tab_22.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Holiday programs at the Library",
+   "href": "https://guelphpl.bibliocommons.com/v2/events?programs=6aea0feb377296003a50afb1&_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw",
+   "ix": 140,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelphpl.bibliocommons.com/v2/events?programs=6aea0feb377296003a50afb1&amp;_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw\" class=\"o-slide__image-sr-",
+   "viewport_box": {
+    "x": 50,
+    "y": 707,
+    "w": 875,
+    "h": 22
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "-2px",
+    "box-shadow": "none",
+    "border-color": "rgb(126, 12, 110)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(126, 12, 110)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color"
+   ],
+   "stop": 23,
+   "screenshot": "tab_23.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Write a Letter to Santa",
+   "href": "https://guelphpl.bibliocommons.com/events/6ad7f4dba66d123e2bd55bc3?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw",
+   "ix": 142,
+   "in_iframe": false,
+   "html": "<a class=\"o-link--heading\" href=\"https://guelphpl.bibliocommons.com/events/6ad7f4dba66d123e2bd55bc3?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw\" data-key=\"event-t",
+   "viewport_box": {
+    "x": 1045,
+    "y": 420,
+    "w": 182,
+    "h": 22
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(0, 0, 0)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 24,
+   "screenshot": "tab_24.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Write a Letter to Santa",
+   "href": "https://guelphpl.bibliocommons.com/events/6ad7f4dba66d123e2bd55bc4?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw",
+   "ix": 143,
+   "in_iframe": false,
+   "html": "<a class=\"o-link--heading\" href=\"https://guelphpl.bibliocommons.com/events/6ad7f4dba66d123e2bd55bc4?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw\" data-key=\"event-t",
+   "viewport_box": {
+    "x": 1045,
+    "y": 525,
+    "w": 182,
+    "h": 22
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(0, 0, 0)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 25,
+   "screenshot": "tab_25.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Bouncing Babies: First Keepsake Craft",
+   "href": "https://guelphpl.bibliocommons.com/events/6adcfc9929c3d60033322fed?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw",
+   "ix": 144,
+   "in_iframe": false,
+   "html": "<a class=\"o-link--heading\" href=\"https://guelphpl.bibliocommons.com/events/6adcfc9929c3d60033322fed?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw\" data-key=\"event-t",
+   "viewport_box": {
+    "x": 1045,
+    "y": 630,
+    "w": 176,
+    "h": 44
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(0, 0, 0)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 26,
+   "screenshot": "tab_26.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Main Library",
+   "href": "https://www.guelphpl.ca/locations/3",
+   "ix": 145,
+   "in_iframe": false,
+   "html": "<a href=\"https://www.guelphpl.ca/locations/3\" class=\"o-link--solid-true-underline o-link--heading\" data-key=\"event-location\" data-analytics=\"[{&quot;event&quot;:&quot;bc_content_explore&quot;,&quot;event_properties&quot;:{&quot;impression_id&quot;:&quot;&quot;},&quot;entities&quot;:{&quot;organizati",
+   "viewport_box": {
+    "x": 1045,
+    "y": 703,
+    "w": 70,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(0, 0, 0)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "text-decoration-line"
+   ],
+   "stop": 27,
+   "screenshot": "tab_27.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Shake, Rattle and Read",
+   "href": "https://guelphpl.bibliocommons.com/events/6a58e8d0f4e5db3d00c21e01?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw",
+   "ix": 146,
+   "in_iframe": false,
+   "html": "<a class=\"o-link--heading\" href=\"https://guelphpl.bibliocommons.com/events/6a58e8d0f4e5db3d00c21e01?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw\" data-key=\"event-t",
+   "viewport_box": {
+    "x": 1045,
+    "y": 757,
+    "w": 184,
+    "h": 22
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(0, 0, 0)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset"
+   ],
+   "stop": 28,
+   "screenshot": "tab_28.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "Scottsdale Branch",
+   "href": "https://www.guelphpl.ca/locations/6",
+   "ix": 147,
+   "in_iframe": false,
+   "html": "<a href=\"https://www.guelphpl.ca/locations/6\" class=\"o-link--solid-true-underline o-link--heading\" data-key=\"event-location\" data-analytics=\"[{&quot;event&quot;:&quot;bc_content_explore&quot;,&quot;event_properties&quot;:{&quot;impression_id&quot;:&quot;&quot;},&quot;entities&quot;:{&quot;organizati",
+   "viewport_box": {
+    "x": 1045,
+    "y": 808,
+    "w": 101,
+    "h": 17
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(0, 0, 0)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(0, 0, 0)",
+    "text-decoration-line": "none"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "text-decoration-line"
+   ],
+   "stop": 29,
+   "screenshot": "tab_29.jpg"
+  },
+  {
+   "tag": "a",
+   "role": null,
+   "name": "View more events",
+   "href": "https://guelphpl.bibliocommons.com/v2/events?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw",
+   "ix": 148,
+   "in_iframe": false,
+   "html": "<a href=\"https://guelphpl.bibliocommons.com/v2/events?_gl=1*qkqy1u*_ga*NTA1MzQyMTc2LjE3OTY3MDM5ODM.*_ga_G99DMMNG39*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw*_ga_XHWY82JB72*czE3OTY3MDM5ODMkbzEkZzAkdDE3OTY3MDM5ODQkajU5JGwwJGgw\" class=\"o-link--single-chevron c-events-widget__view-more\" data-",
+   "viewport_box": {
+    "x": 965,
+    "y": 846,
+    "w": 148,
+    "h": 22
+   },
+   "on_screen": true,
+   "focus_visible_match": true,
+   "focused_style": {
+    "outline-style": "auto",
+    "outline-width": "1px",
+    "outline-color": "rgb(16, 16, 16)",
+    "outline-offset": "1px",
+    "box-shadow": "none",
+    "border-color": "rgb(79, 8, 69)",
+    "border-width": "0px",
+    "background-color": "rgba(0, 0, 0, 0)",
+    "color": "rgb(79, 8, 69)",
+    "text-decoration-line": "underline"
+   },
+   "style_changed_on_focus": [
+    "outline-style",
+    "outline-width",
+    "outline-color",
+    "outline-offset",
+    "border-color",
+    "color",
+    "text-decoration-line"
+   ],
+   "stop": 30,
+   "screenshot": "tab_30.jpg"
+  }
+ ],
+ "focusable_on_page": 92
+}
