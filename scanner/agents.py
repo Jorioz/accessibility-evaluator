@@ -301,7 +301,7 @@ def build_understand_it(ev: dict) -> tuple[str, list[tuple[str, Path]]]:
             by_text[ln["name"].strip().lower()].add(ln["href"])
     L += ["", f"### Links ({len(links)} total)", "#### Same link name going to different places"]
     dup = [(t, h) for t, h in by_text.items() if len(h) > 1]
-    L += [f"- {json.dumps(t)} → {len(h)} different URLs: " + ", ".join(clip(u, 60) for u in list(h)[:4]) for t, h in dup] or ["None."]
+    L += [f"- {json.dumps(t)} → {len(h)} different URLs: " + ", ".join(clip(u, 60) for u in sorted(h)[:4]) for t, h in dup] or ["None."]
     L += ["#### Vague, empty or URL-like link names"]
     weak = [ln for ln in links if ln["visibility"] != "hidden" and
             (not ln["name"].strip() or VAGUE_LINK.match(ln["name"].strip()) or re.match(r"^(https?://|www\.)", ln["name"].strip()))]
